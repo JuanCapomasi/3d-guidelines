@@ -926,8 +926,8 @@
     },
     {
       "id": "clean-crisp-eevee-output",
-      "name": "Crisp Native-Res EEVEE Output (External Post-Edit Ready)",
-      "intent": "Output sharp native-resolution Blender EEVEE renders with zero baked-in dithering, CRT scanlines, bloom, or vignette so all stylistic post-processing happens cleanly in external editing.",
+      "name": "Crisp Native-Res EEVEE Output with Standard Color Management (External Post-Edit Ready)",
+      "intent": "Output sharp native-resolution Blender EEVEE renders with Color Management View Transform always set to Standard and zero baked-in dithering, CRT scanlines, bloom, or vignette so pixel colors stay true and all stylistic post-processing happens cleanly in external editing.",
       "scope": "All final Blender EEVEE render outputs.",
       "limitation": "Retro scanlines, dithering, and grading are intentionally deferred to external post-production rather than locked into Blender's Compositor."
     }

@@ -330,7 +330,7 @@
     },
     {
       "title": "color / colorSpace",
-      "body": "Author diffuse textures in sRGB and treat painted albedo values as the primary visual truth; avoid aggressive filmic desaturation or heavy post-grade curves that wash out deliberate pixel-art colors.",
+      "body": "Author diffuse textures in sRGB with Blender Color Management View Transform always set to Standard (never AgX or Filmic), treating painted albedo values as the primary visual truth without filmic desaturation or heavy post-grade curves that wash out deliberate pixel-art colors.",
       "tags": [
         "direction",
         "color"
@@ -338,7 +338,7 @@
     },
     {
       "title": "color / toneMapping",
-      "body": "Neutral or lightly shouldered tone response that preserves crisp brights on practical bulbs, specular-free pastel skin, and pixel-art chroma; do not apply heavy cinematic contrast crushing except in deliberate horror/CRT variants.",
+      "body": "Always set Blender Color Management View Transform to Standard (Look: None) so crisp brights on practical bulbs, specular-free pastel skin, and pixel-art chroma render true to authored sRGB values without AgX/Filmic rolloff or cinematic contrast crushing.",
       "tags": [
         "direction",
         "color"
@@ -762,7 +762,7 @@
     },
     {
       "title": "effects / compositing",
-      "body": "Crisp native-resolution straight renders directly from Blender EEVEE with sharp polygon silhouettes and razor-sharp Closest pixel textures—no downscaled viewport pixelation, CRT scanlines, or baked-in grading—leaving clean headroom for manual post-editing.",
+      "body": "Crisp native-resolution straight renders directly from Blender EEVEE with Color Management View Transform always set to Standard, sharp polygon silhouettes, and razor-sharp Closest pixel textures—no downscaled viewport pixelation, CRT scanlines, or baked-in grading—leaving clean headroom for manual post-editing.",
       "tags": [
         "direction",
         "effects"
@@ -794,7 +794,7 @@
     },
     {
       "title": "delivery / renderer",
-      "body": "Blender EEVEE primary pipeline (Z-up) keeping assets inside Blender for now with simple, texture-first matte shaders (Image Texture set to Closest, high-roughness Principled/Diffuse BSDF, Alpha Clip cutout) and crisp native-resolution renders with zero baked-in post-processing so editing happens manually in post; keeping shaders simple also preserves clean portability if exporting to a game engine later.",
+      "body": "Blender EEVEE primary pipeline (Z-up) with Color Management View Transform always set to Standard, keeping assets inside Blender for now with simple, texture-first matte shaders (Image Texture set to Closest, high-roughness Principled/Diffuse BSDF, Alpha Clip cutout) and crisp native-resolution renders with zero baked-in post-processing so editing happens manually in post; keeping shaders simple also preserves clean portability if exporting to a game engine later.",
       "tags": [
         "direction",
         "delivery"
@@ -918,7 +918,7 @@
     },
     {
       "title": "Pixel-First 64 px/m Texturing and Simple EEVEE Shaders",
-      "body": "Use nearest-neighbor pixel art (Mode T1, Blender Image Texture interpolation locked to Closest) at a consistent 64 px/m baseline across environments, props, and character bodies—covering both bright cozy palettes (S006, S033, S090, S113) and dark gritty/rusted scenes (S014, S032, S119). Keep Blender EEVEE shaders intentionally simple and texture-driven (high-roughness matte Principled/Diffuse BSDF, zero glossy specular, zero baked-in post-processing/dithering/CRT filters) so textures carry the detail and rendered frames stay crisp for manual post-editing. Treat Modes T2 (photo-grit) and T3 (hand-painted) strictly as inactive opt-in exceptions.\nWhen — Default UV unwrap, texture painting, Blender EEVEE material setup, and render output for all assets.\nAvoid — Leaving Blender Image Texture nodes on Linear/Cubic interpolation, building bloated procedural shader trees instead of painting pixel textures, baking CRT/bloom/dither post effects into Blender output, or mixing inconsistent texel densities across adjacent props.\nVerify — Render a crisp native-resolution EEVEE frame with zero compositor nodes; confirm 64 px/m texels look square and razor-sharp on walls, props, and outfits with consistent scale and zero plastic sheen.\nFallback — If an explicit opt-in Mode T2 or T3 exception is requested for a distant skybox or isolated study, match its matte roughness and effective 64 px/m resolution to the surrounding pixel scene.\nEvidence — S001, S006, S011, S012, S013, S014, S016, S032, S033, S072, S075, S076, S090, S113, S117, S118, S119",
+      "body": "Use nearest-neighbor pixel art (Mode T1, Blender Image Texture interpolation locked to Closest) at a consistent 64 px/m baseline across environments, props, and character bodies—covering both bright cozy palettes (S006, S033, S090, S113) and dark gritty/rusted scenes (S014, S032, S119). Keep Blender EEVEE shaders intentionally simple and texture-driven (high-roughness matte Principled/Diffuse BSDF, zero glossy specular, Color Management View Transform always set to Standard, and zero baked-in post-processing/dithering/CRT filters) so textures carry the detail and rendered frames stay crisp and color-accurate for manual post-editing. Treat Modes T2 (photo-grit) and T3 (hand-painted) strictly as inactive opt-in exceptions.\nWhen — Default UV unwrap, texture painting, Blender EEVEE material setup, color management, and render output for all assets.\nAvoid — Leaving Blender Image Texture nodes on Linear/Cubic interpolation, leaving Color Management View Transform on AgX or Filmic instead of Standard, building bloated procedural shader trees instead of painting pixel textures, baking CRT/bloom/dither post effects into Blender output, or mixing inconsistent texel densities across adjacent props.\nVerify — Render a crisp native-resolution EEVEE frame with Color Management View Transform set to Standard and zero compositor nodes; confirm 64 px/m texels look square, color-true, and razor-sharp on walls, props, and outfits with consistent scale and zero plastic sheen.\nFallback — If an explicit opt-in Mode T2 or T3 exception is requested for a distant skybox or isolated study, match its matte roughness and effective 64 px/m resolution to the surrounding pixel scene.\nEvidence — S001, S006, S011, S012, S013, S014, S016, S032, S033, S072, S075, S076, S090, S113, S117, S118, S119",
       "tags": [
         "custom",
         "character",
