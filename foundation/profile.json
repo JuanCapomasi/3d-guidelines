@@ -1,0 +1,240 @@
+{
+  "constraints": {
+    "controlSemantics": "State roles supplement native behavior. Disabled/invalid/read-only/busy semantics and input bindings remain the host responsibility.",
+    "motionSafety": "Respect reduced-motion preference and provide explicit static response. No mandatory ambient loop, animation quota, media format or universal performance guarantee.",
+    "paintAuthority": "Only semantic paint names live here; platform adapters map neutral paint defaults and existing theme palettes remain authoritative.",
+    "scope": "Input bounds are portable data validation limits, not screen-layout/accessibility certification or a universal aesthetic prescription.",
+    "separation": "Typography/spacing defaults are reusable fallbacks. Themes retain independent palettes, modes, composition, artwork and authored motion."
+  },
+  "defaultValues": {
+    "motion": {
+      "intents": {
+        "ambient": {
+          "continuity": "preserve-current-value",
+          "driver": "clock",
+          "duration": 1,
+          "easing": "linear",
+          "enabled": false,
+          "fallback": "omit-decorative",
+          "interruption": "replace",
+          "loop": false,
+          "parameterSpace": "field",
+          "timeControl": "seek"
+        },
+        "feedback": {
+          "continuity": "preserve-current-value",
+          "driver": "event",
+          "duration": 0.16,
+          "easing": "ease-out",
+          "enabled": true,
+          "fallback": "state-change",
+          "interruption": "replace",
+          "loop": false,
+          "parameterSpace": "scalar",
+          "timeControl": "playback"
+        },
+        "none": {
+          "continuity": "discrete",
+          "driver": "none",
+          "duration": 0,
+          "easing": "linear",
+          "enabled": false,
+          "fallback": "state-change",
+          "interruption": "replace",
+          "loop": false,
+          "parameterSpace": "state",
+          "timeControl": "static"
+        },
+        "transition": {
+          "continuity": "preserve-current-value",
+          "driver": "state-change",
+          "duration": 0.24,
+          "easing": "ease-in-out",
+          "enabled": true,
+          "fallback": "state-change",
+          "interruption": "replace",
+          "loop": false,
+          "parameterSpace": "transform",
+          "timeControl": "playback"
+        }
+      },
+      "reducedMotion": "respect-preference"
+    },
+    "spacing": {
+      "borderThickness": 0.0625,
+      "controlInsetBlock": 0.5,
+      "controlInsetInline": 0.75,
+      "corner": 0.375,
+      "focusSeparation": 0.125,
+      "focusThickness": 0.125,
+      "groupGap": 1.5,
+      "inlineGap": 0.75,
+      "sectionGap": 2,
+      "stackGap": 1,
+      "targetExtent": 2.75
+    },
+    "states": {
+      "busy": {
+        "edgeRole": "edge",
+        "foregroundRole": "foreground",
+        "motionIntent": "none",
+        "surfaceRole": "surface"
+      },
+      "checked": {
+        "edgeRole": "accent",
+        "foregroundRole": "onAccent",
+        "motionIntent": "none",
+        "surfaceRole": "accent"
+      },
+      "disabled": {
+        "edgeRole": "edge",
+        "foregroundRole": "onDisabled",
+        "motionIntent": "none",
+        "surfaceRole": "disabled"
+      },
+      "expanded": {
+        "edgeRole": "edge",
+        "foregroundRole": "foreground",
+        "motionIntent": "transition",
+        "surfaceRole": "surface"
+      },
+      "focus-visible": {
+        "edgeRole": "focus",
+        "foregroundRole": "foreground",
+        "motionIntent": "none",
+        "surfaceRole": "surface"
+      },
+      "hover": {
+        "edgeRole": "edge",
+        "foregroundRole": "foreground",
+        "motionIntent": "feedback",
+        "surfaceRole": "raised"
+      },
+      "invalid": {
+        "edgeRole": "danger",
+        "foregroundRole": "foreground",
+        "motionIntent": "feedback",
+        "surfaceRole": "surface"
+      },
+      "pressed": {
+        "edgeRole": "accent",
+        "foregroundRole": "onAccent",
+        "motionIntent": "feedback",
+        "surfaceRole": "accent"
+      },
+      "read-only": {
+        "edgeRole": "edge",
+        "foregroundRole": "foreground",
+        "motionIntent": "none",
+        "surfaceRole": "surface"
+      },
+      "rest": {
+        "edgeRole": "edge",
+        "foregroundRole": "foreground",
+        "motionIntent": "none",
+        "surfaceRole": "surface"
+      },
+      "selected": {
+        "edgeRole": "accent",
+        "foregroundRole": "onSelection",
+        "motionIntent": "none",
+        "surfaceRole": "selection"
+      }
+    },
+    "typography": {
+      "body": {
+        "family": "sans",
+        "lineHeight": 1.5,
+        "size": 1,
+        "tracking": 0,
+        "weight": 400
+      },
+      "caption": {
+        "family": "sans",
+        "lineHeight": 1.45,
+        "size": 0.875,
+        "tracking": 0,
+        "weight": 400
+      },
+      "code": {
+        "family": "mono",
+        "lineHeight": 1.5,
+        "size": 0.875,
+        "tracking": 0,
+        "weight": 400
+      },
+      "display": {
+        "family": "sans",
+        "lineHeight": 1.1,
+        "size": 2,
+        "tracking": -0.02,
+        "weight": 600
+      },
+      "heading": {
+        "family": "sans",
+        "lineHeight": 1.2,
+        "size": 1.5,
+        "tracking": -0.01,
+        "weight": 600
+      },
+      "label": {
+        "family": "sans",
+        "lineHeight": 1.35,
+        "size": 0.875,
+        "tracking": 0,
+        "weight": 600
+      }
+    }
+  },
+  "id": "shared-foundation",
+  "kind": "foundation-profile",
+  "paintRoles": [
+    "background",
+    "surface",
+    "raised",
+    "foreground",
+    "muted",
+    "edge",
+    "accent",
+    "onAccent",
+    "selection",
+    "onSelection",
+    "focus",
+    "disabled",
+    "onDisabled",
+    "danger",
+    "onDanger",
+    "positive",
+    "onPositive"
+  ],
+  "provenance": {
+    "qualification": "Original synthesis from parent scoped reference audit. No upstream executable hooks, framework, provider, animation quota, hardcoded taste rule or second policy engine adopted.",
+    "sourceIds": [
+      "oil-ui",
+      "oil-motion",
+      "design-md",
+      "astryx-foundation-components-patterns",
+      "open-intelligent-ui-composition",
+      "design-agent-evidence-separation",
+      "taste-concrete-review",
+      "lottiefiles-motion-terminology",
+      "iart-seek-evidence",
+      "bang-deterministic-replay"
+    ]
+  },
+  "rationale": [
+    "Parent-owned spacing and semantic typography establish coherent hierarchy without prescribing page composition.",
+    "Content/action/state roles are separate from arbitrary fixed layouts, themes and rendering technology.",
+    "Independent motion driver, time-control and parameter-space axes support replay and static alternatives without requiring a media renderer.",
+    "Interruption and continuity decisions are explicit; seeded replay input is data, not an animation-clock or performance promise.",
+    "Conditional media/effects and browser-target guidance remain separate capabilities. Reference sources are study inputs, never runtime authorities."
+  ],
+  "revision": "1",
+  "schemaVersion": 1,
+  "units": {
+    "length": "body-text-relative",
+    "progress": "normalized-0-to-1",
+    "seed": "unsigned-32-bit",
+    "time": "seconds"
+  }
+}

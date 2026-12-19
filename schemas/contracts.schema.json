@@ -1,0 +1,1872 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:theme-engine:color-contracts:v1",
+  "title": "Theme Engine portable color records v1",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/PaletteRecipe"
+    },
+    {
+      "$ref": "#/$defs/GeometryColorContract"
+    },
+    {
+      "$ref": "#/$defs/SchemePolicy"
+    },
+    {
+      "$ref": "#/$defs/ResolvedAppearance"
+    }
+  ],
+  "$defs": {
+    "ImageIdentity": {
+      "type": "object",
+      "properties": {
+        "imageId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "originalWidth": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "originalHeight": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "decoder": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "name",
+            "version"
+          ],
+          "additionalProperties": false
+        },
+        "normalization": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "colorSpace": {
+              "const": "srgb"
+            },
+            "alphaMode": {
+              "const": "straight"
+            },
+            "frameIndex": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "orientation": {
+              "enum": [
+                "identity",
+                "exif-applied"
+              ]
+            },
+            "sourceEXIFOrientation": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8
+            }
+          },
+          "required": [
+            "version",
+            "colorSpace",
+            "alphaMode",
+            "frameIndex",
+            "orientation",
+            "sourceEXIFOrientation"
+          ],
+          "additionalProperties": false
+        },
+        "sourceSHA256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "normalizedBufferSHA256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "fingerprintVersion": {
+          "const": "rgba8-dimensions-v1"
+        }
+      },
+      "required": [
+        "imageId",
+        "width",
+        "height",
+        "originalWidth",
+        "originalHeight",
+        "decoder",
+        "normalization",
+        "sourceSHA256",
+        "normalizedBufferSHA256",
+        "fingerprintVersion"
+      ],
+      "additionalProperties": false
+    },
+    "ROI": {
+      "type": "object",
+      "properties": {
+        "imageId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        }
+      },
+      "required": [
+        "imageId",
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    },
+    "ImagePoint": {
+      "type": "object",
+      "properties": {
+        "imageId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "imageId",
+        "x",
+        "y"
+      ],
+      "additionalProperties": false
+    },
+    "Evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "legacy-assignment"
+            },
+            "role": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "sourceKind": {
+              "enum": [
+                "source",
+                "derived"
+              ]
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "sourceId": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "role",
+            "color",
+            "sourceKind",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "authored"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "color",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "observed-pixel"
+            },
+            "image": {
+              "$ref": "#/$defs/ImageIdentity"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rgba": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                }
+              ],
+              "items": false,
+              "minItems": 4,
+              "maxItems": 4
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "image",
+            "x",
+            "y",
+            "rgba"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "observed-medoid"
+            },
+            "image": {
+              "$ref": "#/$defs/ImageIdentity"
+            },
+            "x": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "y": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rgba": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255
+                }
+              ],
+              "items": false,
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "memberEvidenceIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "maxItems": 10000,
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "coverage": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "image",
+            "x",
+            "y",
+            "rgba",
+            "memberEvidenceIds",
+            "coverage"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "derived-mean"
+            },
+            "space": {
+              "const": "linear-srgb"
+            },
+            "value": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              ],
+              "items": false,
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "alpha": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "meanPolicy": {
+              "const": "alpha-weighted-linear-srgb"
+            },
+            "memberEvidenceIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "maxItems": 10000,
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "weights": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "maxItems": 10000,
+              "minItems": 0
+            },
+            "backing": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "image": {
+              "$ref": "#/$defs/ImageIdentity"
+            },
+            "region": {
+              "$ref": "#/$defs/ROI"
+            },
+            "pixelCount": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "alphaMass": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "aggregation": {
+              "$ref": "#/$defs/MeanAggregation"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "space",
+            "value",
+            "alpha",
+            "meanPolicy",
+            "memberEvidenceIds",
+            "weights"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "quantized-representative"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "algorithm": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "algorithmVersion": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "analysisRecipeId": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "sampleCount": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000000
+            },
+            "resize": {
+              "type": "object",
+              "properties": {
+                "width": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 1000000
+                }
+              },
+              "required": [
+                "width",
+                "height"
+              ],
+              "additionalProperties": false
+            },
+            "rationale": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "color",
+            "algorithm",
+            "algorithmVersion",
+            "analysisRecipeId",
+            "sampleCount",
+            "resize",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "kind": {
+              "const": "derived-composite"
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "sourceEvidenceId": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "backing": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "operation": {
+              "const": "linear-srgb-source-over-opaque-v1"
+            }
+          },
+          "required": [
+            "id",
+            "kind",
+            "color",
+            "sourceEvidenceId",
+            "backing",
+            "operation"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "AnalysisRecipe": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ImageIdentity"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "parentId": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "label",
+              "parentId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "occurrences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "imageId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "groupIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                },
+                "maxItems": 10000,
+                "uniqueItems": true
+              },
+              "regions": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ROI"
+                    },
+                    "maxItems": 10000
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "imageId",
+              "groupIds",
+              "regions"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "selectedGroupIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "excludedOccurrenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "normalizationChoices": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxProperties": 1024
+        },
+        "perImageWeights": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1000000
+          },
+          "maxProperties": 1024
+        },
+        "weighting": {
+          "enum": [
+            "equal-image",
+            "pixel-area"
+          ]
+        },
+        "duplicatePolicy": {
+          "const": "source-content-once"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "revision",
+        "images",
+        "groups",
+        "occurrences",
+        "selectedGroupIds",
+        "excludedOccurrenceIds",
+        "normalizationChoices",
+        "perImageWeights",
+        "weighting",
+        "duplicatePolicy"
+      ],
+      "additionalProperties": false
+    },
+    "PaletteRecipe": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "origins": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "primary",
+                  "child",
+                  "image",
+                  "user"
+                ]
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "digest": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "localPaletteId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              }
+            },
+            "required": [
+              "kind",
+              "id"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000,
+          "minItems": 1
+        },
+        "pigments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "color": {
+                "type": "object",
+                "properties": {
+                  "space": {
+                    "const": "srgb"
+                  },
+                  "hex": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  }
+                },
+                "required": [
+                  "space",
+                  "hex"
+                ],
+                "additionalProperties": false
+              },
+              "evidenceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                },
+                "maxItems": 10000,
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "id",
+              "color",
+              "evidenceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 256,
+          "minItems": 1
+        },
+        "priority": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "weights": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxProperties": 1024
+        },
+        "locks": {
+          "type": "object",
+          "properties": {
+            "pigmentIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "maxItems": 10000,
+              "uniqueItems": true
+            },
+            "roleValues": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "maxProperties": 1024
+            }
+          },
+          "required": [
+            "pigmentIds",
+            "roleValues"
+          ],
+          "additionalProperties": false
+        },
+        "legacyAssignments": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "maxProperties": 1024
+        },
+        "preferredMode": {
+          "enum": [
+            "light",
+            "dark",
+            "auto"
+          ]
+        },
+        "provenance": {
+          "type": "object",
+          "properties": {
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/Evidence"
+              },
+              "maxItems": 10000
+            },
+            "analysisRecipes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/AnalysisRecipe"
+              },
+              "maxItems": 10000
+            }
+          },
+          "required": [
+            "evidence",
+            "analysisRecipes"
+          ],
+          "additionalProperties": false
+        },
+        "qualification": {
+          "type": "object",
+          "properties": {
+            "data": {
+              "enum": [
+                "unvalidated",
+                "valid"
+              ]
+            },
+            "contrast": {
+              "enum": [
+                "unreviewed",
+                "pass",
+                "fail",
+                "indeterminate"
+              ]
+            },
+            "visual": {
+              "enum": [
+                "unreviewed",
+                "accepted"
+              ]
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "maxItems": 10000
+            }
+          },
+          "required": [
+            "data",
+            "contrast",
+            "visual",
+            "notes"
+          ],
+          "additionalProperties": false
+        },
+        "semanticAssignments": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxProperties": 1024
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "revision",
+        "label",
+        "origins",
+        "pigments",
+        "priority",
+        "weights",
+        "locks",
+        "legacyAssignments",
+        "preferredMode",
+        "provenance",
+        "qualification",
+        "semanticAssignments"
+      ],
+      "additionalProperties": false
+    },
+    "RoleExpression": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "base"
+            },
+            "slot": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "op",
+            "slot"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "shade"
+            },
+            "from": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "lightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "chromaScale": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "op",
+            "from",
+            "lightness",
+            "chromaScale"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "achromatic"
+            },
+            "lightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "op",
+            "lightness"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "alias"
+            },
+            "from": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "op",
+            "from"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "Backing": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "solid"
+            },
+            "role": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "kind",
+            "role"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "over"
+            },
+            "role": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "alpha": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "backing": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "compositionSpace": {
+              "enum": [
+                "srgb",
+                "srgb-linear"
+              ]
+            },
+            "compositionVersion": {
+              "const": "source-over-v1"
+            }
+          },
+          "required": [
+            "kind",
+            "role",
+            "alpha",
+            "backing",
+            "compositionSpace",
+            "compositionVersion"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "gradient"
+            },
+            "roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "minItems": 2,
+              "maxItems": 32
+            },
+            "interpolationSpace": {
+              "enum": [
+                "srgb",
+                "srgb-linear"
+              ]
+            },
+            "interpolationVersion": {
+              "const": "premultiplied-opaque-v1"
+            },
+            "domainPolicy": {
+              "enum": [
+                "channel-box-v1",
+                "linear-luminance-hull-v1"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "roles",
+            "interpolationSpace",
+            "interpolationVersion",
+            "domainPolicy"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "bounded"
+            },
+            "minLuminance": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "maxLuminance": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "kind",
+            "minLuminance",
+            "maxLuminance"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "unknown"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "required": [
+            "kind",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "GeometryColorContract": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "roles": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/RoleExpression"
+          },
+          "maxProperties": 1024
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "surfaces": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/Backing"
+          },
+          "maxProperties": 1024
+        },
+        "modeSurface": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "pairs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "foreground": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "surface": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "minimum": {
+                    "type": "number",
+                    "minimum": 1,
+                    "maximum": 21
+                  },
+                  "scope": {
+                    "enum": [
+                      "normal-text",
+                      "large-text",
+                      "non-text",
+                      "exempt"
+                    ]
+                  },
+                  "locked": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "id",
+                  "foreground",
+                  "surface",
+                  "minimum",
+                  "scope",
+                  "locked"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "surface": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "minimum": {
+                    "type": "number",
+                    "minimum": 1,
+                    "maximum": 21
+                  },
+                  "scope": {
+                    "enum": [
+                      "normal-text",
+                      "large-text",
+                      "non-text",
+                      "exempt"
+                    ]
+                  },
+                  "locked": {
+                    "type": "boolean"
+                  },
+                  "foregroundSurface": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  },
+                  "repairRole": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                  }
+                },
+                "required": [
+                  "id",
+                  "surface",
+                  "minimum",
+                  "scope",
+                  "locked",
+                  "foregroundSurface",
+                  "repairRole"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "maxItems": 10000
+        },
+        "materialOrders": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "roles": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+                },
+                "maxItems": 10000,
+                "minItems": 2,
+                "uniqueItems": true
+              },
+              "direction": {
+                "enum": [
+                  "ascending",
+                  "descending"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "roles",
+              "direction"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "defaultRecipeId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "legacyRoleMap": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxProperties": 1024
+        },
+        "legacyRecipeIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "minItems": 1,
+          "maxItems": 256,
+          "uniqueItems": true
+        },
+        "compatibleFullBindings": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": "named-intent-v1"
+            },
+            "roles": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "maxProperties": 1024
+            }
+          },
+          "required": [
+            "version",
+            "roles"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "revision",
+        "roles",
+        "slots",
+        "surfaces",
+        "modeSurface",
+        "pairs",
+        "materialOrders",
+        "defaultRecipeId",
+        "legacyRoleMap",
+        "legacyRecipeIds"
+      ],
+      "additionalProperties": false
+    },
+    "SchemePolicy": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "scheme": {
+          "enum": [
+            "full",
+            "5",
+            "3",
+            "2",
+            "monochrome"
+          ]
+        },
+        "selectedPigmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 256,
+          "uniqueItems": true
+        },
+        "monochrome": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "enum": [
+                "hue",
+                "grayscale"
+              ]
+            },
+            "pigmentId": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "mode",
+            "pigmentId"
+          ],
+          "additionalProperties": false
+        },
+        "roleLocks": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "maxProperties": 1024
+        },
+        "shadingGrammar": {
+          "const": "base-tone-v1"
+        },
+        "algorithmVersion": {
+          "const": "resolver-v2"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "id",
+        "revision",
+        "scheme",
+        "selectedPigmentIds",
+        "monochrome",
+        "roleLocks",
+        "shadingGrammar",
+        "algorithmVersion"
+      ],
+      "additionalProperties": false
+    },
+    "Diagnostic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "error"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "role": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "pair": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "PaintLineage": {
+      "type": "object",
+      "properties": {
+        "basePigmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "operation": {
+          "enum": [
+            "base",
+            "tone",
+            "achromatic",
+            "alias",
+            "legacy",
+            "contrast-tone",
+            "compatible-full"
+          ]
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+        },
+        "lightness": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "chromaScale": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gamutHueDrift": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 180
+        }
+      },
+      "required": [
+        "basePigmentIds",
+        "operation"
+      ],
+      "additionalProperties": false
+    },
+    "ResolvedAppearance": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "geometry": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "revision": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "id",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "palette": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            },
+            "revision": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+            }
+          },
+          "required": [
+            "id",
+            "revision"
+          ],
+          "additionalProperties": false
+        },
+        "policy": {
+          "$ref": "#/$defs/SchemePolicy"
+        },
+        "roles": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "maxProperties": 1024
+        },
+        "lineage": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/PaintLineage"
+          },
+          "maxProperties": 1024
+        },
+        "mode": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "selectedBasePigmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+          },
+          "maxItems": 10000,
+          "uniqueItems": true
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Diagnostic"
+          },
+          "maxItems": 10000
+        },
+        "adjustments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "role": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "before": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "after": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              }
+            },
+            "required": [
+              "role",
+              "before",
+              "after",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "status": {
+          "enum": [
+            "resolved",
+            "constraint-failure",
+            "indeterminate"
+          ]
+        },
+        "inputDigest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "resolverDigest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "appearanceDigest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "geometry",
+        "palette",
+        "policy",
+        "roles",
+        "lineage",
+        "mode",
+        "selectedBasePigmentIds",
+        "diagnostics",
+        "adjustments",
+        "status",
+        "inputDigest",
+        "resolverDigest",
+        "appearanceDigest"
+      ],
+      "additionalProperties": false
+    },
+    "MeanAggregation": {
+      "type": "object",
+      "properties": {
+        "policy": {
+          "const": "source-allocation-premultiplied-v1"
+        },
+        "weighting": {
+          "enum": [
+            "equal-image",
+            "pixel-area"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "imageId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              },
+              "sourceWeight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000
+              },
+              "pixelCount": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "alphaMass": {
+                "type": "number",
+                "minimum": 0
+              },
+              "allocationWeight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "meanEvidenceId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,159}$"
+              }
+            },
+            "required": [
+              "imageId",
+              "sourceWeight",
+              "pixelCount",
+              "alphaMass",
+              "allocationWeight"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "policy",
+        "weighting",
+        "sources"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

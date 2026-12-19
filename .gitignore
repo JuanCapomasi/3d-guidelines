@@ -1,0 +1,20 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Private raw reference media (keep provenance JSON only)
+inputs/*.png
+inputs/*.jpg
+inputs/*.jpeg
+inputs/*.gif
+inputs/*.heic
+inputs/*.webp
+inputs/*.mp4
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

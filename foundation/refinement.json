@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "kind": "foundation-refinement",
+  "profileRef": {
+    "id": "shared-foundation",
+    "revision": "1"
+  },
+  "overrides": {}
+}

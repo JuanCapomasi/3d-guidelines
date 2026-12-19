@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "appearance-mode-request",
+  "themeRef": {
+    "id": "",
+    "revision": ""
+  },
+  "paletteRef": {
+    "id": "",
+    "revision": ""
+  },
+  "modeProfileRef": {
+    "id": "shared/semantic-appearance",
+    "revision": "1"
+  },
+  "requestedMode": "system",
+  "scheme": "full"
+}

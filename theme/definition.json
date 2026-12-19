@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "kind": "universal-theme-definition",
+  "id": "tactile-retro-lowpoly",
+  "revision": "0.1.0-draft",
+  "name": "Tactile Retro Low-Poly",
+  "status": "draft",
+  "description": "Portable draft theme definition for Blender EEVEE (+Z up) Tactile Retro Low-Poly 3D characters, props, and environments: Stylized Anime/PS1 proportions, 64 px/m nearest-neighbor pixel textures, simple texture-first matte shaders, true 3D character faces (concave outward-angled eye sockets, individually notched 3D teeth, 3D tongue, bone-driven shape keys), and crisp native-resolution renders for manual post-editing.",
+  "color": {
+    "space": "srgb",
+    "roles": [
+      "surface-neutral",
+      "surface-shadow",
+      "accent-warm",
+      "accent-cool",
+      "accent-signal",
+      "ink-dark",
+      "highlight-cream",
+      "atmosphere-haze"
+    ],
+    "palettes": [
+      {
+        "id": "cozy-pixel-daylight",
+        "recipeId": "tactile-lowpoly-cozy-v1",
+        "revision": "0.1.0",
+        "label": "Cozy Pixel Daylight (E1 / T1-T3)",
+        "pigments": [
+          {
+            "id": "concrete-warm",
+            "hex": "#8D928B"
+          },
+          {
+            "id": "slate-shadow",
+            "hex": "#3B444B"
+          },
+          {
+            "id": "terracotta-wood",
+            "hex": "#C87552"
+          },
+          {
+            "id": "locker-sage",
+            "hex": "#6A9480"
+          },
+          {
+            "id": "lantern-amber",
+            "hex": "#F0B954"
+          },
+          {
+            "id": "charcoal-ink",
+            "hex": "#1F2328"
+          },
+          {
+            "id": "plaster-cream",
+            "hex": "#ECE3CE"
+          },
+          {
+            "id": "day-sky-haze",
+            "hex": "#97B8D6"
+          }
+        ],
+        "priority": [
+          "concrete-warm",
+          "locker-sage",
+          "terracotta-wood",
+          "plaster-cream",
+          "slate-shadow",
+          "charcoal-ink",
+          "lantern-amber",
+          "day-sky-haze"
+        ],
+        "semanticAssignments": {
+          "surface-neutral": "concrete-warm",
+          "surface-shadow": "slate-shadow",
+          "accent-warm": "terracotta-wood",
+          "accent-cool": "locker-sage",
+          "accent-signal": "lantern-amber",
+          "ink-dark": "charcoal-ink",
+          "highlight-cream": "plaster-cream",
+          "atmosphere-haze": "day-sky-haze"
+        }
+      },
+      {
+        "id": "retro-urban-overcast",
+        "recipeId": "tactile-lowpoly-urban-v1",
+        "revision": "0.1.0",
+        "label": "Retro Urban Overcast & Liminal (E2 / T2)",
+        "pigments": [
+          {
+            "id": "weathered-concrete",
+            "hex": "#7A7B73"
+          },
+          {
+            "id": "corridor-umbra",
+            "hex": "#252421"
+          },
+          {
+            "id": "rust-ochre",
+            "hex": "#8B5436"
+          },
+          {
+            "id": "fluorescent-slate",
+            "hex": "#5E726B"
+          },
+          {
+            "id": "crt-phosphor",
+            "hex": "#9AC86D"
+          },
+          {
+            "id": "void-charcoal",
+            "hex": "#131314"
+          },
+          {
+            "id": "bulb-ivory",
+            "hex": "#E3DCC2"
+          },
+          {
+            "id": "overcast-fog",
+            "hex": "#666C70"
+          }
+        ],
+        "priority": [
+          "weathered-concrete",
+          "corridor-umbra",
+          "overcast-fog",
+          "rust-ochre",
+          "fluorescent-slate",
+          "void-charcoal",
+          "bulb-ivory",
+          "crt-phosphor"
+        ],
+        "semanticAssignments": {
+          "surface-neutral": "weathered-concrete",
+          "surface-shadow": "corridor-umbra",
+          "accent-warm": "rust-ochre",
+          "accent-cool": "fluorescent-slate",
+          "accent-signal": "crt-phosphor",
+          "ink-dark": "void-charcoal",
+          "highlight-cream": "bulb-ivory",
+          "atmosphere-haze": "overcast-fog"
+        }
+      },
+      {
+        "id": "y2k-pastel-pop",
+        "recipeId": "tactile-lowpoly-y2k-v1",
+        "revision": "0.1.0",
+        "label": "Y2K & Stylized Character Pop (C1 / T1)",
+        "pigments": [
+          {
+            "id": "dusk-mauve",
+            "hex": "#594F63"
+          },
+          {
+            "id": "plum-shadow",
+            "hex": "#262033"
+          },
+          {
+            "id": "blush-peach",
+            "hex": "#E89AA4"
+          },
+          {
+            "id": "cyber-cyan",
+            "hex": "#6ED3E8"
+          },
+          {
+            "id": "acid-accent",
+            "hex": "#C8F052"
+          },
+          {
+            "id": "deep-ink",
+            "hex": "#17141D"
+          },
+          {
+            "id": "warm-skin-cream",
+            "hex": "#F1DFD2"
+          },
+          {
+            "id": "twilight-indigo",
+            "hex": "#434A72"
+          }
+        ],
+        "priority": [
+          "warm-skin-cream",
+          "blush-peach",
+          "cyber-cyan",
+          "deep-ink",
+          "dusk-mauve",
+          "plum-shadow",
+          "twilight-indigo",
+          "acid-accent"
+        ],
+        "semanticAssignments": {
+          "surface-neutral": "dusk-mauve",
+          "surface-shadow": "plum-shadow",
+          "accent-warm": "blush-peach",
+          "accent-cool": "cyber-cyan",
+          "accent-signal": "acid-accent",
+          "ink-dark": "deep-ink",
+          "highlight-cream": "warm-skin-cream",
+          "atmosphere-haze": "twilight-indigo"
+        }
+      }
+    ],
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "schemes": [
+      "full",
+      "5",
+      "3",
+      "2",
+      "monochrome"
+    ],
+    "relationships": "Keep environment surfaces quieter in chroma and anchored to neutral-mid or moody shadow roles so character silhouettes, face planes (highlight-cream + warm/cool accents), and motivated practicals (accent-signal) establish figure-ground contrast without modern PBR gloss.",
+    "limitation": "Hex swatches represent grounded sRGB starting palettes synthesized from observed reference clusters (S001-S119); actual scene pixels vary under illumination, vertex AO, and optional retro dithering."
+  },
+  "geometry": {
+    "intent": "Blender EEVEE (+Z up, -Y front) silhouette-first low-poly geometry built at Stylized Anime/PS1 proportions (4.5-6.0 heads tall) from angular wedges, octagonal/hexagonal limbs, chunky sculpted hair shells, true 3D facial pockets (concave meshed eyes in outward-angled socket holes plus a 3D mouth cavity with gums, individually notched 3D teeth, and a 3D tongue rigged with bone-driven shape keys), and crisp planar modular architecture.",
+    "referenceMetrics": [
+      {
+        "purpose": "Proposed starting character triangle tiers (background NPC without 3D mouth, primary Stylized Anime/PS1 character with 3D eyes/notched teeth/tongue, high-deformation hero quad)",
+        "values": [
+          500,
+          1200,
+          3500,
+          6000
+        ],
+        "unit": "triangles"
+      },
+      {
+        "purpose": "Proposed facial pocket budget (concave angled eye sockets, eyelids, 3D mouth cavity, individually notched teeth, gums, and tongue)",
+        "values": [
+          250,
+          450
+        ],
+        "unit": "triangles"
+      },
+      {
+        "purpose": "Locked baseline pixel texel density",
+        "values": [
+          64
+        ],
+        "unit": "px/m"
+      },
+      {
+        "purpose": "Proposed starting prop and diorama triangle tiers (small prop, animal/prop, hero diorama)",
+        "values": [
+          40,
+          250,
+          500,
+          1200
+        ],
+        "unit": "triangles"
+      },
+      {
+        "purpose": "Power-of-two diffuse atlas dimensions",
+        "values": [
+          64,
+          128,
+          256,
+          512
+        ],
+        "unit": "px"
+      },
+      {
+        "purpose": "Primary Stylized Anime/PS1 character head-to-body ratio (min, target, max)",
+        "values": [
+          4.5,
+          5.25,
+          6
+        ],
+        "unit": "heads-tall"
+      },
+      {
+        "purpose": "Recommended character face UV atlas share",
+        "values": [
+          20,
+          35
+        ],
+        "unit": "percent-atlas-area"
+      },
+      {
+        "purpose": "Mid-low linear-blend limb bend loop counts (inner crease, outer cap)",
+        "values": [
+          2,
+          3
+        ],
+        "unit": "edge-loops"
+      }
+    ],
+    "limitation": "All counts and ratios are proposed starting ranges derived from visual references (S001-S119), not engine-benchmarked hard limits."
+  },
+  "typography": {
+    "fonts": [],
+    "intent": "Crisp bitmap/pixel sans-serif, arcade block display, and utilitarian monospace suited to diegetic world signage, retro camcorder/HUD timestamps, and wireframe presentation sheets.",
+    "metricsQualification": "No local font files or licenses are bundled in this 3D style draft; supply licensed local pixel/monospace fonts before running full theme completion."
+  },
+  "references": [
+    {
+      "id": "texture-01",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-01.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-02",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-02.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-03",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-03.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-04",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-04.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-05",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-05.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-06",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-06.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-07",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-07.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-08",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-08.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-09",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-09.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-10",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-10.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-11",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-11.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-12",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-12.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-13",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-13.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-14",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-14.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-15",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-15.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-16",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-16.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-17",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-17.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-18",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-18.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-19",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-19.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-20",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-20.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-21",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-21.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-22",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-22.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-23",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-23.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "texture-24",
+      "name": "",
+      "description": "",
+      "category": "texture",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/texture/texture-24.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-01",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-01.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-02",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-02.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-03",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-03.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-04",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-04.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-05",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-05.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-06",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-06.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-07",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-07.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-08",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-08.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-09",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-09.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "glyph-10",
+      "name": "",
+      "description": "",
+      "category": "glyph",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/glyph/glyph-10.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-01",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-01.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-02",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-02.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-03",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-03.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-04",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-04.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-05",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-05.svg",
+        "mediaType": "image/svg+xml"
+      }
+    },
+    {
+      "id": "emoji-06",
+      "name": "",
+      "description": "",
+      "category": "emoji",
+      "purpose": "illustrative-inspiration",
+      "requiredInWorkProducts": false,
+      "qualification": "",
+      "file": {
+        "path": "references/emoji/emoji-06.svg",
+        "mediaType": "image/svg+xml"
+      }
+    }
+  ],
+  "motion": {
+    "coordinateSpace": {
+      "width": 320,
+      "height": 180,
+      "unit": "reference"
+    },
+    "easing": {
+      "linear-turntable": "linear",
+      "ease-in-out-idle": "cubic-bezier(0.42, 0, 0.58, 1)",
+      "stepped-retro": "steps(12, end)"
+    },
+    "catalog": [
+      {
+        "id": "turntable-inspect",
+        "label": "Asset Turntable Orbit",
+        "family": "inspection-loop",
+        "description": "Steady 360-degree showcase rotation for auditing character silhouettes, pixel-aligned UVs, and modular prop dioramas (evidenced by S077, S113, S115, S116, S119).",
+        "durationMs": 4000,
+        "trigger": "showcase-loop",
+        "reducedResponse": "Hold clean three-quarter hero angle at static frame.",
+        "reducedProgress": 0.125,
+        "cadence": 1,
+        "subjects": [
+          {
+            "id": "asset-root",
+            "kind": "mesh-rig",
+            "paint": "surface-neutral"
+          }
+        ],
+        "sequence": [
+          {
+            "subject": "asset-root",
+            "response": "yaw-normalized",
+            "keyframes": [
+              {
+                "progress": 0,
+                "value": 0,
+                "easing": "linear-turntable"
+              },
+              {
+                "progress": 1,
+                "value": 1,
+                "easing": "linear-turntable"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "idle-bob",
+        "label": "Stepped Retro Idle Breath",
+        "family": "ambient-idle",
+        "description": "Compact vertical weight-shift loop matching retro low-poly idle cadence (evidenced by S018).",
+        "durationMs": 1200,
+        "trigger": "idle-loop",
+        "reducedResponse": "Hold neutral rest stance without vertical oscillation.",
+        "reducedProgress": 0,
+        "cadence": 1,
+        "subjects": [
+          {
+            "id": "torso-pelvis",
+            "kind": "mesh-rig",
+            "paint": "accent-warm"
+          }
+        ],
+        "sequence": [
+          {
+            "subject": "torso-pelvis",
+            "response": "vertical-offset-normalized",
+            "keyframes": [
+              {
+                "progress": 0,
+                "value": 0,
+                "easing": "stepped-retro"
+              },
+              {
+                "progress": 0.5,
+                "value": 1,
+                "easing": "ease-in-out-idle"
+              },
+              {
+                "progress": 1,
+                "value": 0,
+                "easing": "stepped-retro"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "limitation": "Motion references cover asset turntables, a compact mech idle cycle (S018), and eye-rigging studies (S043, S095); locomotion, combat impact, and interruption rules are intentionally omitted pending animation references."
+  },
+  "effects": [
+    {
+      "id": "nearest-neighbor-sampling",
+      "name": "Primary 64 px/m Point-Filtered Pixel Texel Sampling (Blender Closest)",
+      "intent": "Preserve razor-sharp square 64 px/m texels across primary Mode T1 pixel-art low-poly characters, foliage, props, and environments using simple matte EEVEE shaders without Linear/bilinear muddiness.",
+      "scope": "Primary default across all Blender EEVEE Image Texture nodes.",
+      "limitation": "Requires UV islands aligned cleanly to pixel grids; only override if an explicit non-pixel exception (Mode T2/T3) is requested."
+    },
+    {
+      "id": "alpha-clip-foliage",
+      "name": "Hard-Threshold Alpha-Cutout Cards",
+      "intent": "Render blocky foliage tufts, vines, fences, and mechanical grilles with crisp silhouettes and zero semi-transparent sorting artifacts.",
+      "scope": "Vegetation cards, wire fencing, fan cages, and fringe tips.",
+      "limitation": "Hard cutoff (proposed 0.5) offers no soft feathered transparency; relies on chunky silhouette art rather than thin wispy hair strands."
+    },
+    {
+      "id": "clean-crisp-eevee-output",
+      "name": "Crisp Native-Res EEVEE Output (External Post-Edit Ready)",
+      "intent": "Output sharp native-resolution Blender EEVEE renders with zero baked-in dithering, CRT scanlines, bloom, or vignette so all stylistic post-processing happens cleanly in external editing.",
+      "scope": "All final Blender EEVEE render outputs.",
+      "limitation": "Retro scanlines, dithering, and grading are intentionally deferred to external post-production rather than locked into Blender's Compositor."
+    }
+  ],
+  "provenance": {
+    "sources": [
+      "Local personal Pinterest 3D reference board export (123 files, 119 unique visual references S001-S119 + 4 exact duplicates), indexed locally in inputs/sources-index.json without redistributing third-party media."
+    ],
+    "qualification": "Authored original style synthesis derived from visual inspection of 118 decoded unique references plus metadata-only inspection of 1 undecodable HEIC file (S074). No third-party textures, meshes, shaders, or copyrighted characters are copied into this kit.",
+    "portabilityLimitations": [
+      "The 40 illustrative SVG slots (24 texture, 10 glyph, 6 emoji) and local fonts remain unauthored in this 3D rules-first draft; supply them only if compiling a full Theme Engine definition with theme.py finish.",
+      "Authored for Blender EEVEE (+Z up, -Y front, 64 px/m Closest pixel textures, simple matte shaders, bone-driven shape keys, crisp un-graded output); if later exporting to a game engine, convert axes on export and confirm target-engine support for shape-key drivers."
+    ]
+  }
+}

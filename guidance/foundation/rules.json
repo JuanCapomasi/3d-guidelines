@@ -1,0 +1,252 @@
+[
+  {
+    "id": "foundation.state-semantics",
+    "module": "usability-state",
+    "text": "Give controls and content regions explicit purposes, values and state transitions; expose enabled, disabled, focus, loading, empty, error and success states where they meaningfully apply.",
+    "rationale": "The state vocabulary describes usable behavior, not a requirement to display every state at once.",
+    "sourceIds": [
+      "astryx",
+      "open-intelligent-ui"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.state-pairing",
+    "module": "usability-state",
+    "text": "When a control changes state, keep its foreground, surface, boundary and feedback consistent as a pair; communicate essential state through more than color alone.",
+    "rationale": "A visual skin refines semantic states without deleting their meaning. Platform-specific implementation remains the adapter responsibility.",
+    "sourceIds": [
+      "astryx",
+      "oil-ui"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.content-resilience",
+    "module": "usability-state",
+    "text": "Validate representative long labels, translated content, text scaling, empty data and errors using the actual content and intended input methods.",
+    "rationale": "A default numeric value is a starting point, not evidence that content fits every recipient platform.",
+    "sourceIds": [
+      "oil-ui",
+      "taste-skill"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.spacing-ownership",
+    "module": "usability-state",
+    "text": "Let the parent composition own spacing between components while components own their internal spacing; preserve a deliberate hierarchy rather than accumulating unrelated margins.",
+    "rationale": "Shared spacing roles support composition without prescribing a universal grid or equal-edge aesthetic.",
+    "sourceIds": [
+      "oil-ui",
+      "open-intelligent-ui"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.units-boundary",
+    "module": "usability-state",
+    "text": "Keep portable intent and sparse refinements in the declared foundation units; let each platform adapter map them to concrete typography, spacing and state paints.",
+    "rationale": "There is one canonical profile and resolved values, not a second competing token store or one forced palette.",
+    "sourceIds": [
+      "design-md",
+      "astryx"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.content-hierarchy",
+    "module": "design-evidence",
+    "text": "Establish the intended task, concrete content and action hierarchy before choosing visual treatment; dense tools may legitimately expose several coordinated actions.",
+    "rationale": "Hierarchy should serve the work, not a mandatory hero or a fixed single-action composition.",
+    "sourceIds": [
+      "oil-ui",
+      "taste-skill"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.layer-composition",
+    "module": "design-evidence",
+    "text": "Distinguish foundation roles, reusable component contracts, composed patterns and optional capabilities; choose a composition appropriate to the product instead of imposing one layout everywhere.",
+    "rationale": "Adopting a structural distinction does not adopt an upstream framework or execution runtime.",
+    "sourceIds": [
+      "astryx",
+      "open-intelligent-ui",
+      "design-md"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.structural-directions",
+    "module": "design-evidence",
+    "text": "When comparing design directions, vary meaningful structure, geometry, material, hierarchy or interaction rather than treating a palette swap as a distinct design.",
+    "rationale": "Coherence can be restrained or maximal; the foundation does not prescribe one taste or theme identity.",
+    "sourceIds": [
+      "oil-ui",
+      "taste-skill"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.evidence-separation",
+    "module": "design-evidence",
+    "text": "Report functional checks, rendered review and unresolved tooling failures separately; a completed build or a failed screenshot tool does not establish visual acceptance.",
+    "rationale": "Evidence, judgment and required fixes should remain distinguishable.",
+    "sourceIds": [
+      "design-agent",
+      "oil-ui"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.representative-review",
+    "module": "design-evidence",
+    "text": "Review representative states and compositions at actual reading sizes and relevant responsive/platform conditions; record what was observed and what remains unreviewed.",
+    "rationale": "Sampled evidence must not be inflated into every-state, every-device or every-theme acceptance.",
+    "sourceIds": [
+      "oil-ui",
+      "design-agent",
+      "taste-skill"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.motion-purpose",
+    "module": "motion-lifecycle",
+    "text": "Use motion when it clarifies feedback, continuity, state or authored expression; retain a usable static experience and do not add motion solely to meet a quota.",
+    "rationale": "No mandatory animation count, cinematic treatment or perpetual movement is adopted.",
+    "sourceIds": [
+      "lottiefiles-motion",
+      "oil-ui",
+      "oil-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.motion-axes",
+    "module": "motion-lifecycle",
+    "text": "When specifying motion, declare input driver, time control, parameter space, interruption policy and static/reduced fallback independently.",
+    "rationale": "Ordinary native/vector motion, generated media and real-time effects can use the same intent vocabulary without requiring the same renderer.",
+    "sourceIds": [
+      "oil-motion",
+      "lottiefiles-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.deterministic-replay",
+    "module": "motion-lifecycle",
+    "text": "When a motion or effect needs reproducible review, make progress seekable and provide a stable seed for randomness; inspect meaningful start, middle, end and interruption checkpoints.",
+    "rationale": "Determinism helps compare behavior but does not certify the resulting aesthetics or encoded output.",
+    "sourceIds": [
+      "bang-motion",
+      "iart-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.motion-ownership",
+    "module": "motion-lifecycle",
+    "text": "Give each active motion/background/media instance one lifecycle owner; cancel obsolete targets, preserve intended continuity and clean up when hidden, replaced or destroyed.",
+    "rationale": "Continuity and interruption behavior should be explicit instead of creating duplicate running owners on reapplication.",
+    "sourceIds": [
+      "oil-motion",
+      "bang-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.motion-user-control",
+    "module": "motion-lifecycle",
+    "text": "When motion runs, respect live reduced-motion preferences, relevant visibility state and explicit pause/seek controls; do not require autoplay, sound or hidden-only controls as a baseline.",
+    "rationale": "A reduced/static alternative belongs to the integration, not merely to an animation helper.",
+    "sourceIds": [
+      "oil-motion",
+      "lottiefiles-motion",
+      "bang-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.motion-budget",
+    "module": "motion-lifecycle",
+    "text": "For optional media, cinematic work or shaders, budget actual display size, decoded resources and lifecycle before production; inspect encoded output when media is delivered and measure on representative targets.",
+    "rationale": "No universal GPU allowance, fixed device multiplier, atlas format, resolution or element quota is a performance guarantee. No new media renderer is required.",
+    "sourceIds": [
+      "oil-motion",
+      "iart-motion",
+      "lottiefiles-motion"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.provenance",
+    "module": "reference-provenance",
+    "text": "Record pinned source provenance, scope and license obligations for deliberately reused material; keep original synthesis distinguishable from copied code, assets or templates.",
+    "rationale": "A public preview or repository-level license does not independently qualify every linked asset or source file.",
+    "sourceIds": [
+      "taste-skill",
+      "design-md",
+      "shader-study",
+      "forge-metadata"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.reference-boundary",
+    "module": "reference-provenance",
+    "text": "Keep study payloads separate from first-party runtime, builds and portable output; canonize durable conclusions rather than making temporary references executable inputs.",
+    "rationale": "This pack redistributes authored synthesis and source metadata only, not reference scripts, skills, illustrations or templates.",
+    "sourceIds": [
+      "oil-ui",
+      "oil-motion",
+      "design-md"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.conditional-capabilities",
+    "module": "reference-provenance",
+    "text": "Declare omitted or optional capabilities explicitly; media, cinematic motion, shaders and theme-specific visual references remain conditional on a concrete product need.",
+    "rationale": "Hub inventories, linked skill counts, screenshots and metadata are not claims that all linked packs or shader source were reviewed.",
+    "sourceIds": [
+      "iart-motion",
+      "shader-study",
+      "forge-metadata",
+      "theme-evidence"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  },
+  {
+    "id": "foundation.advisory-adoption",
+    "module": "reference-provenance",
+    "text": "Treat these modules as inert scoped human guidance: map recipient paths deliberately before adoption and keep authority with the recipient project owner.",
+    "rationale": "No governing contract, provider setup, executable hook, policy engine or automatic activation is installed by this package.",
+    "sourceIds": [
+      "henxels",
+      "modern-web-guidance"
+    ],
+    "level": "advisory",
+    "enforcement": "human-review-only"
+  }
+]

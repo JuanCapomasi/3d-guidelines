@@ -1,0 +1,531 @@
+{
+  "type": "object",
+  "properties": {
+    "identity": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "emotionalIntent": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string"
+        },
+        "contrast": {
+          "type": "string"
+        },
+        "avoid": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "emotionalIntent",
+        "signature",
+        "contrast",
+        "avoid"
+      ],
+      "additionalProperties": false
+    },
+    "artDirection": {
+      "type": "object",
+      "properties": {
+        "medium": {
+          "type": "string"
+        },
+        "era": {
+          "type": "string"
+        },
+        "influences": {
+          "type": "string"
+        },
+        "abstraction": {
+          "type": "string"
+        },
+        "markMaking": {
+          "type": "string"
+        },
+        "silhouette": {
+          "type": "string"
+        },
+        "proportions": {
+          "type": "string"
+        },
+        "shapeLanguage": {
+          "type": "string"
+        },
+        "ornament": {
+          "type": "string"
+        },
+        "composition": {
+          "type": "string"
+        },
+        "negativeSpace": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "medium",
+        "era",
+        "influences",
+        "abstraction",
+        "markMaking",
+        "silhouette",
+        "proportions",
+        "shapeLanguage",
+        "ornament",
+        "composition",
+        "negativeSpace"
+      ],
+      "additionalProperties": false
+    },
+    "color": {
+      "type": "object",
+      "properties": {
+        "paletteLogic": {
+          "type": "string"
+        },
+        "roleRelationships": {
+          "type": "string"
+        },
+        "lightMode": {
+          "type": "string"
+        },
+        "darkMode": {
+          "type": "string"
+        },
+        "reducedColors": {
+          "type": "string"
+        },
+        "colorSpace": {
+          "type": "string"
+        },
+        "toneMapping": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "paletteLogic",
+        "roleRelationships",
+        "lightMode",
+        "darkMode",
+        "reducedColors",
+        "colorSpace",
+        "toneMapping"
+      ],
+      "additionalProperties": false
+    },
+    "materials": {
+      "type": "object",
+      "properties": {
+        "substance": {
+          "type": "string"
+        },
+        "surfaceFinish": {
+          "type": "string"
+        },
+        "roughness": {
+          "type": "string"
+        },
+        "metallic": {
+          "type": "string"
+        },
+        "specular": {
+          "type": "string"
+        },
+        "transmission": {
+          "type": "string"
+        },
+        "subsurface": {
+          "type": "string"
+        },
+        "emission": {
+          "type": "string"
+        },
+        "normalDetail": {
+          "type": "string"
+        },
+        "displacement": {
+          "type": "string"
+        },
+        "textureScale": {
+          "type": "string"
+        },
+        "weathering": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "substance",
+        "surfaceFinish",
+        "roughness",
+        "metallic",
+        "specular",
+        "transmission",
+        "subsurface",
+        "emission",
+        "normalDetail",
+        "displacement",
+        "textureScale",
+        "weathering"
+      ],
+      "additionalProperties": false
+    },
+    "modeling": {
+      "type": "object",
+      "properties": {
+        "units": {
+          "type": "string"
+        },
+        "axes": {
+          "type": "string"
+        },
+        "scale": {
+          "type": "string"
+        },
+        "topology": {
+          "type": "string"
+        },
+        "bevels": {
+          "type": "string"
+        },
+        "detailBudget": {
+          "type": "string"
+        },
+        "instancing": {
+          "type": "string"
+        },
+        "levelOfDetail": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "units",
+        "axes",
+        "scale",
+        "topology",
+        "bevels",
+        "detailBudget",
+        "instancing",
+        "levelOfDetail"
+      ],
+      "additionalProperties": false
+    },
+    "lighting": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "fill": {
+          "type": "string"
+        },
+        "rim": {
+          "type": "string"
+        },
+        "environment": {
+          "type": "string"
+        },
+        "shadowQuality": {
+          "type": "string"
+        },
+        "bounce": {
+          "type": "string"
+        },
+        "exposure": {
+          "type": "string"
+        },
+        "timeOfDay": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "fill",
+        "rim",
+        "environment",
+        "shadowQuality",
+        "bounce",
+        "exposure",
+        "timeOfDay"
+      ],
+      "additionalProperties": false
+    },
+    "camera": {
+      "type": "object",
+      "properties": {
+        "projection": {
+          "type": "string"
+        },
+        "focalLength": {
+          "type": "string"
+        },
+        "framing": {
+          "type": "string"
+        },
+        "perspective": {
+          "type": "string"
+        },
+        "depthOfField": {
+          "type": "string"
+        },
+        "movement": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "projection",
+        "focalLength",
+        "framing",
+        "perspective",
+        "depthOfField",
+        "movement"
+      ],
+      "additionalProperties": false
+    },
+    "world": {
+      "type": "object",
+      "properties": {
+        "setting": {
+          "type": "string"
+        },
+        "mood": {
+          "type": "string"
+        },
+        "atmosphere": {
+          "type": "string"
+        },
+        "scaleCues": {
+          "type": "string"
+        },
+        "spatialRhythm": {
+          "type": "string"
+        },
+        "fog": {
+          "type": "string"
+        },
+        "particles": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "setting",
+        "mood",
+        "atmosphere",
+        "scaleCues",
+        "spatialRhythm",
+        "fog",
+        "particles"
+      ],
+      "additionalProperties": false
+    },
+    "graphics": {
+      "type": "object",
+      "properties": {
+        "typography": {
+          "type": "string"
+        },
+        "symbols": {
+          "type": "string"
+        },
+        "illustrations": {
+          "type": "string"
+        },
+        "labels": {
+          "type": "string"
+        },
+        "decals": {
+          "type": "string"
+        },
+        "states": {
+          "type": "string"
+        },
+        "focus": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "typography",
+        "symbols",
+        "illustrations",
+        "labels",
+        "decals",
+        "states",
+        "focus"
+      ],
+      "additionalProperties": false
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "timing": {
+          "type": "string"
+        },
+        "easing": {
+          "type": "string"
+        },
+        "anticipation": {
+          "type": "string"
+        },
+        "impact": {
+          "type": "string"
+        },
+        "interruption": {
+          "type": "string"
+        },
+        "loop": {
+          "type": "string"
+        },
+        "reducedMotion": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "timing",
+        "easing",
+        "anticipation",
+        "impact",
+        "interruption",
+        "loop",
+        "reducedMotion"
+      ],
+      "additionalProperties": false
+    },
+    "effects": {
+      "type": "object",
+      "properties": {
+        "shaders": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "string"
+        },
+        "compositing": {
+          "type": "string"
+        },
+        "postProcessing": {
+          "type": "string"
+        },
+        "bypass": {
+          "type": "string"
+        },
+        "fallback": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "shaders",
+        "parameters",
+        "compositing",
+        "postProcessing",
+        "bypass",
+        "fallback"
+      ],
+      "additionalProperties": false
+    },
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "renderer": {
+          "type": "string"
+        },
+        "targetUnits": {
+          "type": "string"
+        },
+        "performanceBudget": {
+          "type": "string"
+        },
+        "dependencies": {
+          "type": "string"
+        },
+        "assetRights": {
+          "type": "string"
+        },
+        "validationViews": {
+          "type": "string"
+        },
+        "limitations": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "renderer",
+        "targetUnits",
+        "performanceBudget",
+        "dependencies",
+        "assetRights",
+        "validationViews",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "when": {
+            "type": "string"
+          },
+          "avoid": {
+            "type": "string"
+          },
+          "verify": {
+            "type": "string"
+          },
+          "fallback": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "title",
+          "body",
+          "why",
+          "when",
+          "avoid",
+          "verify",
+          "fallback",
+          "evidence",
+          "tags"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "identity",
+    "artDirection",
+    "color",
+    "materials",
+    "modeling",
+    "lighting",
+    "camera",
+    "world",
+    "graphics",
+    "motion",
+    "effects",
+    "delivery",
+    "rules"
+  ],
+  "additionalProperties": false
+}

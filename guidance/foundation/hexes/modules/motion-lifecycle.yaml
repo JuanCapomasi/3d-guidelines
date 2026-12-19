@@ -1,0 +1,26 @@
+contract: open-clank-hexes/v2
+hexes:
+  - hex: "Use motion when it clarifies feedback, continuity, state or authored expression; retain a usable static experience and do not add motion solely to meet a quota."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.motion-purpose. Advisory human review only. No mandatory animation count, cinematic treatment or perpetual movement is adopted. Sources: lottiefiles-motion, oil-ui, oil-motion."
+  - hex: "When specifying motion, declare input driver, time control, parameter space, interruption policy and static/reduced fallback independently."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.motion-axes. Advisory human review only. Ordinary native/vector motion, generated media and real-time effects can use the same intent vocabulary without requiring the same renderer. Sources: oil-motion, lottiefiles-motion."
+  - hex: "When a motion or effect needs reproducible review, make progress seekable and provide a stable seed for randomness; inspect meaningful start, middle, end and interruption checkpoints."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.deterministic-replay. Advisory human review only. Determinism helps compare behavior but does not certify the resulting aesthetics or encoded output. Sources: bang-motion, iart-motion."
+  - hex: "Give each active motion/background/media instance one lifecycle owner; cancel obsolete targets, preserve intended continuity and clean up when hidden, replaced or destroyed."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.motion-ownership. Advisory human review only. Continuity and interruption behavior should be explicit instead of creating duplicate running owners on reapplication. Sources: oil-motion, bang-motion."
+  - hex: "When motion runs, respect live reduced-motion preferences, relevant visibility state and explicit pause/seek controls; do not require autoplay, sound or hidden-only controls as a baseline."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.motion-user-control. Advisory human review only. A reduced/static alternative belongs to the integration, not merely to an animation helper. Sources: oil-motion, lottiefiles-motion, bang-motion."
+  - hex: "For optional media, cinematic work or shaders, budget actual display size, decoded resources and lifecycle before production; inspect encoded output when media is delivered and measure on representative targets."
+    in: ["./theme/**","./foundation/**"]
+    level: warn
+    why: "foundation.motion-budget. Advisory human review only. No universal GPU allowance, fixed device multiplier, atlas format, resolution or element quota is a performance guarantee. No new media renderer is required. Sources: oil-motion, iart-motion, lottiefiles-motion."

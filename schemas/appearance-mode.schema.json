@@ -1,0 +1,376 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:theme-engine:appearance-mode:1",
+  "title": "Independent appearance request and concrete mode-intent record",
+  "description": "Ontology only. A mode-intent record is not generated theme paint or visual qualification. Cross-reference, selected-pigment, lock and constraint integrity requires the supplied normalization context.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/record"
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^(?!(?:__proto__|constructor|prototype)$)[A-Za-z0-9][A-Za-z0-9._:/-]{0,127}$"
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        }
+      }
+    },
+    "roleOverride": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "pigmentId": {
+          "$ref": "#/$defs/id"
+        },
+        "lightness": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "chromaScale": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        }
+      }
+    },
+    "roleMap": {
+      "type": "object",
+      "maxProperties": 64,
+      "propertyNames": {
+        "$ref": "#/$defs/id"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/roleOverride"
+      }
+    },
+    "modeOverrides": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "light": {
+          "$ref": "#/$defs/roleMap"
+        },
+        "dark": {
+          "$ref": "#/$defs/roleMap"
+        }
+      }
+    },
+    "targets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "surface",
+        "ink",
+        "elevation",
+        "highlight"
+      ],
+      "properties": {
+        "surface": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "ink": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "elevation": {
+          "enum": [
+            "shadow-led",
+            "edge-led"
+          ]
+        },
+        "highlight": {
+          "const": "lighter-than-material"
+        }
+      }
+    },
+    "monochrome": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode",
+            "pigmentId"
+          ],
+          "properties": {
+            "mode": {
+              "const": "hue"
+            },
+            "pigmentId": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "const": "grayscale"
+            }
+          }
+        }
+      ]
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "kind",
+        "themeRef",
+        "paletteRef",
+        "modeProfileRef"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "themeRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "paletteRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "modeProfileRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "requestedMode": {
+          "enum": [
+            "light",
+            "dark",
+            "system"
+          ],
+          "default": "system"
+        },
+        "scheme": {
+          "enum": [
+            "full",
+            "5",
+            "3",
+            "2",
+            "monochrome"
+          ],
+          "default": "full"
+        },
+        "monochrome": {
+          "$ref": "#/$defs/monochrome"
+        },
+        "overrides": {
+          "$ref": "#/$defs/roleMap"
+        },
+        "kind": {
+          "const": "appearance-mode-request"
+        },
+        "themeOverrides": {
+          "$ref": "#/$defs/modeOverrides"
+        },
+        "paletteOverrides": {
+          "$ref": "#/$defs/modeOverrides"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "scheme"
+            ],
+            "properties": {
+              "scheme": {
+                "const": "monochrome"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "monochrome"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "monochrome"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "kind",
+        "themeRef",
+        "paletteRef",
+        "modeProfileRef",
+        "requestedMode",
+        "resolvedMode",
+        "scheme",
+        "overrides",
+        "profileDigest",
+        "profileTargets",
+        "qualification",
+        "intentDigest"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "themeRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "paletteRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "modeProfileRef": {
+          "$ref": "#/$defs/reference"
+        },
+        "requestedMode": {
+          "enum": [
+            "light",
+            "dark",
+            "system"
+          ],
+          "default": "system"
+        },
+        "scheme": {
+          "enum": [
+            "full",
+            "5",
+            "3",
+            "2",
+            "monochrome"
+          ],
+          "default": "full"
+        },
+        "monochrome": {
+          "$ref": "#/$defs/monochrome"
+        },
+        "overrides": {
+          "$ref": "#/$defs/roleMap"
+        },
+        "kind": {
+          "const": "appearance-mode-record"
+        },
+        "resolvedMode": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "profileDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "profileTargets": {
+          "$ref": "#/$defs/targets"
+        },
+        "qualification": {
+          "const": {
+            "rendering": "not-integrated",
+            "contrast": "not-evaluated",
+            "visual": "unreviewed"
+          }
+        },
+        "intentDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "scheme"
+            ],
+            "properties": {
+              "scheme": {
+                "const": "monochrome"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "monochrome"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "monochrome"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "revision",
+        "targets",
+        "roleDefaults"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "targets": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "light",
+            "dark"
+          ],
+          "properties": {
+            "light": {
+              "$ref": "#/$defs/targets"
+            },
+            "dark": {
+              "$ref": "#/$defs/targets"
+            }
+          }
+        },
+        "roleDefaults": {
+          "$ref": "#/$defs/modeOverrides"
+        }
+      }
+    }
+  }
+}

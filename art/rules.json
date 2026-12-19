@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "name": "Tactile Retro Low-Poly",
+    "emotionalIntent": "Intimate, handmade, and nostalgically expressive late-1990s to early-2000s 3D craft where visible polygonal facets and low-resolution painted or pixelated surfaces feel deliberate, warm, and atmospheric rather than technically incomplete.",
+    "signature": "Radical geometric economy paired with matte, texture-driven pixel-art storytelling: Stylized Anime/PS1 proportions, chunky angular silhouettes, sculpted hair and garment shells, true 3D facial structure (concave outward-angled eye sockets plus 3D mouth with individually notched teeth and tongue), and crisp 64 px/m nearest-neighbor pixel atlases rendered cleanly in Blender EEVEE.",
+    "contrast": "Expressive, clean-silhouetted Stylized Anime/PS1 characters set against grounded, atmospheric, or cozy modular pixel-textured environments; crisp planar facets juxtaposed with visible 64 px/m nearest-neighbor texel grain; muted overcast or dim spatial backdrops punctuated by isolated warm practical light pools or bold character accents.",
+    "avoid": "Flat painted-only faces, painted-on 2D eyes or mouths, unified featureless teeth strips on hero characters, smooth high-poly subdivision curves, glossy plastic PBR specular highlights, blurry Linear/bilinearly upscaled textures, complex procedural shaders competing with pixel textures, baked-in CRT/dither/bloom post-processing in Blender renders, realistic wispy hair cards, and averaging distinct cozy, gritty, and neon variants into a bland middle ground."
+  },
+  "artDirection": {
+    "medium": "Blender-authored real-time low-poly 3D polygonal meshes textured primarily with crisp nearest-neighbor (Closest) pixel-art diffuse atlases (Mode T1, primary default for both characters and environments); retro downsampled photo-weathered textures (Mode T2) and chunky hand-painted/gradient ramps (Mode T3) are retained only as explicit opt-in secondary exceptions.",
+    "era": "Late-1990s to mid-2000s console and handheld 3D craft (PlayStation 1, Nintendo 64, Dreamcast, PlayStation 2, Nintendo DS, PSP, and modern #256fes retro-revival).",
+    "influences": "Low-poly anime action-adventure games, atmospheric early-2000s urban exploration and survival-horror environments, crisp pixel-textured indie 3D dioramas, and strict-budget low-poly craft challenges (#256fes).",
+    "abstraction": "High geometric simplification with selective representational fidelity: macro anatomy and architecture reduce to clear planar wedges, blocks, and stepped silhouettes, while character faces retain true 3D low-poly structure (concave meshed eyes set inside slightly outward-angled eye socket holes plus a 3D mouth cavity with individually notched upper/lower teeth and a 3D tongue) and surface storytelling (blush, signage, stains, fasteners, mortar, folds) lives inside crisp 64 px/m nearest-neighbor pixel textures.",
+    "markMaking": "Primary Mode T1: crisp 64 px/m nearest-neighbor pixel-art texel blocks snapped cleanly to polygon boundaries with hard edges and occasional ordered or hand-placed pixel dithering (spanning both bright cozy palettes and dark gritty/rusted palettes); opt-in exceptions only for downsampled photo grit (Mode T2) or chunky painterly brushwork/UV gradient cuts (Mode T3).",
+    "silhouette": "Unmistakable at distance and in neutral clay: oversized hair wedges, flared cuffs/boots/skirts, peaked collars, protruding architectural trims, pipes, and hard-edged cutout foliage clusters break the outer contour with clean angular turns rather than rounded tubes.",
+    "proportions": "Primary default: Stylized Anime/PS1 proportions (4.5-6.0 heads tall, proposed starting height 1.55-1.75 m in Blender, with pointed wedge chin, tapered waist, slightly enlarged expressive head, and chunky cuffs/boots). Secondary character overrides only when a specific design calls for them: chibi/handheld (2.5-3.5 heads, 1.10-1.35 m) or gritty/armored humanoid (5.5-7.0 heads). Environments use slightly chunky, human-readable modular proportions where door frames, trim, pipes, and furniture thicken slightly so silhouettes hold cleanly alongside 64 px/m pixel art.",
+    "shapeLanguage": "Angular wedges, tapered prisms, octagonal or hexagonal limb tubes, chamfered boxes, stepped polygonal foliage clusters, and crisp A-line triangular garment cones; avoid perfectly spherical balls or soft blobby bevels.",
+    "ornament": "Sparse geometric protrusions reserved for silhouette-defining accessories (belts, straps, collars, hair bows, lanterns, overhead pipes, street signs, roof vents); flat secondary trim, buttons, pockets, stickers, stitching, and grime are painted directly into the albedo.",
+    "composition": "Readable figure-ground separation driven by value grouping and silhouette framing: characters claim clear negative space or contrast cleanly against architectural doorways, tiled corridors, or dusk skies; props cluster in storytelling islands (dumpster with cans/bags, campsite around lantern, lockers beside tables).",
+    "negativeSpace": "Generous flat or softly value-graded planes across walls, floors, skirts, jackets, and sky domes give busy pixel clusters, painted faces, and signage room to breathe."
+  },
+  "color": {
+    "paletteLogic": "Three intentional palette families kept distinct by scene mood rather than blended: (1) Cozy Pixel Daylight using muted sage/teal, warm wood/terracotta, cream, and sunlit greens; (2) Retro Urban Overcast & Liminal using dusty concrete grays, weathered olive/ochre, rust brown, charcoal shadow, and isolated sodium/fluorescent/CRT practicals; (3) Y2K / Stylized Character Pop using clean pastel or high-chroma character accents (blush pink, cyan, cobalt, crimson, acid lime) anchored by deep ink-charcoal neutrals.",
+    "roleRelationships": "Separate material albedo from scene lighting: keep background architecture lower in chroma and tighter in mid-value range so character face planes, hair silhouettes, eyes, and focal light sources carry the strongest value and saturation contrast. Shift shadows cooler or slightly purplish/teal rather than muddy pure black unless explicitly inside deep horror interiors.",
+    "lightMode": "Bright overcast daylight or crisp sun-dappled stylized outdoors with airy mid-high ground values, clean sky/horizon backdrops, cool ambient shadows, and warm painted edge highlights on foliage, plaster, and character clothing.",
+    "darkMode": "Dim dusk, night, or enclosed interiors built on deep charcoal/indigo/olive shadows with localized warm amber, sickly fluorescent green-white, or cyan/magenta screen pools; keep focal character faces readable via gentle bounce or directional key without flattening surrounding darkness.",
+    "reducedColors": "Maintain full silhouette and face legibility in 2-to-5-tone or near-monochrome schemes (as in dark-steel pixel armor, dusk camps, and silhouetted turntables) by assigning distinct value bands to head/face, torso, limbs, and ground plane.",
+    "colorSpace": "Author diffuse textures in sRGB and treat painted albedo values as the primary visual truth; avoid aggressive filmic desaturation or heavy post-grade curves that wash out deliberate pixel-art colors.",
+    "toneMapping": "Neutral or lightly shouldered tone response that preserves crisp brights on practical bulbs, specular-free pastel skin, and pixel-art chroma; do not apply heavy cinematic contrast crushing except in deliberate horror/CRT variants."
+  },
+  "materials": {
+    "substance": "Matte painted wood, plastered concrete, weathered brick, worn painted metal, stiff woven cloth, soft matte skin, and stylized foliage cards; everything feels tactile, dry, and hand-crafted rather than slick or synthetic.",
+    "surfaceFinish": "Unvarnished matte to dry eggshell across nearly all characters, props, and architecture; specular shine is painted into the diffuse texture (such as hair bands, eye catchlights, or metal scratches) instead of driven by glossy real-time reflections.",
+    "roughness": "High matte roughness by default (proposed starting range 0.80-0.98 for diffuse/PBR pipelines, or pure unlit/Lambert shading); lower roughness (proposed starting range 0.15-0.35) is reserved strictly for explicit water surfaces, glass/CRT screens, or isolated wet accents.",
+    "metallic": "Keep metallic at 0.0 for default matte workflows and communicate armor, pipes, cans, or hardware through painted light-to-dark value ramps and edge highlights; if a PBR metallic value is used on dark industrial steel or vehicles, pair it with high roughness (proposed starting range 0.55-0.80) so reflections stay broad and non-chrome.",
+    "specular": "Suppressed or disabled (proposed starting specular factor 0.0-0.15) to eliminate modern plastic rim glare on low-poly faces, hair, and brick walls.",
+    "transmission": "Rare and simplified: use opaque painted glass with bright highlights or simple semi-transparent panes for windows and cabinets; for pond/puddle water, pair low-res planar reflection or crisp pixel-broken sky reflection with matte surrounding banks.",
+    "subsurface": "Disabled by default; express skin warmth and thin-ear/cheek softness through painted diffuse blush and gentle hue shifts rather than real-time subsurface scattering.",
+    "emission": "Strict accent role only: reserve self-illumination for motivated practicals (lanterns, caged bulbs, fluorescent ceiling tubes, CRT monitors, neon storefront signs, fireflies/embers, and glowing eyes in dark variants) so emissive pixels never muddy the overall value hierarchy.",
+    "normalDetail": "Avoid normal maps in pixel-texel (T1) and ultra-low/hand-painted (T3) assets where geometry planes and painted albedo define form; allow light, low-resolution normal detail only as an explicit option in gritty retro-vehicle or PS2-era realistic architecture variants.",
+    "displacement": "None; never rely on height-map tessellation or parallax displacement—Silhouette edges are modeled explicitly in low-poly geometry.",
+    "textureScale": "Locked baseline pixel texel density of 64 px/m (pixels per meter) across environments, props, and character bodies/clothing using Blender Closest (nearest-neighbor) interpolation on power-of-two atlases (typically 64x64 to 512x512 px; e.g., a 2 m x 2 m wall bay maps cleanly to 128x128 px). Reserve 20-35% of a character's single pixel atlas (or an elevated face texel density) for the head, concave eyes, individually notched teeth, and 3D mouth interior so facial expressions stay razor-sharp.",
+    "weathering": "Baked directly into diffuse atlases: corner grime, water-stain streaks below ledges, chipped paint along pixel edges, rust patches on metal dumpsters/corridors, and subtle fabric crease darkening; keep stylized/cute characters clean with selective seam/fold darkening unless placed in a gritty horror variant."
+  },
+  "modeling": {
+    "units": "Metric real-world scale in Blender (meters, m) with applied (1, 1, 1) scale so characters, doors, props, and vehicles snap consistently across modular environments at 64 px/m texel density; default Stylized Anime/PS1 character height 1.55-1.75 m.",
+    "axes": "Blender right-handed Z-up coordinate system: +Z is Up, -Y is character Front (facing camera in Front Orthographic view), +X is character Left (viewer Right). Apply object transforms before rigging, normal editing, or export.",
+    "scale": "Chunky, readable macro scale: thin elements (straps, railings, blades, window mullions, fingers, pipes, eyelid rims, notched teeth) are thickened slightly (proposed starting minimum visual thickness 2-4 cm in world space for environment trim) so they never sub-pixel alias or break into noisy slivers.",
+    "topology": "Clean, low-density quad-and-triangle Blender topology prioritizing silhouette edges, true 3D facial structure, and bone-driven deformation: octagonal/hexagonal limbs, collapsed inner elbow/knee creases with 2-3 outer bend loops where budget permits, clean diamond/star back-of-knee flow, wrist joint positioned slightly above thumb base with a long thumb bone, concave inset meshed eyes inside eye socket holes angled slightly outward to the sides, and a recessed 3D mouth cavity containing individually notched 3D upper/lower teeth, gums, and a 3D tongue rigged with bone-driven shape keys.",
+    "bevels": "Avoid soft multi-segment bevels; use crisp single-step chamfers or hard 90-degree edges so planar shading breaks and painted pixel edge highlights catch the eye cleanly.",
+    "detailBudget": "Proposed starting triangle budgets adjusted for true 3D eyes and individually notched 3D teeth/mouth interiors: primary Stylized Anime/PS1 characters 1,200-3,500 tris (allocating roughly 250-450 tris to concave outward-angled eye sockets, eyelids, mouth cavity, individually notched teeth, gums, and tongue); higher-deformation hero quad characters 3,500-6,000 tris; distant background NPCs or tiny creatures without interior mouths 250-700 tris; small props 40-500 tris; hero vehicles and modular prop dioramas 250-1,200 tris.",
+    "instancing": "Reuse modular architectural panels (wall bays, door frames, floor slabs, lockers, curbstones, streetlamps, trees, trash bags, cans) sharing 1-3 compact power-of-two texture atlases so large spaces feel dense without exploding unique texture budgets.",
+    "levelOfDetail": "Proposed starting approach: because base meshes are already ultra-economical, rely primarily on clean draw-distance fog fade or simple silhouette cards for far background trees/buildings rather than complex multi-tier LOD morphing that breaks facet readability."
+  },
+  "lighting": {
+    "key": "Clear, readable primary light matched to scene mode: broad soft directional sunlight/overcast top-down light for daylight outdoors and cozy interiors, or single motivated practical lamps (ceiling fluorescents, caged bulbs, lanterns, streetlamps) for moody interiors and dusk/night scenes.",
+    "fill": "Restrained cool-tinted ambient fill (proposed starting key-to-fill contrast gentle in cozy/overcast scenes, deep and steep in moody horror/night corridors) so shadows retain color and character faces never turn pitch black unless dramatically shadowed.",
+    "rim": "Minimal or omitted in default diffuse/unlit retro scenes; when used in dark environments, keep rim light subtle and motivated by moonlight, streetlamps, or screen glow rather than studio three-point glamour lighting.",
+    "environment": "Simple skybox domes (painted gradient clouds, overcast slate sky, or starry night void) and flat-tinted ambient hemisphere light; avoid high-frequency HDRI chrome reflections.",
+    "shadowQuality": "Soft blob/projected ground shadows, crisp low-res shadow maps, or baked vertex/lightmap ambient occlusion in architectural corners and under furniture; avoid hyper-sharp raytraced micro-shadows that fight coarse geometry.",
+    "bounce": "Warm-or-cool painted/baked indirect bounce tinted by nearby surfaces (e.g., warm lantern spill on tent walls, green-cyan fluorescent wash on concrete tiles, cool sky bounce on outdoor foliage) rather than noisy real-time path-traced GI.",
+    "exposure": "Steady, conservative mid-key exposure with no aggressive auto-exposure pumping; allow small practical fixtures to reach crisp near-white while keeping midtone pixel textures clearly legible.",
+    "timeOfDay": "Three primary anchors: overcast midday/afternoon for nostalgic urban streets, crisp sunny afternoon for bright stylized nature/plaster scenes, and twilight/late-night for atmospheric camps, neon alleys, underpasses, and interior rooms."
+  },
+  "camera": {
+    "projection": "Standard perspective projection for playable/narrative scenes and character portraits; orthographic or narrow-FOV three-quarter isometric views for diorama props, modular kit showcases, and wireframe/UV inspection sheets.",
+    "focalLength": "Proposed starting ranges: 35-50 mm equivalent for everyday third-person/first-person exploration and candid character close-ups; 50-85 mm equivalent for clean character turnarounds and prop dioramas with minimal lens distortion.",
+    "framing": "Intimate eye-level or slightly low/high three-quarter angles that showcase angular facial planes, hair silhouettes, and receding architectural corridors or cozy cutaway rooms.",
+    "perspective": "Grounded human-height perspective in urban/interior environments (emphasizing leading corridor lines, alleys, staircases, and doorways) paired with tabletop miniature three-quarter elevation for isolated prop/terrain dioramas.",
+    "depthOfField": "Off by default—keep both foreground character facets and pixelated/gritty background architecture crisp; apply mild camera haze/distance fog rather than shallow modern bokeh blur.",
+    "movement": "Deliberate, restrained camera motion (steady turntable orbits for asset review, grounded first-person/third-person traversal, or locked retro fixed-angle security/camcorder framing) without frantic cinematic lens shake."
+  },
+  "world": {
+    "setting": "Everyday liminal, urban, industrial, and cozy-fantasy spaces—back-alleys, tiled underpasses, break rooms, dorm/bedroom interiors, laundromats, snowy streets, wooded roads, night campsites, mossy rock clearings, and cluttered alleys—treated as intimate, lived-in dioramas.",
+    "mood": "Quietly nostalgic, slightly melancholic or eerie in dim urban/night spaces, and warm, playful, or quirky in bright pixel-cozy and anime-styled scenes.",
+    "atmosphere": "Tactile air density achieved through muted distant value compression, subtle cool/warm distance fog, skybox mood, and visible light falloff from practical lamps.",
+    "scaleCues": "Grounded mundane anchors: standard doorways, lockers, tiled grids, curb stones, folding camp chairs, vending machines, soda cans, traffic signs, railings, wooden fences, and layered foliage tufts immediately fix human scale.",
+    "spatialRhythm": "Alternating clean structural expanses (tiled floors, concrete walls, roads, flat skies) with tight storytelling prop clusters (trash bags/cans beside a dumpster, desk monitors and scattered papers, lanterns and camp gear) and repeating architectural bays.",
+    "fog": "Linear or gentle exponential distance fog in overcast, snowy, industrial, and twilight exteriors (proposed starting onset at mid-ground architectural bays) to blend low-poly horizons smoothly into the skybox.",
+    "particles": "Ultra-economical low-poly or crisp square/pixel particles only where directly motivated: tiny fire embers/sparks, single glowing fireflies, sparse floating dust, or simple steam/smoke wisps (proposed starting cap: handful of particles per focal prop, e.g., 4-12 active elements)."
+  },
+  "graphics": {
+    "typography": "Crisp bitmap/pixel sans-serif, blocky arcade display, or utilitarian monospace for diegetic street signage, camcorder timestamps, door labels, and wireframe budget callouts.",
+    "symbols": "Simple high-contrast pictograms, road signs, hazard icons, stencil numbers, and painted shirt/emblem decals rendered at matching low texture resolution.",
+    "illustrations": "Flat graphic prints, posters, stickers, and anime/mascot decals baked cleanly onto clothing, monitors, shop signs, and cluttered tabletops.",
+    "labels": "Diegetic world labeling (cell door plaques, shop banners, Japanese vertical signboards, warning triangles, retro HP/time overlays) integrated into the scene texture budget.",
+    "decals": "Flat painted or alpha-cutout overlays for posters, graffiti, floor litter, manhole covers, and signage; keep decal texel density consistent with the underlying wall or prop.",
+    "states": "",
+    "focus": ""
+  },
+  "motion": {
+    "timing": "Snappy, readable retro cadence: proposed starting step rate of 12-24 fps (or crisp stepped interpolation) for stylized pixel-3D idle loops and mechanical cycles, with smooth continuous rotation reserved for inspection turntables.",
+    "easing": "Clean linear rotation for asset turntables; crisp ease-in-out bobbing for subtle idle breathing/weight shift; abrupt stepped transitions for eye-blink texture swaps.",
+    "anticipation": "",
+    "impact": "",
+    "interruption": "",
+    "loop": "Seamless compact loops for turntables, idle weight-shifts, spinning fan blades, flickering practical lights, and 2-4 frame UV-offset eye blinks.",
+    "reducedMotion": "Every character and environment must hold complete identity, silhouette clarity, and mood in a static neutral or posed frame with animated loops, camera orbits, and CRT scanline flicker paused."
+  },
+  "effects": {
+    "shaders": "Simple, texture-first Blender EEVEE shaders so painted 64 px/m pixel textures carry the visual weight: Principled BSDF with Roughness 0.80-0.98 and Specular IOR Level 0.0-0.15 (or plain Diffuse BSDF / unlit Emission mix) with Image Texture interpolation set to Closest and Alpha Clip for foliage/grates. Avoid complex procedural shader trees; keep inverted-hull outlines off by default.",
+    "parameters": "Proposed starting Blender EEVEE shader controls: Image Texture interpolation locked to Closest (nearest-neighbor), Roughness 0.80-0.98, Specular IOR Level 0.0-0.15, shading normals authored per-part (clean custom/rim normals around concave eye sockets and 3D lips), Alpha Clip threshold 0.5, and vertex color AO multiply strength 0.2-0.6.",
+    "compositing": "Crisp native-resolution straight renders directly from Blender EEVEE with sharp polygon silhouettes and razor-sharp Closest pixel textures—no downscaled viewport pixelation, CRT scanlines, or baked-in grading—leaving clean headroom for manual post-editing.",
+    "postProcessing": "Off in Blender by default: disable compositor glare/bloom, lens distortion, vignette, chromatic aberration, DOF blur, and dithering so rendered frames stay crisp and clean for external post-editing.",
+    "bypass": "Keep Blender's Compositor empty or bypassed by default; any temporary look-dev fog or grade preview must toggle cleanly to zero before final render export.",
+    "fallback": "Plain Diffuse BSDF or unlit Emission + vertex color AO in Blender EEVEE at native resolution with Closest pixel texture sampling and hard Alpha Clip; zero compositor nodes."
+  },
+  "delivery": {
+    "renderer": "Blender EEVEE primary pipeline (Z-up) keeping assets inside Blender for now with simple, texture-first matte shaders (Image Texture set to Closest, high-roughness Principled/Diffuse BSDF, Alpha Clip cutout) and crisp native-resolution renders with zero baked-in post-processing so editing happens manually in post; keeping shaders simple also preserves clean portability if exporting to a game engine later.",
+    "targetUnits": "Blender metric meters (m) with +Z Up and -Y Front, 64 px/m baseline pixel texel density, degrees for angles, milliseconds (ms) for motion timing, triangles (tris) for geometry budgets, and power-of-two pixels (px) for nearest-neighbor pixel diffuse atlases.",
+    "performanceBudget": "No measured target-hardware benchmark is assumed; keep EEVEE scenes fast and clean via low-poly budgets (1,200-3,500 tris primary Stylized Anime/PS1 characters with 3D concave eyes and individually notched 3D teeth/mouth/tongue, 40-1,200 tris props) and compact power-of-two 64 px/m pixel atlases.",
+    "dependencies": "Blender EEVEE native modeling, UV editing, vertex colors, armatures with bone-driven shape keys (Drivers), Closest texture filtering, and Alpha Clip materials; no mandatory paid add-ons or complex shader packs.",
+    "assetRights": "Reference board (123 files / 119 unique images from a personal Pinterest collection) is used strictly for visual style synthesis; do not copy, redistribute, or embed third-party reference images, textures, or characters into authored production assets.",
+    "validationViews": "Inspect every new character or environment asset in Blender EEVEE using three fixed checks: (1) Neutral Clay Render (mid-gray #808080 diffuse, authored flat/creased/custom normals, zero texture/post) to confirm Stylized Anime/PS1 silhouette economy, chunky proportions, sculpted hair/garment wedges, concave outward-angled eye socket depth, individually notched 3D teeth/tongue clearance, and modular scale read immediately—distinct from 64 px/m pixel texel grain, painted blush/grime, practical light pools, and atmospheric fog which belong to surface and lighting passes; (2) Controlled Same-Mesh A/B Comparison using the identical mesh, camera, and palette comparing the authored simple matte texture-first + Closest 64 px/m shader against Blender's default smooth-shaded Principled BSDF (Roughness 0.5, Linear interpolation, smooth normals) to verify crisp facet readability, razor-sharp pixel texels, and zero plastic sheen; (3) Crisp Native-Res Three-Quarter Turntable + Bone-Driven Facial Shape-Key Test (blink, side gaze, wide open mouth showing individually notched teeth & tongue) + In-Context Scale View beside a Z-up modular doorway/prop.",
+    "limitations": "Evidence and specification gaps recorded honestly: (1) One reference file (S074, HEIC format) could not be decoded visually—only its metadata caption was available, so it was not used to drive visual rules; (2) Motion references remain limited to turntables, a short mech idle bounce (S018), a polygonal eye rig (S095), and modeling tutorials (S041-S044)—full character locomotion, speech/lip-sync cadence, and combat impact remain unverified; (3) Interactive UI states, audio, and combat/magic VFX lack reference evidence; (4) Secondary texture modes (T2 photo-grit, T3 hand-painted) remain inactive opt-in exceptions only and should not be mixed into default 64 px/m pixel scenes."
+  },
+  "rules": [
+    {
+      "title": "Silhouette-First Polygonal Economy",
+      "body": "Spend polygons almost exclusively on outer silhouette breaks, primary planar changes, rigging creases, and required 3D facial pockets (concave eye sockets and 3D mouth interior with individually notched teeth); delete interior subdivision that can be expressed through 64 px/m pixel diffuse painting. Proposed starting budgets: 1,200-3,500 tris for primary Stylized Anime/PS1 characters (reserving ~250-450 tris for concave eye sockets, eyelids, 3D mouth cavity, individually notched teeth, gums, and tongue), 3,500-6,000 tris for high-deformation hero quad characters, 250-700 tris strictly for distant background NPCs or tiny creatures without interior mouths, and 40-1,200 tris for props and miniature dioramas.",
+      "why": "Visible geometric facets and economical silhouettes are the primary structural fingerprint of this style, while reserving budget explicitly for 3D eyes and mouth prevents ultra-low limits from forcing flat faces.",
+      "when": "Always during Blender character, creature, prop, and environment blocking and final retopology.",
+      "avoid": "Applying subdivision modifiers to smooth out angular silhouettes, cramping 3D eye sockets and teeth into an impossibly small 256-tri cap, or spending dense triangles on flat wall panels and small surface trim.",
+      "verify": "View the asset in Blender as a solid black silhouette and in wireframe from front, side, and three-quarter angles; confirm every edge loop shifts the silhouette, facial pocket depth, plane normal, or joint crease.",
+      "fallback": "If a mesh exceeds its tier budget, collapse planar torso/wall loops first before simplifying the concave eye sockets or 3D mouth structure.",
+      "evidence": "S014, S027, S041, S044, S066, S069, S089, S091, S095, S097, S114, S119",
+      "tags": [
+        "character",
+        "environment",
+        "modeling",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Deliberate Shading Normals by Part and Facial Pocket",
+      "body": "Author hard, smooth, and custom normals intentionally in Blender rather than using blanket Shade Smooth. Keep crisp flat-faceted planes or hard seams on chunky hair locks, garment cuffs, hems, collars, and boxy architecture; smooth-shade angled limb tubes cleanly; and protect the head surface around concave eye sockets and 3D lip borders using either sharp seams strictly at the socket/lip rim or custom transferred normals (Blender Data Transfer from a smooth proxy head) so cheek shading stays clean without dark triangular pinching.",
+      "why": "Uncontrolled smooth shading around recessed eye holes and 3D mouths creates muddy dark shadow halos, while unedited flat normals across tiny socket rings break cheek continuity.",
+      "when": "Every Blender character, prop, and architectural modeling pass before texturing.",
+      "avoid": "Blanket Shade Smooth across sharp garment hems, faceted hair prisms, boxy architecture, or uncreased eye-socket edges.",
+      "verify": "Inspect the head and body in Blender Solid/Clay view under a rotating single directional light; cheek planes and concave socket borders must shade cleanly without dark shadow bands.",
+      "fallback": "Use unlit diffuse + painted/vertex AO on the head with sharp seams marking eyelid and lip boundaries.",
+      "evidence": "S016, S041, S044, S069, S072, S076, S095, S101, S102, S114",
+      "tags": [
+        "character",
+        "modeling",
+        "shading",
+        "variants"
+      ]
+    },
+    {
+      "title": "Chunky Sculpted Hair Shells Over Wispy Cards",
+      "body": "Build character hair from thick, solid polygonal wedge locks, faceted prism ribbons, and bold angular bangs with sharp triangular or diamond silhouettes. Group locks into chunky graphic masses rather than splitting into thin strands.",
+      "why": "Chunky planar hair locks carry the signature anime-retro silhouette and stay readable in both ultra-low pixel renders and clay previews.",
+      "when": "All default stylized, anime, chibi, and PS1/PS2 humanoid characters.",
+      "avoid": "Thin semi-transparent realistic hair planes or noisy strand cards that shimmer at low resolution (exception only for explicit realistic painterly-card studies like S010).",
+      "verify": "Check head silhouette at 25% screen scale; bangs, side locks, and hair volume must read as bold angular geometric forms with clean separation from the neck and shoulders.",
+      "fallback": "Use a solid helmet-like faceted hair shell with alpha-clipped jagged tips only along fringe borders.",
+      "evidence": "S010, S016, S036, S069, S072, S075, S076, S101, S102, S106",
+      "tags": [
+        "character",
+        "hair",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "3D Concave Angled Eye Sockets, Notched Teeth, and Bone-Driven Shape Keys",
+      "body": "Never model characters with flat painted-only faces. Sculpt genuine 3D Stylized Anime/PS1 head planes with recessed eye socket holes turned slightly outward to the sides for strong front and three-quarter wraparound readability, and build concave meshed eyes recessed inside each socket (extruded eyeline, sclera bowl, iris, and pupil rings with optional extruded lash strips). Cut and extrude a real 3D interior mouth cavity containing modeled 3D gums, individually notched low-poly upper and lower teeth (S066 right style), and a 3D tongue. Rig eyelids, brows, lips, mouth shapes, and concave eye gaze using Blender armature bones driving Shape Keys via Drivers (plus jaw/tongue bones and bone-driven UV-offset or conforming iris control inside the concave socket) so all facial animation lives cleanly in the armature action. Reserve 20-35% of the character's pixel atlas for the face, eyes, and mouth interior.",
+      "why": "Concave outward-angled 3D eyes, individually notched 3D teeth, and a 3D tongue give Stylized Anime/PS1 characters unmistakable sculptural depth and expressive speech, while bone-driven shape keys keep all posing and animation unified inside Blender's armature workflow.",
+      "when": "Every hero and foreground character head build and facial rig in Blender.",
+      "avoid": "Flat face planes with painted-on 2D eyes or mouths, single-piece smooth tooth blocks on hero characters, convex spherical eyeballs that clip through concave sockets, or splitting animation across unmanaged shape-key sliders instead of armature bones.",
+      "verify": "Pose the armature facial bones in Blender EEVEE across front, 45-degree three-quarter, and side-profile views (blink, side gaze, wide open mouth); verify socket depth, outward wraparound angle, clean individual tooth notches, tongue poseability, and zero geometry clipping.",
+      "fallback": "For distant background NPCs only, keep a simplified closed-mouth ridge and low-poly recessed eye socket without individual tooth notches.",
+      "evidence": "S041, S043, S044, S066, S095",
+      "tags": [
+        "character",
+        "face",
+        "eyes",
+        "mouth",
+        "rigging",
+        "modeling",
+        "uv"
+      ]
+    },
+    {
+      "title": "Linear-Blend Game-Ready Joint Topology",
+      "body": "Construct character knees, elbows, wrists, and fingers for clean linear-blend skinning without relying on dual-quaternion deformation. Collapse inner hinge vertices toward the pivot while preserving outer elbow/knee caps and bicep/thigh mass; use 3 outer loops paired with 2 inner loops at elbows and knees when mid-low budgets allow (avoiding 1-1 or 2-1 pinching); align finger segments at roughly 1.5:1.5:1.5 ratios with underside collapses; and position the wrist joint slightly above the thumb base with a long thumb bone.",
+      "why": "Low-poly limbs collapse violently in real-time rigs unless edge flow anticipates linear-blend volume loss.",
+      "when": "All rigged, animated humanoid characters beyond static ultra-low 256-tri statues.",
+      "avoid": "Unaligned spiral loops across joints, single-loop hinge bends that candy-wrapper pinch, or short misplaced thumb bones that crease the palm unnaturally.",
+      "verify": "Bend elbows and knees to 90-120 degrees and curl fingers under standard linear-blend skinning; outer joint points must stay crisp without severe silhouette collapse.",
+      "fallback": "For ultra-low 256-tri characters with minimal deformation, use rigid segmented limbs or clean diamond knee/elbow cuts with baked crease shading.",
+      "evidence": "S002, S057, S058, S062, S064, S067, S068, S099, S105, S107, S110",
+      "tags": [
+        "character",
+        "topology",
+        "rigging",
+        "deformation"
+      ]
+    },
+    {
+      "title": "Diffuse-First Matte Materials Over Glossy PBR",
+      "body": "Paint ambient occlusion, crevice shadows, cloth folds, fasteners, edge highlights, and surface wear directly into the albedo/diffuse map, keeping real-time materials dry and matte (proposed starting roughness 0.80-0.98, specular 0.0-0.15, metallic 0.0). Reserve real-time specular or reflective response strictly for explicit water, CRT/window glass, or isolated wet accents.",
+      "why": "Plastic dielectric specular highlights immediately destroy the handmade, retro-tactile illusion and expose sparse geometry awkwardly.",
+      "when": "Default shading setup for all characters, props, foliage, and architecture.",
+      "avoid": "Default engine PBR shaders at 0.5 roughness/0.5 specular, glossy skin/hair highlights, or heavy normal/metallic map stacks trying to simulate high-poly detail.",
+      "verify": "Orbit a directional light 360 degrees around the asset; form must read through painted albedo values and clean planar falloff with zero moving plastic sheen.",
+      "fallback": "Use unlit diffuse + vertex color AO if the target engine's standard lit shader introduces unwanted specular bloom.",
+      "evidence": "S016, S021, S027, S033, S072, S075, S076, S090, S114, S119",
+      "tags": [
+        "character",
+        "environment",
+        "materials",
+        "shading"
+      ]
+    },
+    {
+      "title": "Pixel-First 64 px/m Texturing and Simple EEVEE Shaders",
+      "body": "Use nearest-neighbor pixel art (Mode T1, Blender Image Texture interpolation locked to Closest) at a consistent 64 px/m baseline across environments, props, and character bodies—covering both bright cozy palettes (S006, S033, S090, S113) and dark gritty/rusted scenes (S014, S032, S119). Keep Blender EEVEE shaders intentionally simple and texture-driven (high-roughness matte Principled/Diffuse BSDF, zero glossy specular, zero baked-in post-processing/dithering/CRT filters) so textures carry the detail and rendered frames stay crisp for manual post-editing. Treat Modes T2 (photo-grit) and T3 (hand-painted) strictly as inactive opt-in exceptions.",
+      "why": "A unified 64 px/m Closest pixel density paired with simple matte EEVEE shaders guarantees consistent tactile scale across every character and environment while giving clean, crisp renders ready for custom post-processing.",
+      "when": "Default UV unwrap, texture painting, Blender EEVEE material setup, and render output for all assets.",
+      "avoid": "Leaving Blender Image Texture nodes on Linear/Cubic interpolation, building bloated procedural shader trees instead of painting pixel textures, baking CRT/bloom/dither post effects into Blender output, or mixing inconsistent texel densities across adjacent props.",
+      "verify": "Render a crisp native-resolution EEVEE frame with zero compositor nodes; confirm 64 px/m texels look square and razor-sharp on walls, props, and outfits with consistent scale and zero plastic sheen.",
+      "fallback": "If an explicit opt-in Mode T2 or T3 exception is requested for a distant skybox or isolated study, match its matte roughness and effective 64 px/m resolution to the surrounding pixel scene.",
+      "evidence": "S001, S006, S011, S012, S013, S014, S016, S032, S033, S072, S075, S076, S090, S113, S117, S118, S119",
+      "tags": [
+        "character",
+        "environment",
+        "texturing",
+        "variants"
+      ]
+    },
+    {
+      "title": "Modular Environment Atlasing and Mundane Scale Anchors",
+      "body": "Construct interiors and urban exteriors from crisp planar modular kits (wall bays, door frames, floor tiles, pipes, lockers, storefronts, curbstones) packed into 1-3 compact power-of-two atlases (128x128 to 512x512 px). Ground every environment with familiar human-scale everyday fixtures—doors, railings, street signs, floor grids, trash bins, pipes, or camp furniture—so spatial scale reads effortlessly.",
+      "why": "Compact shared atlases create authentic retro texture rhythm and fast architectural consistency across entire rooms and streets.",
+      "when": "All architectural, urban, interior, and industrial environment builds.",
+      "avoid": "Unique 2K-4K baked textures per wall segment, overly sterile empty corridors lacking human-scale fixtures, or floating props without ground contact AO.",
+      "verify": "Place a 1.65 m character stand-in beside doorways, lockers, railings, and sidewalks; check both scale readability and texel-size consistency across modular seams.",
+      "fallback": "Use a single 512x512 px modular trim sheet plus vertex color corner darkening for rapid blockout-to-final rooms.",
+      "evidence": "S021, S022, S023, S028, S029, S031, S033, S035, S087, S094, S119",
+      "tags": [
+        "environment",
+        "architecture",
+        "uv",
+        "modeling"
+      ]
+    },
+    {
+      "title": "Hard Alpha-Cutout Foliage and Thin Structural Cards",
+      "body": "Build leaves, vines, grass tufts, pine boughs, chain-link fences, fan cages, and thin branches using layered low-poly cards with hard-threshold alpha clipping (`alpha clip`, proposed cutoff 0.5) and bold blocky or pixelated silhouettes. Stack cards into chunky readable volumes rather than lone flat paper planes.",
+      "why": "Alpha-clipped cards keep triangle counts tiny while maintaining crisp retro silhouettes without translucent depth-sorting glitches.",
+      "when": "Outdoor vegetation, overgrown props, industrial wire fences, and thin openwork mechanical grilles.",
+      "avoid": "Soft semi-transparent alpha-blended leaf edges, high-poly individually modeled leaves, or single unlayered billboard strips that vanish edge-on.",
+      "verify": "Orbit around trees, bushes, vines, and grilles at 45-degree increments; edges must stay crisp with zero sorting flicker or milky alpha halos.",
+      "fallback": "Replace dense card clusters on distant trees with solid faceted canopy prisms painted with blocky leaf textures.",
+      "evidence": "S004, S005, S006, S028, S029, S082, S090, S115",
+      "tags": [
+        "environment",
+        "foliage",
+        "modeling",
+        "texturing"
+      ]
+    },
+    {
+      "title": "Preserve Figure-Ground Contrast Between Character and World",
+      "body": "Maintain a deliberate visual separation between expressive characters and atmospheric environments by keeping world surfaces quieter in chroma or anchored in unified mid-dark/overcast values while reserving cleaner color blocks, brighter face values, and crisp silhouette separation for characters. Treat Y2K high-saturation neon scenes as an explicit sub-variant where stark ink-black outlines or value silhouettes preserve legibility.",
+      "why": "A signature strength of this style is pairing charming or sharp-silhouetted stylized characters with moody, nostalgic, or tactile worlds without visual clutter.",
+      "when": "Scene assembly, palette selection, and character-in-environment look-dev.",
+      "avoid": "Saturating every background wall and floor tile equally with the hero character, or letting dark environment lighting swallow character facial expressions.",
+      "verify": "Desaturate a composite frame to grayscale and blur slightly; the character head and upper torso silhouette must still read first before background clutter.",
+      "fallback": "Slightly lower environment texture saturation or add subtle cool distance fog behind the character plane.",
+      "evidence": "S001, S016, S017, S038, S048, S054, S078, S083, S084, S086, S097, S103, S104",
+      "tags": [
+        "character",
+        "environment",
+        "palette",
+        "lighting"
+      ]
+    },
+    {
+      "title": "Motivated Practical Light Pools, Vertex AO, and Haze",
+      "body": "Light moody interiors and dusk/night environments using sparse, physically motivated practical fixtures (overhead fluorescents, caged amber bulbs, camp lanterns, glowing monitors, streetlamps) paired with baked or vertex ambient occlusion in corners and beneath props. Use gentle overcast ambient fill for dreary daytime exteriors, warm-key/cool-shadow sunlight for cheerful stylized outdoors, and subtle distance fog to dissolve far low-poly boundaries.",
+      "why": "Restrained motivated lighting creates strong retro mood and spatial depth without requiring expensive modern global illumination or glossy reflections.",
+      "when": "All environment lighting passes and in-world character shots.",
+      "avoid": "Flat uniform shadowless ambient fill in moody scenes, unmotivated colorful studio rim lights in gritty corridors, or harsh razor-sharp shadows that break painterly softness.",
+      "verify": "Toggle each light source individually; every warm or colored pool must trace visually to an in-world fixture or sky opening, and floor/wall corners must hold contact grounding via AO.",
+      "fallback": "Bake soft light pools and corner darkening directly into vertex colors or the diffuse atlas for fully unlit runtime scenes.",
+      "evidence": "S006, S007, S008, S021, S025, S028, S029, S032, S035, S087, S094, S097, S103",
+      "tags": [
+        "environment",
+        "lighting",
+        "atmosphere"
+      ]
+    },
+    {
+      "title": "Neutral Clay and Controlled Same-Mesh A/B Gate",
+      "body": "Before accepting any new character or environment asset, execute two fixed-camera verification renders: (1) a Neutral Clay render (untextured mid-gray #808080, authored normals) confirming that silhouette economy, chunky proportions, angular hair/garment blocks, and modular scale already identify the style before textures or lights are added; and (2) a Same-Mesh A/B comparison using identical geometry, camera, and palette comparing the authored matte diffuse-first + variant-filtered look against a default smooth-shaded 0.5-roughness PBR dielectric baseline.",
+      "why": "Separating structural form from surface, light, and post-processing prevents shaders or CRT filters from masking weak low-poly modeling and catches accidental plastic PBR drift.",
+      "when": "Final review gate for every hero character, modular environment kit, and shader template.",
+      "avoid": "Approving assets solely from heavily post-processed, dithered, or dark shots where geometry flaws and plastic shading hide.",
+      "verify": "Review both renders side by side at intended display size: clay must read as unmistakably sculptural and economical, and the authored A/B variant must clearly beat the generic PBR baseline in facet clarity, texel crispness, and matte tactility.",
+      "fallback": "If automated rendering is unavailable, capture static viewport screenshots in flat-gray clay mode and textured matte mode from the same saved camera bookmark.",
+      "evidence": "S005, S012, S014, S016, S033, S069, S070, S073, S097, S114, S119",
+      "tags": [
+        "validation",
+        "clay",
+        "consistency",
+        "workflow"
+      ]
+    }
+  ]
+}
