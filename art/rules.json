@@ -2,9 +2,9 @@
   "identity": {
     "name": "Tactile Retro Low-Poly",
     "emotionalIntent": "Intimate, handmade, and nostalgically expressive late-1990s to early-2000s 3D craft where visible polygonal facets and low-resolution painted or pixelated surfaces feel deliberate, warm, and atmospheric rather than technically incomplete.",
-    "signature": "Radical geometric economy paired with matte, texture-driven pixel-art storytelling: Stylized Anime/PS1 proportions, chunky angular silhouettes, sculpted hair and garment shells, true 3D facial structure (concave outward-angled eye sockets plus 3D mouth with individually notched teeth and tongue), and crisp 64 px/m nearest-neighbor pixel atlases rendered cleanly in Blender EEVEE.",
+    "signature": "Radical geometric economy paired with matte, texture-driven pixel-art storytelling: Stylized Anime/PS1 proportions, sharp polygonal silhouettes with very well-defined plane breaks (such as the face/chin meeting the underside of the jaw/neck), smooth-shaded surfaces with deliberate sharp edge boundaries, fully connected limbs by default, sculpted hair and garment shells, true 3D facial structure (concave outward-angled eye sockets plus 3D mouth with individually notched teeth and tongue), and crisp 64 px/m nearest-neighbor pixel atlases rendered cleanly in Blender EEVEE.",
     "contrast": "Expressive, clean-silhouetted Stylized Anime/PS1 characters set against grounded, atmospheric, or cozy modular pixel-textured environments; crisp planar facets juxtaposed with visible 64 px/m nearest-neighbor texel grain; muted overcast or dim spatial backdrops punctuated by isolated warm practical light pools or bold character accents.",
-    "avoid": "Flat painted-only faces, painted-on 2D eyes or mouths, unified featureless teeth strips on hero characters, smooth high-poly subdivision curves, glossy plastic PBR specular highlights, blurry Linear/bilinearly upscaled textures, complex procedural shaders competing with pixel textures, baked-in CRT/dither/bloom post-processing in Blender renders, realistic wispy hair cards, and averaging distinct cozy, gritty, and neon variants into a bland middle ground."
+    "avoid": "Flat painted-only faces, painted-on 2D eyes or mouths, unified featureless teeth strips on hero characters, smooth high-poly subdivision curves, soft undefined planar transitions (such as a mushy face/chin blending into the jaw/neck), detached or floating limbs unless explicitly specified by reference, glossy plastic PBR specular highlights, blurry Linear/bilinearly upscaled textures, complex procedural shaders competing with pixel textures, baked-in CRT/dither/bloom post-processing in Blender renders, realistic wispy hair cards, and averaging distinct cozy, gritty, and neon variants into a bland middle ground."
   },
   "artDirection": {
     "medium": "Blender-authored real-time low-poly 3D polygonal meshes textured primarily with crisp nearest-neighbor (Closest) pixel-art diffuse atlases (Mode T1, primary default for both characters and environments); retro downsampled photo-weathered textures (Mode T2) and chunky hand-painted/gradient ramps (Mode T3) are retained only as explicit opt-in secondary exceptions.",
@@ -14,7 +14,7 @@
     "markMaking": "Primary Mode T1: crisp 64 px/m nearest-neighbor pixel-art texel blocks snapped cleanly to polygon boundaries with hard edges and occasional ordered or hand-placed pixel dithering (spanning both bright cozy palettes and dark gritty/rusted palettes); opt-in exceptions only for downsampled photo grit (Mode T2) or chunky painterly brushwork/UV gradient cuts (Mode T3).",
     "silhouette": "Unmistakable at distance and in neutral clay: oversized hair wedges, flared cuffs/boots/skirts, peaked collars, protruding architectural trims, pipes, and hard-edged cutout foliage clusters break the outer contour with clean angular turns rather than rounded tubes.",
     "proportions": "Primary default: Stylized Anime/PS1 proportions (4.5-6.0 heads tall, proposed starting height 1.55-1.75 m in Blender, with pointed wedge chin, tapered waist, slightly enlarged expressive head, and chunky cuffs/boots). Secondary character overrides only when a specific design calls for them: chibi/handheld (2.5-3.5 heads, 1.10-1.35 m) or gritty/armored humanoid (5.5-7.0 heads). Environments use slightly chunky, human-readable modular proportions where door frames, trim, pipes, and furniture thicken slightly so silhouettes hold cleanly alongside 64 px/m pixel art.",
-    "shapeLanguage": "Angular wedges, tapered prisms, octagonal or hexagonal limb tubes, chamfered boxes, stepped polygonal foliage clusters, and crisp A-line triangular garment cones; avoid perfectly spherical balls or soft blobby bevels.",
+    "shapeLanguage": "Sharp polygonal angular wedges, tapered prisms, octagonal or hexagonal limb tubes, chamfered boxes, stepped polygonal foliage clusters, and crisp A-line triangular garment cones with very well-defined edges between major planes (for example, a crisp edge separating the face/chin from the underside of the jaw and neck), rendered smooth shaded with intentional sharp edge breaks; avoid perfectly spherical balls, soft blobby bevels, or mushy anatomical transitions.",
     "ornament": "Sparse geometric protrusions reserved for silhouette-defining accessories (belts, straps, collars, hair bows, lanterns, overhead pipes, street signs, roof vents); flat secondary trim, buttons, pockets, stickers, stitching, and grime are painted directly into the albedo.",
     "composition": "Readable figure-ground separation driven by value grouping and silhouette framing: characters claim clear negative space or contrast cleanly against architectural doorways, tiled corridors, or dusk skies; props cluster in storytelling islands (dumpster with cans/bags, campsite around lantern, lockers beside tables).",
     "negativeSpace": "Generous flat or softly value-graded planes across walls, floors, skirts, jackets, and sky domes give busy pixel clusters, painted faces, and signage room to breathe."
@@ -46,7 +46,7 @@
     "units": "Metric real-world scale in Blender (meters, m) with applied (1, 1, 1) scale so characters, doors, props, and vehicles snap consistently across modular environments at 64 px/m texel density; default Stylized Anime/PS1 character height 1.55-1.75 m.",
     "axes": "Blender right-handed Z-up coordinate system: +Z is Up, -Y is character Front (facing camera in Front Orthographic view), +X is character Left (viewer Right). Apply object transforms before rigging, normal editing, or export.",
     "scale": "Chunky, readable macro scale: thin elements (straps, railings, blades, window mullions, fingers, pipes, eyelid rims, notched teeth) are thickened slightly (proposed starting minimum visual thickness 2-4 cm in world space for environment trim) so they never sub-pixel alias or break into noisy slivers.",
-    "topology": "Clean, low-density quad-and-triangle Blender topology prioritizing silhouette edges, true 3D facial structure, and bone-driven deformation: octagonal/hexagonal limbs, collapsed inner elbow/knee creases with 2-3 outer bend loops where budget permits, clean diamond/star back-of-knee flow, wrist joint positioned slightly above thumb base with a long thumb bone, concave inset meshed eyes inside eye socket holes angled slightly outward to the sides, and a recessed 3D mouth cavity containing individually notched 3D upper/lower teeth, gums, and a 3D tongue rigged with bone-driven shape keys.",
+    "topology": "Clean, low-density quad-and-triangle Blender topology built as sharp polygonal forms with very well-defined geometric edges between major planes and anatomical sections (for example, a crisp edge separating the face/chin from the underside of the jaw and neck), smooth shaded overall with deliberate sharp/creased edges at those transitions. All limbs (arms, legs, hands, feet, and head/neck) must be fully connected as continuous welded geometry to the body unless the character reference explicitly specifies a fully floating limb. Prioritize silhouette edges, true 3D facial structure, and bone-driven deformation: octagonal/hexagonal limbs, collapsed inner elbow/knee creases with 2-3 outer bend loops where budget permits, clean diamond/star back-of-knee flow, wrist joint positioned slightly above thumb base with a long thumb bone, concave inset meshed eyes inside eye socket holes angled slightly outward to the sides, and a recessed 3D mouth cavity containing individually notched 3D upper/lower teeth, gums, and a 3D tongue rigged with bone-driven shape keys.",
     "bevels": "Avoid soft multi-segment bevels; use crisp single-step chamfers or hard 90-degree edges so planar shading breaks and painted pixel edge highlights catch the eye cleanly.",
     "detailBudget": "Proposed starting triangle budgets adjusted for true 3D eyes and individually notched 3D teeth/mouth interiors: primary Stylized Anime/PS1 characters 1,200-3,500 tris (allocating roughly 250-450 tris to concave outward-angled eye sockets, eyelids, mouth cavity, individually notched teeth, gums, and tongue); higher-deformation hero quad characters 3,500-6,000 tris; distant background NPCs or tiny creatures without interior mouths 250-700 tris; small props 40-500 tris; hero vehicles and modular prop dioramas 250-1,200 tris.",
     "instancing": "Reuse modular architectural panels (wall bays, door frames, floor slabs, lockers, curbstones, streetlamps, trees, trash bags, cans) sharing 1-3 compact power-of-two texture atlases so large spaces feel dense without exploding unique texture budgets.",
@@ -99,7 +99,7 @@
   },
   "effects": {
     "shaders": "Simple, texture-first Blender EEVEE shaders so painted 64 px/m pixel textures carry the visual weight: Principled BSDF with Roughness 0.80-0.98 and Specular IOR Level 0.0-0.15 (or plain Diffuse BSDF / unlit Emission mix) with Image Texture interpolation set to Closest and Alpha Clip for foliage/grates. Avoid complex procedural shader trees; keep inverted-hull outlines off by default.",
-    "parameters": "Proposed starting Blender EEVEE shader controls: Image Texture interpolation locked to Closest (nearest-neighbor), Roughness 0.80-0.98, Specular IOR Level 0.0-0.15, shading normals authored per-part (clean custom/rim normals around concave eye sockets and 3D lips), Alpha Clip threshold 0.5, and vertex color AO multiply strength 0.2-0.6.",
+    "parameters": "Proposed starting Blender EEVEE shader controls: Image Texture interpolation locked to Closest (nearest-neighbor), Roughness 0.80-0.98, Specular IOR Level 0.0-0.15, smooth shading across sharp polygonal forms with deliberate sharp/marked edges at major plane breaks (face/chin to underside of jaw/neck, concave eye-socket rims, 3D lip borders, garment hems) and optional custom transferred head normals, Alpha Clip threshold 0.5, and vertex color AO multiply strength 0.2-0.6.",
     "compositing": "Crisp native-resolution straight renders directly from Blender EEVEE with sharp polygon silhouettes and razor-sharp Closest pixel textures—no downscaled viewport pixelation, CRT scanlines, or baked-in grading—leaving clean headroom for manual post-editing.",
     "postProcessing": "Off in Blender by default: disable compositor glare/bloom, lens distortion, vignette, chromatic aberration, DOF blur, and dithering so rendered frames stay crisp and clean for external post-editing.",
     "bypass": "Keep Blender's Compositor empty or bypassed by default; any temporary look-dev fog or grade preview must toggle cleanly to zero before final render export.",
@@ -133,11 +133,11 @@
     },
     {
       "title": "Deliberate Shading Normals by Part and Facial Pocket",
-      "body": "Author hard, smooth, and custom normals intentionally in Blender rather than using blanket Shade Smooth. Keep crisp flat-faceted planes or hard seams on chunky hair locks, garment cuffs, hems, collars, and boxy architecture; smooth-shade angled limb tubes cleanly; and protect the head surface around concave eye sockets and 3D lip borders using either sharp seams strictly at the socket/lip rim or custom transferred normals (Blender Data Transfer from a smooth proxy head) so cheek shading stays clean without dark triangular pinching.",
-      "why": "Uncontrolled smooth shading around recessed eye holes and 3D mouths creates muddy dark shadow halos, while unedited flat normals across tiny socket rings break cheek continuity.",
+      "body": "Use smooth shading across sharp polygonal forms while authoring deliberate sharp edges and custom normals in Blender rather than leaving uncreased blanket Shade Smooth. Mark crisp sharp edges at major anatomical and structural plane breaks—such as between the face/chin and the underside of the jaw/neck, along chunky hair lock ridges, garment cuffs, hems, collars, and boxy architectural corners—while keeping angled limb tubes and planar faces smooth shaded; protect the head surface around concave eye sockets and 3D lip borders using sharp seams strictly at the socket/lip rim or custom transferred normals (Blender Data Transfer from a smooth proxy head) so cheek shading stays clean without dark triangular pinching.",
+      "why": "Smooth shading preserves cohesive low-poly volume, while deliberate sharp edges keep polygonal plane breaks (like the jawline/chin-to-neck underside) crisp and prevent muddy dark shadow halos around recessed eye sockets and 3D mouths.",
       "when": "Every Blender character, prop, and architectural modeling pass before texturing.",
-      "avoid": "Blanket Shade Smooth across sharp garment hems, faceted hair prisms, boxy architecture, or uncreased eye-socket edges.",
-      "verify": "Inspect the head and body in Blender Solid/Clay view under a rotating single directional light; cheek planes and concave socket borders must shade cleanly without dark shadow bands.",
+      "avoid": "Uncreased blanket Shade Smooth that blurs the face/chin into the jaw/neck, softens garment hems, or creates dark pinching around eye sockets, as well as accidental flat shading where smooth polygonal shading is intended.",
+      "verify": "Inspect the head and body in Blender Solid/Clay view under a rotating single directional light; surfaces must read as smooth shaded with crisp, unmistakable edge breaks at the face/chin-to-jaw/neck boundary, hair ridges, hems, and concave socket borders without dark shadow bands.",
       "fallback": "Use unlit diffuse + painted/vertex AO on the head with sharp seams marking eyelid and lip boundaries.",
       "evidence": "S016, S041, S044, S069, S072, S076, S095, S101, S102, S114",
       "tags": [
@@ -188,7 +188,7 @@
       "when": "All rigged, animated humanoid characters beyond static ultra-low 256-tri statues.",
       "avoid": "Unaligned spiral loops across joints, single-loop hinge bends that candy-wrapper pinch, or short misplaced thumb bones that crease the palm unnaturally.",
       "verify": "Bend elbows and knees to 90-120 degrees and curl fingers under standard linear-blend skinning; outer joint points must stay crisp without severe silhouette collapse.",
-      "fallback": "For ultra-low 256-tri characters with minimal deformation, use rigid segmented limbs or clean diamond knee/elbow cuts with baked crease shading.",
+      "fallback": "For ultra-low 256-tri characters with minimal deformation, keep limbs continuously connected to the body (unless the reference specifies a floating limb) and use clean diamond knee/elbow cuts with baked crease shading.",
       "evidence": "S002, S057, S058, S062, S064, S067, S068, S099, S105, S107, S110",
       "tags": [
         "character",
@@ -306,6 +306,38 @@
         "clay",
         "consistency",
         "workflow"
+      ]
+    },
+    {
+      "title": "Sharp Polygonal Form with Smooth Shading and Defined Plane Breaks",
+      "body": "Model all characters, props, and structures with sharp polygonal geometry featuring very well-defined edges between distinct planes and anatomical transitions—for example, a crisp, unmistakable edge separating the face and chin from the underside of the jaw and neck. Keep the mesh smooth shaded overall, using deliberate sharp/marked edges (or split normals) along those major planar boundaries so silhouettes and transitions stay razor-sharp without losing smooth-shaded surface continuity.",
+      "why": "Sharp polygonal plane breaks give low-poly characters clear graphic structure and sculptural clarity from every camera angle, while smooth shading avoids noisy faceted chatter across continuous skin, limb, and garment surfaces.",
+      "when": "Always during Blender character, prop, and environment modeling and normal authoring.",
+      "avoid": "Soft rounded or blobby transitions that smear the face/chin into the jaw/neck, uncreased smooth shading that washes out major anatomical edge breaks, or leaving meshes flat-shaded where smooth shading is required.",
+      "verify": "Inspect the untextured mesh in Blender Solid/Clay view from front, three-quarter, side, and low-angle views; confirm smooth-shaded surfaces with crisp, clearly defined edges separating major planes such as the face/chin and the bottom of the jaw/neck.",
+      "fallback": "If custom transferred normals are unavailable, apply Shade Smooth with Auto Smooth / Edge Split or manually marked Sharp edges along the jawline, chin-to-neck underside, hair ridges, and garment borders.",
+      "evidence": "",
+      "tags": [
+        "character",
+        "modeling",
+        "shading",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Fully Connected Limbs by Default",
+      "body": "Build all character limbs (arms, legs, hands, feet, and head/neck joins) as fully connected, continuously welded geometry attached cleanly to the torso and body mesh—smooth shaded across the connected form with well-defined polygonal edges. Leave a limb detached or floating ONLY when the specific character reference explicitly specifies a fully floating limb.",
+      "why": "Continuously connected limbs preserve unified anatomy, clean silhouette continuity, and predictable deformation under rigging, preventing accidental PS1-style floating-segment gaps when the character design calls for a solid body.",
+      "when": "All character and creature modeling passes in Blender.",
+      "avoid": "Detached, floating, or loosely interpenetrating limb pieces on standard characters, or unrequested Rayman-style floating hands/feet/arms when the reference depicts connected anatomy.",
+      "verify": "Inspect shoulder, hip, wrist, ankle, and neck joins in Blender wireframe and posed extremes (arms raised, knees bent); verify continuous welded topology with zero unintentional gaps or floating limb segments unless explicitly documented in the character reference.",
+      "fallback": "If a design's reference explicitly specifies a fully floating limb, cap both the floating limb and body cleanly with sharp polygonal closed geometry and smooth shading.",
+      "evidence": "",
+      "tags": [
+        "character",
+        "modeling",
+        "topology",
+        "rigging"
       ]
     }
   ]

@@ -215,7 +215,7 @@
     "limitation": "Hex swatches represent grounded sRGB starting palettes synthesized from observed reference clusters (S001-S119); actual scene pixels vary under illumination, vertex AO, and optional retro dithering."
   },
   "geometry": {
-    "intent": "Blender EEVEE (+Z up, -Y front) silhouette-first low-poly geometry built at Stylized Anime/PS1 proportions (4.5-6.0 heads tall) from angular wedges, octagonal/hexagonal limbs, chunky sculpted hair shells, true 3D facial pockets (concave meshed eyes in outward-angled socket holes plus a 3D mouth cavity with gums, individually notched 3D teeth, and a 3D tongue rigged with bone-driven shape keys), and crisp planar modular architecture.",
+    "intent": "Blender EEVEE (+Z up, -Y front) silhouette-first sharp polygonal low-poly geometry built at Stylized Anime/PS1 proportions (4.5-6.0 heads tall) with very well-defined edges between major planes (such as the face/chin and the underside of the jaw/neck), smooth shaded overall with deliberate sharp edge breaks, fully connected limbs welded to the body unless the reference specifies a fully floating limb, angular wedges, octagonal/hexagonal limbs, chunky sculpted hair shells, true 3D facial pockets (concave meshed eyes in outward-angled socket holes plus a 3D mouth cavity with gums, individually notched 3D teeth, and a 3D tongue rigged with bone-driven shape keys), and crisp planar modular architecture.",
     "referenceMetrics": [
       {
         "purpose": "Proposed starting character triangle tiers (background NPC without 3D mouth, primary Stylized Anime/PS1 character with 3D eyes/notched teeth/tongue, high-deformation hero quad)",
