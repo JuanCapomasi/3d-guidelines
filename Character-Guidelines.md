@@ -1,5 +1,7 @@
 # Character modeling guidelines
 
+[Overview](README.md) · [Environments](Environment-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
+
 Use the latest artist-edited base. These 23 guidelines apply to character masters. Simplified versions belong in separate levels of detail (LODs). The texture and shading defaults also apply to props and environments.
 
 ## 01 — Fake depth and end caps
@@ -40,6 +42,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Prefer quads, but **triangles are completely acceptable and encouraged wherever beneficial.** Use them freely to redirect edge flow, terminate loops, define shapes, reduce unnecessary geometry or resolve complex topology. Never force quads at the expense of the model's quality.
 - Avoid jagged topology, irregular spacing, unnecessary poles and intersecting faces.
 - Maintain topology suitable for facial expressions and deformation.
+- Keep shading smooth across the cheeks. Mark the socket and lip rims sharp where needed, or transfer normals from a smooth proxy head to remove pinching.
 
 ## 05 — Eyes and eye sockets
 
@@ -51,6 +54,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Maintain clean, continuous eyelid contours with sufficient geometry for blinking and expressions.
 - Incorporate detailed iris textures, distinct pupils, dark outer rims, color gradients and highlights.
 - Check eye placement from frontal, three-quarter and profile views to prevent clipping, floating geometry and excessive protrusion.
+- Angle each socket slightly outward. Check the iris against the socket bowl from the front, at 45° and in profile.
 
 ## 06 — Eyelashes and eyebrows
 
@@ -89,6 +93,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Keep the head, neck and limbs welded to the body unless the reference explicitly shows detached parts.
 - Preserve the complete underlying body when creating clothing.
 - Maintain consistent anatomical proportions from all viewing angles.
+- If the design leaves humanoid proportions open, try 4.5–6 heads tall and 1.55–1.75 m. Let the reference take precedence. For deliberately floating limbs, close both exposed ends cleanly.
 
 ## 09 — Body topology and deformation
 
@@ -100,6 +105,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Distribute geometry according to deformation requirements and anatomical complexity.
 - Prefer quads while freely using triangles wherever they improve topology, shape definition or edge flow.
 - Avoid unnecessary subdivision and forced quad layouts.
+- Test linear skinning with three loops on the outside of a knee or elbow and two inside. Compress the inner crease toward the pivot and retain the outer volume. Try a diamond pattern behind the knee. Six or eight sides can work for the initial limb cross-section.
 
 ## 10 — Hands and fingers
 
@@ -111,6 +117,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Integrate fingernails directly into the finger mesh with dedicated geometry and separate UV islands.
 - Maintain a smooth anatomical transition between the forearm, wrist and hand.
 - Provide sufficient edge loops for individual finger articulation.
+- Align finger folds with the knuckles. Place the wrist joint slightly above the thumb base and use a long thumb bone.
 
 ## 11 — Feet and toes
 
@@ -134,6 +141,7 @@ Use the latest artist-edited base. These 23 guidelines apply to character master
 - Use longitudinal edge loops that follow the curvature of each lock.
 - Maintain enough geometry to support smooth curvature and hair movement during animation.
 - Use hand-painted textures to reinforce strand direction, shadows and highlights.
+- Group solid wedges and tapered prisms into distinct masses. At 25% preview size, check that the fringe and side locks still separate from the neck. Simplify the cap before removing distinctive tips.
 
 ## 13 — Clothing and fabric
 
@@ -262,6 +270,7 @@ These ranges are starting points. Adjust either dimension for the asset and its 
 - Use symmetry where beneficial while allowing deliberate asymmetry.
 - Avoid subdivision modifiers as a substitute for properly constructed geometry.
 - Evaluate mesh quality from multiple angles in both solid and textured views.
+- Earlier planning estimates were 1,200–3,500 triangles for primary characters and 3,500–6,000 for deformation-heavy heroes. Exceed these estimates when needed for complete masters. Remove redundant planar loops first and simplify only dedicated LODs.
 
 ## 22 — Scene organization and workflow
 
@@ -290,3 +299,4 @@ These ranges are starting points. Adjust either dimension for the asset and its 
 - Inspect textures at both close range and typical gameplay distances.
 - Verify that all required resources are present after saving and reopening the Blender file.
 - Document significant modifications and any unresolved issues.
+- Raise the arms, curl the fingers and bend the elbows and knees through 90–120°. Check joint volume and gaps. Test a full blink, side gaze and wide-open mouth from several angles. Finish with the [render checks](Rendering-Guidelines.md#07--inspection-and-delivery).
