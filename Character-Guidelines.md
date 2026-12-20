@@ -7,7 +7,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 ## 01 — General art direction
 
 - Identify the proportions, silhouette and graphic shapes that establish identity. Resolve them in neutral shading before refining surfaces.
-- Use [stylized PBR](Rendering-Guidelines.md#02--surface-response) consistently across the character and environment.
+- Use [stylized PBR](Material-Guidelines.md#surface-response) consistently across the character and environment.
 
 ## 02 — Facial structure and proportions
 
@@ -16,7 +16,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 ## 03 — Facial topology and edge flow
 
-- Route loops around deforming features. Match density to curvature and expression range. Use triangles where they improve flow without disrupting deformation.
+- Route loops around facial features. Match density to curvature and expression range. Use triangles where they improve flow without distorting the surface.
 - Test the neutral mesh and expression extremes under moving light. Resolve pinching in the geometry before adjusting normals.
 
 ## 04 — Eyes and eye sockets
@@ -42,9 +42,9 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 - Derive structure and movement from the subject reference. Check attachments, articulation and weight-bearing contact across the pose range.
 
-## 08 — Body topology and deformation
+## 08 — Body topology
 
-- Route loops with the underlying volumes and joint motion. Allocate geometry according to compression, stretch and the required silhouette.
+- Route loops with the underlying volumes. Allocate geometry according to curvature and silhouette.
 - Correct volume loss and intersections before refining surface detail.
 
 ## 09 — Hands and fingers
@@ -80,12 +80,12 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 ## 15 — General topology and mesh cleanup
 
 - Finalize master topology **before** UV unwrapping, texturing or shape keys so downstream data is not invalidated.
-- Prioritize silhouette, curvature and deformation. Remove redundant geometry and unintended internal surfaces. Check normals, smoothing and mesh integrity.
+- Prioritize silhouette and curvature. Remove redundant geometry and unintended internal surfaces. Check normals, smoothing and mesh integrity.
 - If simplified versions are needed later, create them on a separate copy after the master is complete and compare them against the master at intended viewing distances.
 
 ## 16 — UV mapping and packing
 
-- Place seams along natural boundaries and account for deformation. Check distortion, orientation and continuity before packing.
+- Place seams along natural boundaries. Check distortion, orientation and continuity before packing.
 - Share atlas space and stack islands only where surface information can be shared. Keep unique regions independently editable. Validate padding and filtering at render size.
 
 ### Texture resolution
@@ -94,7 +94,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 ## 17 — Stylized PBR and shading
 
-- Follow the shared [sourcing workflow](Rendering-Guidelines.md#texture-sourcing) and [surface response guidelines](Rendering-Guidelines.md#02--surface-response).
+- Follow the shared [sourcing workflow](Material-Guidelines.md#texture-sourcing) and [surface response guidelines](Material-Guidelines.md#surface-response).
 - Preserve the character’s graphic shapes through controlled material variation. Check the result under changing light and across poses. Keep surface detail subordinate to the expression and silhouette.
 
 ## 18 — Skin and anatomical texturing
@@ -109,7 +109,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 ## 20 — Clothing and material texturing
 
-- Establish distinct material responses before layering patterns and wear. Fit texture direction to construction and deformation.
+- Establish distinct material responses before layering patterns and wear. Fit texture direction to garment construction.
 - Check continuity, scale and filtering across panels. Reduce detail where overlapping patterns obscure the pose.
 
 ## 21 — Facial expressions and shape keys
@@ -121,7 +121,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 ## 22 — Scene organization and workflow
 
 - Save recoverable revisions before major changes and keep modifiers editable where practical.
-- Name and group related data consistently. Apply Rotation and Scale while preserving intentional Origins, and verify dependencies before final rendering.
+- Name and group related data consistently. [Check transforms](Automation-Guidelines.md#transforms) and verify dependencies before final rendering.
 - Track the character master, linked resources and local overrides in the [project manifest](README.md#project-manifest).
 
 ## 23 — Quality assurance and final validation
