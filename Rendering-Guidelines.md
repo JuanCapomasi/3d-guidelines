@@ -8,6 +8,7 @@
 - Start with a matte Principled BSDF or Diffuse BSDF. Paint the dominant light, shadow, ambient occlusion, highlights and reflections into the color map. Let scene lights respond to the modeled forms.
 - Choose filtering per texture. Check that gradients stay smooth, lettering stays legible and fine highlights survive at gameplay distance. Use Closest when individual texels are part of the design.
 - Keep exposure steady. Preserve readable midtones while allowing small light sources to approach white.
+- Preview pale hair and skin against a bright background at delivery size. Keep the fringe edge visible and check that facial highlights retain their shape.
 
 ## 02 — Surface response
 
@@ -19,6 +20,7 @@
 | Water, glass, CRT screens and isolated wet accents | Roughness 0.15–0.35 where reflection is needed | Try painted glass, a simple translucent pane or a low-resolution planar reflection. Keep nearby surfaces matte. |
 
 - Model important plane changes and silhouettes directly. Reserve light normal detail for vehicles or architecture where the surface needs it.
+- Set the waterline on floating or wading subjects before placing ripples. Break the reflection near the contact point and trail the wake behind the moving subject.
 - Use emission for visible sources such as lamps, signs, screens and embers. Keep surrounding painted surfaces responsive to light.
 - Rotate a directional light through 360°. Watch for doubled shadows, moving plastic sheen and highlights that obscure the painted forms. Adjust the light or material first. Use unlit shading with painted occlusion as a fallback.
 
@@ -45,17 +47,22 @@ Choose a palette for the scene’s mood. Treat the swatches as starting colors f
 ## 04 — Lighting and atmosphere
 
 - Use a broad directional key for sunny afternoons, soft sky fill for overcast streets and localized pools of light for night scenes. Place each pool near a visible fixture or opening.
+- At the darkest intended exposure, keep useful details such as the jamb and handle of a lit doorway visible. Check that light spilling onto a tent follows its planes and fades with distance from the lantern.
 - Add restrained cool fill to keep the face readable. Use rim light only where moonlight, a window, a streetlamp or a screen could produce it.
+- Test eyes under bangs, hat brims and visor openings at the strongest head tilt and under the most saturated scene light. Disable glow briefly and check that pupils, lids and the edge of the fringe remain distinguishable.
 - Use a simple painted sky dome or tinted ambient light. Paint or bake reflected color from nearby surfaces, such as amber spill on a tent or fluorescent green on tile.
 - Ground objects with projected shadows, shadow maps or baked occlusion. Start optional vertex occlusion at 0.2–0.6 strength and reduce it if the texture already contains deep shadow.
 - Introduce linear or gentle exponential fog around the middle distance. Let far values converge toward the sky while the foreground stays clear.
+- Check the skyline against street-level objects. Keep distant hills and buildings lower in contrast than the foreground, even under overcast light.
 - Toggle lights individually. In a fully unlit fallback, bake the necessary light pools and contact shading into vertex colors or the atlas.
 
 ## 05 — Camera and framing
 
 - Use perspective near human eye level for streets, rooms and gameplay. Try 35–50 mm equivalent for exploration and candid portraits.
+- For first-person props, use the intended gameplay field of view. Check the nearest fingers, held screen or tool and distant controls in the same frame. Keep foreshortened hands clear of key facial features in close portraits.
 - Use 50–85 mm equivalent for turnarounds and small dioramas. Use orthographic views for proportions, wireframes and modular alignment.
 - Frame portraits from the front, three-quarter view and profile. For miniature scenes, raise the camera enough to reveal the floor plan and prop spacing.
+- Stagger head heights in group portraits. Check gaps around glasses, lashes, antlers and headwear against neighboring figures, branches and circular backlights.
 - Leave depth of field off by default. Use distance haze to separate planes. Keep camera movement steady during inspection.
 
 ## 06 — Motion review
