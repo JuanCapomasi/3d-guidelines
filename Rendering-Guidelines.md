@@ -9,13 +9,21 @@
 
 ### Texture sourcing
 
-1. Begin after the [model pass](README.md#model-sourcing). Inventory approved resources, including maps supplied with sourced models. Reuse suitable maps, masks and decals. Group missing assets by shared requirements.
+1. Begin after the [model pass](README.md#model-sourcing). Inventory approved resources, including maps supplied with sourced models. Group missing assets by shared requirements. Check the [local asset library](Asset-Library.md#find-and-reuse) for suitable maps, masks and decals before searching online.
 2. **Search online before generating missing textures.** Check a short list of previews against the required scale, coverage, available channels and art direction. Verify usage and redistribution terms at the source before adopting an asset.
 3. Test the strongest candidate on representative geometry. Download only the maps and resolution needed. Record the source, license, attribution requirements and modifications with the asset so future work can reuse it.
 4. Adapt suitable results to the shared style. **Use image generation only when a completed online search yields no usable match for a missing texture or decal.** Generate only what is missing. A blocked search leaves the item pending.
 5. Check generated assets for unwanted lighting, seams, scale and channel alignment on the target mesh. Apply the same review to downloaded content.
 
 ## 02 — Surface response
+
+### Material calibration
+
+- Assemble a small representative set on geometry at the intended scale. Save matching views under neutral and preliminary lighting. Keep exposure and color management fixed during comparisons.
+- Tune stylization, detail frequency, roughness variation, normal strength, saturation and contrast together. Compare materials side by side and at delivery size. Preserve their distinct responses.
+- Save the approved settings and preview with the project. Compare each new batch against that baseline. Test changes to shared materials on representative users before applying them broadly.
+
+### Material application
 
 - Keep directional lighting, cast shadows and reflections out of base color. Interpret color maps in their source color space and scalar and normal data as Non-Color. Check packed channels and normal orientation before tuning.
 - Establish base color, metallic behavior and roughness under consistent lighting. Add surface relief only where it improves the read. Use the correct normal or height conversion and check the result under moving light.
@@ -44,9 +52,19 @@
 - Review representative motion at playback speed and at its extremes. Check silhouette, contact, reflections and texture stability. Check loop boundaries where applicable.
 - Isolate camera, lighting and object motion to identify the source of artifacts.
 
+## Visual review loop
+
+After each major stage, render the relevant saved views and **inspect the images**. Successful script execution alone cannot establish visual quality.
+
+1. Compare the overall frame and affected details with the artist’s baseline, the reference and the previous checkpoint. During blockout, judge layout alone.
+2. Identify the largest remaining mismatch. Isolate its cause by toggling the relevant layer or comparing neutral and final lighting.
+3. Correct the responsible layer, render again from the same view and check for regressions elsewhere. Repeat until the stage meets its objectives.
+4. Save the reviewed result and update the [manifest](README.md#project-manifest). If rendering fails, inspect viewport captures. If neither is available, flag the stage as visually unverified.
+
 ## 07 — Inspection and delivery
 
 1. Compare neutral geometry, stylized PBR under neutral light and final lighting from the same saved view. Use viewport captures if rendering is unavailable.
 2. Inspect seams, surface response, decals and readability at delivery size and in motion. Test performance on the target hardware when available.
 3. Keep a clean master with optional finishing effects independently adjustable.
-4. Verify resource permissions and credits. Pack permitted dependencies, reopen the deliverable and check for missing resources. Test required exports and record unresolved issues.
+4. Compare performance and image quality before and after optimization on the same views. Retain changes that solve a measured problem without losing important detail.
+5. Verify resource permissions and credits. Pack permitted dependencies. Reopen the delivery copy without relying on the working library, check for missing resources and test required exports. Document external requirements and unresolved issues.

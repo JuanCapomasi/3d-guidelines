@@ -121,6 +121,7 @@ Apply detailed modeling steps after the [artist handoff and model search](README
 
 - Use the latest artist-edited base and save recoverable revisions. Preserve manual edits and keep modifiers editable where practical.
 - Name and group related data consistently. Verify transforms, origins and dependencies before rigging or export.
+- Track the character master, linked resources and local overrides in the [project manifest](README.md#project-manifest). Test replacements on a copy with the existing rig and representative poses before propagating changes.
 
 ## 23 — Quality assurance and final validation
 
