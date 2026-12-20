@@ -9,10 +9,11 @@
 
 ### Texture sourcing
 
-1. Inventory approved project resources and reuse suitable maps, masks and decals. Group missing assets by shared requirements.
+1. Begin after the [model pass](README.md#model-sourcing). Inventory approved resources, including maps supplied with sourced models. Reuse suitable maps, masks and decals. Group missing assets by shared requirements.
 2. **Search online before generating missing textures.** Check a short list of previews against the required scale, coverage, available channels and art direction. Verify usage and redistribution terms at the source before adopting an asset.
 3. Test the strongest candidate on representative geometry. Download only the maps and resolution needed. Record the source, license, attribution requirements and modifications with the asset so future work can reuse it.
-4. Adapt suitable assets to the project. If search is unavailable or no suitable asset can be used, create only the missing content. Avoid repeated searches and unnecessary generation.
+4. Adapt suitable results to the shared style. **Use image generation only when a completed online search yields no usable match for a missing texture or decal.** Generate only what is missing. A blocked search leaves the item pending.
+5. Check generated assets for unwanted lighting, seams, scale and channel alignment on the target mesh. Apply the same review to downloaded content.
 
 ## 02 — Surface response
 

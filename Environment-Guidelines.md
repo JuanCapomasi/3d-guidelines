@@ -5,7 +5,7 @@
 ## 01 — Setting and composition
 
 - Read the brief for purpose, condition, scale and visual hierarchy. Establish the intended viewpoints and any required access or movement.
-- Block out major masses and negative space. Check the composition at display size before subdividing it.
+- Keep the first layout rough, untextured and editable. [Hand it to the artist and stop](README.md#workflow). Resume from the returned scene and complete the [online model search](README.md#model-sourcing) for each replacement before detailing it.
 - Group details by use and physical relationships. Vary density to direct attention. Check that the arrangement still communicates the intended state with effects disabled.
 
 ## 02 — Scale and modular construction
@@ -31,11 +31,13 @@
 
 ### Decal pass
 
-1. Review the assembled environment for visible tiling, abrupt transitions and areas that need evidence of construction, use or age.
-2. Use decals as the primary way to add localized variation. Work from broad transitions to fine surface marks. Place each layer according to its cause and the condition established in the brief.
-3. Fit the projection to the receiving surface. Control placement independently of the base texture. Mask only the material channels affected by each layer.
-4. Vary spacing, scale and coverage while preserving direction and visual hierarchy. Leave quieter areas where additional detail would compete with the focal point.
-5. Toggle the layers and compare at delivery size. Check for repeated shapes, visible borders, projection spill, depth conflicts and flicker. Consolidate costly layers after approval and retain editable sources.
+**Use decals extensively throughout the scene.** Plan for multiple layers of local variation on shared materials. Review whole surfaces and the boundaries between them separately.
+
+1. **Break repetition.** Inspect adjacent instances together. Use independently placed decals to interrupt recurring patterns and give repeated components distinct histories while retaining shared base materials.
+2. **Bridge transitions.** Trace visible joins between surfaces. Use continuous or overlapping decals to connect finishes, soften abrupt changes and cover small visual gaps. Repair actual openings or broken silhouettes in the geometry first.
+3. **Describe surface changes.** Use decals as the first choice for localized damage, deposits, repairs and changes in finish. Build from broad changes to smaller marks. Follow the underlying form and the cause of each change.
+4. **Control the layers.** Fit projections to their receivers. Vary placement, footprint, spacing and coverage independently of the base texture. Mask only the affected PBR channels. Keep layers editable.
+5. **Review coverage.** Toggle decals off and on at delivery size. Revisit any conspicuous repeats or disconnected transitions. Check for visible borders, projection spill, depth conflicts and flicker in motion. Simplify competing marks where they weaken the focal point. Consolidate costly layers while retaining editable sources.
 
 ## 05 — Foliage and openwork
 

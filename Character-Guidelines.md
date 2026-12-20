@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Environments](Environment-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
 
-Use these steps for the features present in the design. Keep the character master editable and build levels of detail separately.
+Apply detailed modeling steps after the [artist handoff and model search](README.md#workflow). Use the sections relevant to the design. Keep the character master editable and build levels of detail separately.
 
 ## 01 — Fake depth and end caps
 
