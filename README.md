@@ -1,35 +1,68 @@
-# Theme Starter
+# Handheld Anime 3D
 
-Give Gemini GEMINI.md, art/rules.json, templates/rule.json and the reference material you choose. Ask for the updated JSON. Save it as art/rules.json. This works for one object, a whole world or a user interface. Leave irrelevant fields empty.
+[Character modeling guidelines](Character-Guidelines.md) cover all 23 modeling, painting, rigging and inspection topics. [The editable rule set](art/rules.json) also covers environments, lighting, camera work and delivery.
 
-## The short route for 3D work
+## Visual direction
 
-Open a terminal in the extracted Theme-Starter folder. Use Python 3.9 or later. On Windows use py -3 in place of python3. No packages, app, model account or internet access are needed to run these commands.
+Expressive, hand-painted anime characters in intimate, lived-in spaces. Let the references guide proportions and mood. Handheld-inspired anime forms, clear jaw and chin planes, sculpted locks, modeled clothing and hardware, painted surfaces and matte lighting.
 
-    python3 theme.py check
-    python3 theme.py build
-    python3 theme.py check
+The reference collection spans two distinct moods.
 
-Start with check on the untouched folder. After edits, build regenerates the two Hex files and check catches stale output. Edit the JSON, never the generated files. A blank kit passes with zero authored entries. For a rules-only project, stop here.
+- **Playful, expressive, cozy/pop craft** - chunky anime/stylized characters, charming voxel/pixel rooms, miniature props, and lush hand-painted nature dioramas (`S005`, `S006`, `S016`, `S033`, `S069`, `S070`, `S075`, `S090`, `S097`, `S101`, `S113`, `S114`, `S119`).
+- **Liminal, moody, nostalgic realism** - overcast urban alleys, dim tiled underpasses, rusted industrial corridors, late-night interiors, and survival-horror portraits (`S011`-`S014`, `S021`-`S025`, `S028`-`S032`, `S035`, `S048`, `S054`, `S087`, `S094`).
 
-Each nonempty field becomes one tagged direction. Use the rules array for decisions needing a condition, exception, evidence or test. Copy templates/rule.json once per decision. Use unique titles, positive tags, and blank strings for unknown details. Give quantities units and a working range. Keep renderer-specific assumptions in delivery. Preserve source IDs in evidence.
+One of the strongest recurring signatures is **pairing both moods together**: an expressive, crisp-silhouetted stylized character placed inside a weathered, atmospheric, or pixel-tactile world (`S016`, `S048`, `S054`, `S078`, `S084`, `S103`, `S104`).
 
-## What to give another person or model
+## Production defaults
 
-- hexes/general/theme.yaml contains readable General Hex records with title, tags and body. Filter by custom, direction or foundation. The first two carry your work. The shared foundation covers usability, evidence, motion and provenance.
-- hexes/contract.yaml is a workspace contract for Open Clank v2. Its built-in required_files check targets the extracted kit root. Human review rules cover art and theme. Both files use JSON syntax, valid YAML. Review and remap paths before adopting rules in a different project. Nothing installs or activates itself. No executable hooks.
-- The foundation profile and guidance are shared defaults, separate from your art. The checked-in foundation companion is static. Changing those defaults is outside the authoring tool.
-- Review the outputs before sharing. Exclude private inputs. A model can read the General Hex file as text. For Open Clank use the extracted root and run openclank hex explain --config hexes/contract.yaml art/rules.json to inspect scope.
+- Use metric meters and applied scale (1, 1, 1). Match the chosen character reference and nearby objects. Use +Z up, −Y forward and +X toward the character’s left.
+- Use Blender EEVEE with matte Principled BSDF (roughness 0.80–0.98, Specular IOR Level 0–0.15) or Diffuse BSDF. Paint light, shadow, AO, highlights and reflections into the color map. Retain scene-light response and check for doubled shadows. Use unlit shading as a fallback.
+- Use smooth painted transitions in shadows and crisp accents where useful. Select filtering to suit the art. Pixelation is optional. Use sRGB color maps, Standard color management and clean native-resolution output.
+- [Section 15](Character-Guidelines.md#15--uv-mapping-and-packing) lists suggested texture sizes. Adjust each dimension as needed. Share maps where practical and prioritize faces, hands and nails.
 
-## Optional full universal theme
+## Character construction
 
-Only do this if you want a finished Theme Engine data definition. art/rules.json is an independent authoring extension. Transfer accepted decisions into theme/design.md and theme/definition.json deliberately. There is no automatic conversion from prose to assets, materials, executable shaders or a renderer.
+Follow the artist-edited base and character references. For an unspecified humanoid, 4.5–6 heads and 1.55–1.75 m are starting references only. Adapt to chibi, armored and other designs. Distribute geometry by silhouette, facial planes, garment construction, deformation and detail. Previous estimates of 1,200–3,500 triangles for primary characters and 3,500–6,000 for deformation-heavy heroes are planning references only. Exceed them for complete masters. Reserve simplification for dedicated LODs. Small prop and diorama estimates span 40–1,200 triangles.
 
-1. Fill identity, design intent and provenance. Keep status draft. templates/entries.json gives empty array item shapes by field path. Keep the universal fields separate from 3D extensions.
-2. Define semantic roles and palettes with unique pigment IDs and #RRGGBB swatches. Light and dark are separate from full, 5, 3, 2 or monochrome base counts. Derived shading is allowed. Use one palette across modes. Record scale and geometry units. Include licenses with any local fonts.
-3. Describe timing in milliseconds, normalized progress, easing names, motion subjects, interruption and a reduced fallback. Put optional shader intent, scope and limits in effects. The reference field is a 2D measurement space independent of scene coordinates.
-4. Fill 24 surface studies, 10 glyphs and 6 expressions at the listed relative SVG paths. Use 64 × 64 material samples. They need not tile. Keep symbols out of material samples. All artwork is illustrative and optional in final scenes.
-5. Run python3 theme.py finish to check the core data and local file presence and write theme/definition.built.json beside the draft. Move an earlier output before repeating. This is a definition, not an installed theme. No browser adapter or 3D runtime is bundled.
+Give every master recessed, outward-angled white sockets, shallow irises, separate thick lashes covering the socket edges, expressive lips and a complete mouth with gums and tongue. Model one connected row per jaw with slightly protruding teeth, shallow grooves, distinct biting edges and longer pointed canines. Drive facial shape keys with armature bones and Blender Drivers. Deform lids and lashes together for blinks. Only dedicated LODs may simplify the face or use texture blinks.
 
-Schemas include the original v1 theme, appearance mode, export profile, color contracts and foundation, plus the separate art schema. The checker covers the draft, key semantic links and Hex reproduction. It does not validate optional request templates, inspect artwork, test performance, certify licenses or prove visual fidelity. Review actual renders under fixed camera and lighting before accepting a rule.
+Model garment construction, pockets, seams, folds, buttons, zippers, fasteners, attachment points and decorations. Reinforce them with paint. Only exceptionally small fabric details may be paint-only. Flat printed graphics belong in the texture. For hollow garment openings, recess a single fan center and map the cap to a shared black swatch. Model visible interiors where required.
 
+Build all character limbs (arms, legs, hands, feet, and head/neck joins) as fully connected, continuously welded geometry attached cleanly to the torso and body mesh, smooth shaded across the connected form with well-defined polygonal edges. Leave a limb detached or floating ONLY when the specific character reference explicitly specifies a fully floating limb.
+
+Design joint loops for linear skinning. Keep volume on the outside of elbows and knees and compress the inside toward the pivot. Try three outer loops and two inner loops. Align the finger folds with the knuckles, place the wrist joint just above the thumb base and use a long thumb bone.
+
+## Environments and props
+
+Build modular rooms and streets from shared wall, floor, doorway and fixture pieces. Share atlases across the kit. Use doors, railings, bins or furniture as familiar scale references. Build leaves, vines, grass tufts, pine boughs, chain-link fences, fan cages, and thin branches using layered cards with hard-threshold alpha clipping (`alpha clip`, proposed cutoff 0.5) and bold blocky or pixelated silhouettes. Stack cards into chunky readable volumes rather than lone flat paper planes.
+
+Maintain a deliberate visual separation between expressive characters and atmospheric environments by keeping world surfaces quieter in chroma or anchored in unified mid-dark/overcast values while reserving cleaner color blocks, brighter face values, and crisp silhouette separation for characters. Treat Y2K high-saturation neon scenes as an explicit sub-variant where stark ink-black outlines or value silhouettes preserve legibility.
+
+Light moody interiors and dusk/night environments using sparse, physically motivated practical fixtures (overhead fluorescents, caged amber bulbs, camp lanterns, glowing monitors, streetlamps) paired with baked or vertex ambient occlusion in corners and beneath props. Use gentle overcast ambient fill for dreary daytime exteriors, warm-key/cool-shadow sunlight for cheerful stylized outdoors, and subtle distance fog to dissolve far boundaries.
+
+## Palette references
+
+Use these as starting colors for painted surfaces and scene lighting. Adjust them to the supplied references.
+
+| Role | Cozy Pixel Daylight | Retro Urban Overcast & Liminal | Y2K & Stylized Character Pop |
+|---|---|---|---|
+| surface neutral | `#8D928B` | `#7A7B73` | `#594F63` |
+| surface shadow | `#3B444B` | `#252421` | `#262033` |
+| accent warm | `#C87552` | `#8B5436` | `#E89AA4` |
+| accent cool | `#6A9480` | `#5E726B` | `#6ED3E8` |
+| accent signal | `#F0B954` | `#9AC86D` | `#C8F052` |
+| ink dark | `#1F2328` | `#131314` | `#17141D` |
+| highlight cream | `#ECE3CE` | `#E3DCC2` | `#F1DFD2` |
+| atmosphere haze | `#97B8D6` | `#666C70` | `#434A72` |
+
+## Verification
+
+Try a four-second turntable (S077, S113, S115, S116, S119) and a 1.2-second idle weight shift (S018).
+
+Render a neutral gray (#808080) clay view with the authored normals. Then compare the painted matte material against a default smooth Principled shader at roughness 0.5. Keep the geometry, camera and palette identical between the two material views. If automated rendering is unavailable, capture static viewport screenshots in flat-gray clay mode and textured matte mode from the same saved camera bookmark.
+
+Check expression deformation, scale beside a familiar prop, seams and nail islands. Reopen the packed file before delivery. Preserve the artist’s original save.
+
+## Reference index
+
+[Source IDs and rights](inputs/sources-index.json) cover 119 unique references from 123 files. S074 could not be decoded and supplied no visual guidance. Keep third-party artwork out of the repository.

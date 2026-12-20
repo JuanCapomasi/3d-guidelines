@@ -1,21 +1,21 @@
 {
   "identity": {
-    "name": "Tactile Retro Low-Poly",
-    "emotionalIntent": "Intimate, handmade, and nostalgically expressive late-1990s to early-2000s 3D craft where visible polygonal facets and low-resolution painted or pixelated surfaces feel deliberate, warm, and atmospheric rather than technically incomplete.",
-    "signature": "Radical geometric economy paired with matte, texture-driven pixel-art storytelling: Stylized Anime/PS1 proportions, sharp polygonal silhouettes with very well-defined plane breaks (such as the face/chin meeting the underside of the jaw/neck), smooth-shaded surfaces with deliberate sharp edge boundaries, fully connected limbs by default, sculpted hair and garment shells, true 3D facial structure (concave outward-angled eye sockets plus 3D mouth with individually notched teeth and tongue), and crisp 64 px/m nearest-neighbor pixel atlases rendered cleanly in Blender EEVEE.",
-    "contrast": "Expressive, clean-silhouetted Stylized Anime/PS1 characters set against grounded, atmospheric, or cozy modular pixel-textured environments; crisp planar facets juxtaposed with visible 64 px/m nearest-neighbor texel grain; muted overcast or dim spatial backdrops punctuated by isolated warm practical light pools or bold character accents.",
-    "avoid": "Flat painted-only faces, painted-on 2D eyes or mouths, unified featureless teeth strips on hero characters, smooth high-poly subdivision curves, soft undefined planar transitions (such as a mushy face/chin blending into the jaw/neck), detached or floating limbs unless explicitly specified by reference, glossy plastic PBR specular highlights, blurry Linear/bilinearly upscaled textures, complex procedural shaders competing with pixel textures, baked-in CRT/dither/bloom post-processing in Blender renders, realistic wispy hair cards, and averaging distinct cozy, gritty, and neon variants into a bland middle ground."
+    "name": "Handheld Anime 3D",
+    "emotionalIntent": "Expressive, hand-painted anime characters in intimate, lived-in spaces. Let the references guide proportions and mood.",
+    "signature": "Handheld-inspired anime forms, clear jaw and chin planes, sculpted locks, modeled clothing and hardware, painted surfaces and matte lighting.",
+    "contrast": "Use framing, values and negative space to keep characters legible against atmospheric or cozy modular environments.",
+    "avoid": "Avoid painted-only faces, featureless tooth strips, plastic highlights, indiscriminate smoothing and detached anatomy unless the reference specifically calls for it."
   },
   "artDirection": {
-    "medium": "Blender-authored real-time low-poly 3D polygonal meshes textured primarily with crisp nearest-neighbor (Closest) pixel-art diffuse atlases (Mode T1, primary default for both characters and environments); retro downsampled photo-weathered textures (Mode T2) and chunky hand-painted/gradient ramps (Mode T3) are retained only as explicit opt-in secondary exceptions.",
-    "era": "Late-1990s to mid-2000s console and handheld 3D craft (PlayStation 1, Nintendo 64, Dreamcast, PlayStation 2, Nintendo DS, PSP, and modern #256fes retro-revival).",
-    "influences": "Low-poly anime action-adventure games, atmospheric early-2000s urban exploration and survival-horror environments, crisp pixel-textured indie 3D dioramas, and strict-budget low-poly craft challenges (#256fes).",
-    "abstraction": "High geometric simplification with selective representational fidelity: macro anatomy and architecture reduce to clear planar wedges, blocks, and stepped silhouettes, while character faces retain true 3D low-poly structure (concave meshed eyes set inside slightly outward-angled eye socket holes plus a 3D mouth cavity with individually notched upper/lower teeth and a 3D tongue) and surface storytelling (blush, signage, stains, fasteners, mortar, folds) lives inside crisp 64 px/m nearest-neighbor pixel textures.",
-    "markMaking": "Primary Mode T1: crisp 64 px/m nearest-neighbor pixel-art texel blocks snapped cleanly to polygon boundaries with hard edges and occasional ordered or hand-placed pixel dithering (spanning both bright cozy palettes and dark gritty/rusted palettes); opt-in exceptions only for downsampled photo grit (Mode T2) or chunky painterly brushwork/UV gradient cuts (Mode T3).",
+    "medium": "Stylized 3D meshes with hand-painted textures for characters, props and environments in Blender EEVEE.",
+    "era": "Handheld 3D games, with no console generation requirement.",
+    "influences": "Handheld anime games and the facial planes of Guilty Gear. Use the references for individual designs and moods.",
+    "abstraction": "Keep the front of the face relatively flat. Define the nose, jaw and chin with paired support loops and a clear change of plane. Model facial depth, cloth construction, folds and hardware.",
+    "markMaking": "Use smooth painted transitions in shadows and crisp accents where useful. Select filtering to suit the art. Pixelation is optional.",
     "silhouette": "Unmistakable at distance and in neutral clay: oversized hair wedges, flared cuffs/boots/skirts, peaked collars, protruding architectural trims, pipes, and hard-edged cutout foliage clusters break the outer contour with clean angular turns rather than rounded tubes.",
-    "proportions": "Primary default: Stylized Anime/PS1 proportions (4.5-6.0 heads tall, proposed starting height 1.55-1.75 m in Blender, with pointed wedge chin, tapered waist, slightly enlarged expressive head, and chunky cuffs/boots). Secondary character overrides only when a specific design calls for them: chibi/handheld (2.5-3.5 heads, 1.10-1.35 m) or gritty/armored humanoid (5.5-7.0 heads). Environments use slightly chunky, human-readable modular proportions where door frames, trim, pipes, and furniture thicken slightly so silhouettes hold cleanly alongside 64 px/m pixel art.",
+    "proportions": "Follow the artist-edited base and character references. For an unspecified humanoid, 4.5–6 heads and 1.55–1.75 m are starting references only. Adapt to chibi, armored and other designs.",
     "shapeLanguage": "Sharp polygonal angular wedges, tapered prisms, octagonal or hexagonal limb tubes, chamfered boxes, stepped polygonal foliage clusters, and crisp A-line triangular garment cones with very well-defined edges between major planes (for example, a crisp edge separating the face/chin from the underside of the jaw and neck), rendered smooth shaded with intentional sharp edge breaks; avoid perfectly spherical balls, soft blobby bevels, or mushy anatomical transitions.",
-    "ornament": "Sparse geometric protrusions reserved for silhouette-defining accessories (belts, straps, collars, hair bows, lanterns, overhead pipes, street signs, roof vents); flat secondary trim, buttons, pockets, stickers, stitching, and grime are painted directly into the albedo.",
+    "ornament": "Model garment construction, pockets, seams, folds, buttons, zippers, fasteners, attachment points and decorations. Reinforce them with paint. Reserve texture-only fabric work for exceptionally small details. Flat printed graphics belong in the texture.",
     "composition": "Readable figure-ground separation driven by value grouping and silhouette framing: characters claim clear negative space or contrast cleanly against architectural doorways, tiled corridors, or dusk skies; props cluster in storytelling islands (dumpster with cans/bags, campsite around lantern, lockers beside tables).",
     "negativeSpace": "Generous flat or softly value-graded planes across walls, floors, skirts, jackets, and sky domes give busy pixel clusters, painted faces, and signage room to breathe."
   },
@@ -26,31 +26,63 @@
     "darkMode": "Dim dusk, night, or enclosed interiors built on deep charcoal/indigo/olive shadows with localized warm amber, sickly fluorescent green-white, or cyan/magenta screen pools; keep focal character faces readable via gentle bounce or directional key without flattening surrounding darkness.",
     "reducedColors": "Maintain full silhouette and face legibility in 2-to-5-tone or near-monochrome schemes (as in dark-steel pixel armor, dusk camps, and silhouetted turntables) by assigning distinct value bands to head/face, torso, limbs, and ground plane.",
     "colorSpace": "Author diffuse textures in sRGB with Blender Color Management View Transform always set to Standard (never AgX or Filmic), treating painted albedo values as the primary visual truth without filmic desaturation or heavy post-grade curves that wash out deliberate pixel-art colors.",
-    "toneMapping": "Always set Blender Color Management View Transform to Standard (Look: None) so crisp brights on practical bulbs, specular-free pastel skin, and pixel-art chroma render true to authored sRGB values without AgX/Filmic rolloff or cinematic contrast crushing."
+    "toneMapping": "Always set Blender Color Management View Transform to Standard (Look: None) so crisp brights on practical bulbs, specular-free pastel skin, and pixel-art chroma render true to authored sRGB values without AgX/Filmic rolloff or cinematic contrast crushing.",
+    "palettes": {
+      "Cozy Pixel Daylight": {
+        "surface-neutral": "#8D928B",
+        "surface-shadow": "#3B444B",
+        "accent-warm": "#C87552",
+        "accent-cool": "#6A9480",
+        "accent-signal": "#F0B954",
+        "ink-dark": "#1F2328",
+        "highlight-cream": "#ECE3CE",
+        "atmosphere-haze": "#97B8D6"
+      },
+      "Retro Urban Overcast & Liminal": {
+        "surface-neutral": "#7A7B73",
+        "surface-shadow": "#252421",
+        "accent-warm": "#8B5436",
+        "accent-cool": "#5E726B",
+        "accent-signal": "#9AC86D",
+        "ink-dark": "#131314",
+        "highlight-cream": "#E3DCC2",
+        "atmosphere-haze": "#666C70"
+      },
+      "Y2K & Stylized Character Pop": {
+        "surface-neutral": "#594F63",
+        "surface-shadow": "#262033",
+        "accent-warm": "#E89AA4",
+        "accent-cool": "#6ED3E8",
+        "accent-signal": "#C8F052",
+        "ink-dark": "#17141D",
+        "highlight-cream": "#F1DFD2",
+        "atmosphere-haze": "#434A72"
+      }
+    }
   },
   "materials": {
     "substance": "Matte painted wood, plastered concrete, weathered brick, worn painted metal, stiff woven cloth, soft matte skin, and stylized foliage cards; everything feels tactile, dry, and hand-crafted rather than slick or synthetic.",
     "surfaceFinish": "Unvarnished matte to dry eggshell across nearly all characters, props, and architecture; specular shine is painted into the diffuse texture (such as hair bands, eye catchlights, or metal scratches) instead of driven by glossy real-time reflections.",
     "roughness": "High matte roughness by default (proposed starting range 0.80-0.98 for diffuse/PBR pipelines, or pure unlit/Lambert shading); lower roughness (proposed starting range 0.15-0.35) is reserved strictly for explicit water surfaces, glass/CRT screens, or isolated wet accents.",
     "metallic": "Keep metallic at 0.0 for default matte workflows and communicate armor, pipes, cans, or hardware through painted light-to-dark value ramps and edge highlights; if a PBR metallic value is used on dark industrial steel or vehicles, pair it with high roughness (proposed starting range 0.55-0.80) so reflections stay broad and non-chrome.",
-    "specular": "Suppressed or disabled (proposed starting specular factor 0.0-0.15) to eliminate modern plastic rim glare on low-poly faces, hair, and brick walls.",
+    "specular": "Suppressed or disabled (proposed starting specular factor 0.0-0.15) to eliminate modern plastic rim glare on faces, hair, and brick walls.",
     "transmission": "Rare and simplified: use opaque painted glass with bright highlights or simple semi-transparent panes for windows and cabinets; for pond/puddle water, pair low-res planar reflection or crisp pixel-broken sky reflection with matte surrounding banks.",
     "subsurface": "Disabled by default; express skin warmth and thin-ear/cheek softness through painted diffuse blush and gentle hue shifts rather than real-time subsurface scattering.",
     "emission": "Strict accent role only: reserve self-illumination for motivated practicals (lanterns, caged bulbs, fluorescent ceiling tubes, CRT monitors, neon storefront signs, fireflies/embers, and glowing eyes in dark variants) so emissive pixels never muddy the overall value hierarchy.",
-    "normalDetail": "Avoid normal maps in pixel-texel (T1) and ultra-low/hand-painted (T3) assets where geometry planes and painted albedo define form; allow light, low-resolution normal detail only as an explicit option in gritty retro-vehicle or PS2-era realistic architecture variants.",
-    "displacement": "None; never rely on height-map tessellation or parallax displacement—Silhouette edges are modeled explicitly in low-poly geometry.",
-    "textureScale": "Locked baseline pixel texel density of 64 px/m (pixels per meter) across environments, props, and character bodies/clothing using Blender Closest (nearest-neighbor) interpolation on power-of-two atlases (typically 64x64 to 512x512 px; e.g., a 2 m x 2 m wall bay maps cleanly to 128x128 px). Reserve 20-35% of a character's single pixel atlas (or an elevated face texel density) for the head, concave eyes, individually notched teeth, and 3D mouth interior so facial expressions stay razor-sharp.",
+    "normalDetail": "Use modeled planes and painted albedo for form. Reserve light normal detail for gritty vehicles or architecture when useful.",
+    "displacement": "Model the silhouette directly without parallax or tessellation.",
+    "textureScale": "Small props and accessories 128–512 px. Standard props 256–1024 px. Large props and vehicles 512–2048 px. Background characters 512–1024 px. Standard characters 1024–2048 px. Highly detailed main characters 2048–4096 px. Modular environment assets 512–2048 px. Large shared environment atlases 2048–4096 px. These are suggested square sizes. Adjust either dimension, including for non-square maps, and favor shared atlases. Allocate by viewing distance and detail without a fixed density or atlas percentage.",
     "weathering": "Baked directly into diffuse atlases: corner grime, water-stain streaks below ledges, chipped paint along pixel edges, rust patches on metal dumpsters/corridors, and subtle fabric crease darkening; keep stylized/cute characters clean with selective seam/fold darkening unless placed in a gritty horror variant."
   },
   "modeling": {
-    "units": "Metric real-world scale in Blender (meters, m) with applied (1, 1, 1) scale so characters, doors, props, and vehicles snap consistently across modular environments at 64 px/m texel density; default Stylized Anime/PS1 character height 1.55-1.75 m.",
+    "units": "Use metric meters and applied scale (1, 1, 1). Match the chosen character reference and nearby objects.",
     "axes": "Blender right-handed Z-up coordinate system: +Z is Up, -Y is character Front (facing camera in Front Orthographic view), +X is character Left (viewer Right). Apply object transforms before rigging, normal editing, or export.",
     "scale": "Chunky, readable macro scale: thin elements (straps, railings, blades, window mullions, fingers, pipes, eyelid rims, notched teeth) are thickened slightly (proposed starting minimum visual thickness 2-4 cm in world space for environment trim) so they never sub-pixel alias or break into noisy slivers.",
-    "topology": "Clean, low-density quad-and-triangle Blender topology built as sharp polygonal forms with very well-defined geometric edges between major planes and anatomical sections (for example, a crisp edge separating the face/chin from the underside of the jaw and neck), smooth shaded overall with deliberate sharp/creased edges at those transitions. All limbs (arms, legs, hands, feet, and head/neck) must be fully connected as continuous welded geometry to the body unless the character reference explicitly specifies a fully floating limb. Prioritize silhouette edges, true 3D facial structure, and bone-driven deformation: octagonal/hexagonal limbs, collapsed inner elbow/knee creases with 2-3 outer bend loops where budget permits, clean diamond/star back-of-knee flow, wrist joint positioned slightly above thumb base with a long thumb bone, concave inset meshed eyes inside eye socket holes angled slightly outward to the sides, and a recessed 3D mouth cavity containing individually notched 3D upper/lower teeth, gums, and a 3D tongue rigged with bone-driven shape keys.",
+    "topology": "Clean, quad-and-triangle Blender topology built as sharp polygonal forms with very well-defined geometric edges between major planes and anatomical sections (for example, a crisp edge separating the face/chin from the underside of the jaw and neck), smooth shaded overall with deliberate sharp/creased edges at those transitions. All limbs (arms, legs, hands, feet, and head/neck) must be fully connected as continuous welded geometry to the body unless the character reference explicitly specifies a fully floating limb. Prioritize silhouette edges, true 3D facial structure, and bone-driven deformation: octagonal/hexagonal limbs, collapsed inner elbow/knee creases with 2-3 outer bend loops where budget permits, clean diamond/star back-of-knee flow, wrist joint positioned slightly above thumb base with a long thumb bone, concave inset meshed eyes inside eye socket holes angled slightly outward to the sides, and a recessed 3D mouth cavity containing individually notched 3D upper/lower teeth, gums, and a 3D tongue rigged with bone-driven shape keys.",
     "bevels": "Avoid soft multi-segment bevels; use crisp single-step chamfers or hard 90-degree edges so planar shading breaks and painted pixel edge highlights catch the eye cleanly.",
-    "detailBudget": "Proposed starting triangle budgets adjusted for true 3D eyes and individually notched 3D teeth/mouth interiors: primary Stylized Anime/PS1 characters 1,200-3,500 tris (allocating roughly 250-450 tris to concave outward-angled eye sockets, eyelids, mouth cavity, individually notched teeth, gums, and tongue); higher-deformation hero quad characters 3,500-6,000 tris; distant background NPCs or tiny creatures without interior mouths 250-700 tris; small props 40-500 tris; hero vehicles and modular prop dioramas 250-1,200 tris.",
-    "instancing": "Reuse modular architectural panels (wall bays, door frames, floor slabs, lockers, curbstones, streetlamps, trees, trash bags, cans) sharing 1-3 compact power-of-two texture atlases so large spaces feel dense without exploding unique texture budgets.",
-    "levelOfDetail": "Proposed starting approach: because base meshes are already ultra-economical, rely primarily on clean draw-distance fog fade or simple silhouette cards for far background trees/buildings rather than complex multi-tier LOD morphing that breaks facet readability."
+    "detailBudget": "Distribute geometry by silhouette, facial planes, garment construction, deformation and detail. Previous estimates of 1,200–3,500 triangles for primary characters and 3,500–6,000 for deformation-heavy heroes are planning references only. Exceed them for complete masters. Reserve simplification for dedicated LODs. Small prop and diorama estimates span 40–1,200 triangles.",
+    "instancing": "Reuse modular architectural panels, floors, lockers, lights, trees and street props with shared atlases sized for the scene.",
+    "levelOfDetail": "Keep every character master complete. Make simplified versions separately. Distant buildings or trees can fade into fog or use silhouette cards."
   },
   "lighting": {
     "key": "Clear, readable primary light matched to scene mode: broad soft directional sunlight/overcast top-down light for daylight outdoors and cozy interiors, or single motivated practical lamps (ceiling fluorescents, caged bulbs, lanterns, streetlamps) for moody interiors and dusk/night scenes.",
@@ -67,62 +99,61 @@
     "focalLength": "Proposed starting ranges: 35-50 mm equivalent for everyday third-person/first-person exploration and candid character close-ups; 50-85 mm equivalent for clean character turnarounds and prop dioramas with minimal lens distortion.",
     "framing": "Intimate eye-level or slightly low/high three-quarter angles that showcase angular facial planes, hair silhouettes, and receding architectural corridors or cozy cutaway rooms.",
     "perspective": "Grounded human-height perspective in urban/interior environments (emphasizing leading corridor lines, alleys, staircases, and doorways) paired with tabletop miniature three-quarter elevation for isolated prop/terrain dioramas.",
-    "depthOfField": "Off by default—keep both foreground character facets and pixelated/gritty background architecture crisp; apply mild camera haze/distance fog rather than shallow modern bokeh blur.",
+    "depthOfField": "Off by default-keep both foreground character facets and pixelated/gritty background architecture crisp; apply mild camera haze/distance fog rather than shallow modern bokeh blur.",
     "movement": "Deliberate, restrained camera motion (steady turntable orbits for asset review, grounded first-person/third-person traversal, or locked retro fixed-angle security/camcorder framing) without frantic cinematic lens shake."
   },
   "world": {
-    "setting": "Everyday liminal, urban, industrial, and cozy-fantasy spaces—back-alleys, tiled underpasses, break rooms, dorm/bedroom interiors, laundromats, snowy streets, wooded roads, night campsites, mossy rock clearings, and cluttered alleys—treated as intimate, lived-in dioramas.",
+    "setting": "Everyday liminal, urban, industrial, and cozy-fantasy spaces-back-alleys, tiled underpasses, break rooms, dorm/bedroom interiors, laundromats, snowy streets, wooded roads, night campsites, mossy rock clearings, and cluttered alleys-treated as intimate, lived-in dioramas.",
     "mood": "Quietly nostalgic, slightly melancholic or eerie in dim urban/night spaces, and warm, playful, or quirky in bright pixel-cozy and anime-styled scenes.",
     "atmosphere": "Tactile air density achieved through muted distant value compression, subtle cool/warm distance fog, skybox mood, and visible light falloff from practical lamps.",
     "scaleCues": "Grounded mundane anchors: standard doorways, lockers, tiled grids, curb stones, folding camp chairs, vending machines, soda cans, traffic signs, railings, wooden fences, and layered foliage tufts immediately fix human scale.",
     "spatialRhythm": "Alternating clean structural expanses (tiled floors, concrete walls, roads, flat skies) with tight storytelling prop clusters (trash bags/cans beside a dumpster, desk monitors and scattered papers, lanterns and camp gear) and repeating architectural bays.",
-    "fog": "Linear or gentle exponential distance fog in overcast, snowy, industrial, and twilight exteriors (proposed starting onset at mid-ground architectural bays) to blend low-poly horizons smoothly into the skybox.",
-    "particles": "Ultra-economical low-poly or crisp square/pixel particles only where directly motivated: tiny fire embers/sparks, single glowing fireflies, sparse floating dust, or simple steam/smoke wisps (proposed starting cap: handful of particles per focal prop, e.g., 4-12 active elements)."
+    "fog": "Linear or gentle exponential distance fog in overcast, snowy, industrial, and twilight exteriors (proposed starting onset at mid-ground architectural bays) to blend horizons smoothly into the skybox.",
+    "particles": "Ultra-economical or crisp square/pixel particles only where directly motivated: tiny fire embers/sparks, single glowing fireflies, sparse floating dust, or simple steam/smoke wisps (proposed starting cap: handful of particles per focal prop, e.g., 4-12 active elements)."
   },
   "graphics": {
-    "typography": "Crisp bitmap/pixel sans-serif, blocky arcade display, or utilitarian monospace for diegetic street signage, camcorder timestamps, door labels, and wireframe budget callouts.",
-    "symbols": "Simple high-contrast pictograms, road signs, hazard icons, stencil numbers, and painted shirt/emblem decals rendered at matching low texture resolution.",
+    "typography": "Choose legible lettering for signs and prop labels. Match the setting and check it at the intended camera distance.",
+    "symbols": "Use clear pictograms, road signs, hazard icons, stencils and clothing emblems at the surrounding texture density.",
     "illustrations": "Flat graphic prints, posters, stickers, and anime/mascot decals baked cleanly onto clothing, monitors, shop signs, and cluttered tabletops.",
-    "labels": "Diegetic world labeling (cell door plaques, shop banners, Japanese vertical signboards, warning triangles, retro HP/time overlays) integrated into the scene texture budget.",
-    "decals": "Flat painted or alpha-cutout overlays for posters, graffiti, floor litter, manhole covers, and signage; keep decal texel density consistent with the underlying wall or prop.",
-    "states": "",
-    "focus": ""
+    "labels": "Paint street signs, door plaques, route numbers and safety labels at legible scale on their 3D surfaces.",
+    "decals": "Flat painted or alpha-cutout overlays for posters, graffiti, floor litter, manhole covers, and signage; keep decal texel density consistent with the underlying wall or prop."
   },
   "motion": {
     "timing": "Snappy, readable retro cadence: proposed starting step rate of 12-24 fps (or crisp stepped interpolation) for stylized pixel-3D idle loops and mechanical cycles, with smooth continuous rotation reserved for inspection turntables.",
-    "easing": "Clean linear rotation for asset turntables; crisp ease-in-out bobbing for subtle idle breathing/weight shift; abrupt stepped transitions for eye-blink texture swaps.",
+    "easing": "Rotate turntables linearly. Ease idle breathing and weight shifts. Drive modeled eyelid deformations through the armature.",
     "anticipation": "",
     "impact": "",
     "interruption": "",
-    "loop": "Seamless compact loops for turntables, idle weight-shifts, spinning fan blades, flickering practical lights, and 2-4 frame UV-offset eye blinks.",
-    "reducedMotion": "Every character and environment must hold complete identity, silhouette clarity, and mood in a static neutral or posed frame with animated loops, camera orbits, and CRT scanline flicker paused."
+    "loop": "Loop turntables, idle shifts and practical lights cleanly. Use UV blink loops only on dedicated LODs.",
+    "reducedMotion": "Every character and environment must hold complete identity, silhouette clarity, and mood in a static neutral or posed frame with animated loops, camera orbits, and CRT scanline flicker paused.",
+    "review": "Try a four-second turntable (S077, S113, S115, S116, S119) and a 1.2-second idle weight shift (S018)."
   },
   "effects": {
-    "shaders": "Simple, texture-first Blender EEVEE shaders so painted 64 px/m pixel textures carry the visual weight: Principled BSDF with Roughness 0.80-0.98 and Specular IOR Level 0.0-0.15 (or plain Diffuse BSDF / unlit Emission mix) with Image Texture interpolation set to Closest and Alpha Clip for foliage/grates. Avoid complex procedural shader trees; keep inverted-hull outlines off by default.",
-    "parameters": "Proposed starting Blender EEVEE shader controls: Image Texture interpolation locked to Closest (nearest-neighbor), Roughness 0.80-0.98, Specular IOR Level 0.0-0.15, smooth shading across sharp polygonal forms with deliberate sharp/marked edges at major plane breaks (face/chin to underside of jaw/neck, concave eye-socket rims, 3D lip borders, garment hems) and optional custom transferred head normals, Alpha Clip threshold 0.5, and vertex color AO multiply strength 0.2-0.6.",
-    "compositing": "Crisp native-resolution straight renders directly from Blender EEVEE with Color Management View Transform always set to Standard, sharp polygon silhouettes, and razor-sharp Closest pixel textures—no downscaled viewport pixelation, CRT scanlines, or baked-in grading—leaving clean headroom for manual post-editing.",
+    "shaders": "Use Blender EEVEE with matte Principled BSDF (roughness 0.80–0.98, Specular IOR Level 0–0.15) or Diffuse BSDF. Paint light, shadow, AO, highlights and reflections into the color map. Retain scene-light response and check for doubled shadows. Use unlit shading as a fallback.",
+    "parameters": "Choose filtering per image. Use purposeful normal breaks and optional transferred head normals. Start alpha clip at 0.5 and optional vertex AO strength at 0.2–0.6.",
+    "compositing": "Use Standard color management and native resolution. Save post effects for separate editing.",
     "postProcessing": "Off in Blender by default: disable compositor glare/bloom, lens distortion, vignette, chromatic aberration, DOF blur, and dithering so rendered frames stay crisp and clean for external post-editing.",
     "bypass": "Keep Blender's Compositor empty or bypassed by default; any temporary look-dev fog or grade preview must toggle cleanly to zero before final render export.",
-    "fallback": "Plain Diffuse BSDF or unlit Emission + vertex color AO in Blender EEVEE at native resolution with Closest pixel texture sampling and hard Alpha Clip; zero compositor nodes."
+    "fallback": "Use plain Diffuse BSDF or unlit shading with painted AO. Preserve cutouts and leave the compositor bypassed."
   },
   "delivery": {
-    "renderer": "Blender EEVEE primary pipeline (Z-up) with Color Management View Transform always set to Standard, keeping assets inside Blender for now with simple, texture-first matte shaders (Image Texture set to Closest, high-roughness Principled/Diffuse BSDF, Alpha Clip cutout) and crisp native-resolution renders with zero baked-in post-processing so editing happens manually in post; keeping shaders simple also preserves clean portability if exporting to a game engine later.",
-    "targetUnits": "Blender metric meters (m) with +Z Up and -Y Front, 64 px/m baseline pixel texel density, degrees for angles, milliseconds (ms) for motion timing, triangles (tris) for geometry budgets, and power-of-two pixels (px) for nearest-neighbor pixel diffuse atlases.",
-    "performanceBudget": "No measured target-hardware benchmark is assumed; keep EEVEE scenes fast and clean via low-poly budgets (1,200-3,500 tris primary Stylized Anime/PS1 characters with 3D concave eyes and individually notched 3D teeth/mouth/tongue, 40-1,200 tris props) and compact power-of-two 64 px/m pixel atlases.",
-    "dependencies": "Blender EEVEE native modeling, UV editing, vertex colors, armatures with bone-driven shape keys (Drivers), Closest texture filtering, and Alpha Clip materials; no mandatory paid add-ons or complex shader packs.",
+    "renderer": "Use Blender EEVEE with matte Principled BSDF (roughness 0.80–0.98, Specular IOR Level 0–0.15) or Diffuse BSDF. Paint light, shadow, AO, highlights and reflections into the color map. Retain scene-light response and check for doubled shadows. Use unlit shading as a fallback. Use Standard color management with no baked post effects.",
+    "targetUnits": "Metric meters, +Z up, −Y forward, +X character left. Use degrees, milliseconds, triangles and pixel dimensions.",
+    "performanceBudget": "Measure actual performance on target hardware. Use project-specific LODs and shared atlases to meet targets.",
+    "dependencies": "Blender EEVEE, native UV and modeling tools, vertex colors, armatures, Drivers, shape keys and alpha clip. No paid dependencies.",
     "assetRights": "Reference board (123 files / 119 unique images from a personal Pinterest collection) is used strictly for visual style synthesis; do not copy, redistribute, or embed third-party reference images, textures, or characters into authored production assets.",
-    "validationViews": "Inspect every new character or environment asset in Blender EEVEE using three fixed checks: (1) Neutral Clay Render (mid-gray #808080 diffuse, authored flat/creased/custom normals, zero texture/post) to confirm Stylized Anime/PS1 silhouette economy, chunky proportions, sculpted hair/garment wedges, concave outward-angled eye socket depth, individually notched 3D teeth/tongue clearance, and modular scale read immediately—distinct from 64 px/m pixel texel grain, painted blush/grime, practical light pools, and atmospheric fog which belong to surface and lighting passes; (2) Controlled Same-Mesh A/B Comparison using the identical mesh, camera, and palette comparing the authored simple matte texture-first + Closest 64 px/m shader against Blender's default smooth-shaded Principled BSDF (Roughness 0.5, Linear interpolation, smooth normals) to verify crisp facet readability, razor-sharp pixel texels, and zero plastic sheen; (3) Crisp Native-Res Three-Quarter Turntable + Bone-Driven Facial Shape-Key Test (blink, side gaze, wide open mouth showing individually notched teeth & tongue) + In-Context Scale View beside a Z-up modular doorway/prop.",
-    "limitations": "Evidence and specification gaps recorded honestly: (1) One reference file (S074, HEIC format) could not be decoded visually—only its metadata caption was available, so it was not used to drive visual rules; (2) Motion references remain limited to turntables, a short mech idle bounce (S018), a polygonal eye rig (S095), and modeling tutorials (S041-S044)—full character locomotion, speech/lip-sync cadence, and combat impact remain unverified; (3) Interactive UI states, audio, and combat/magic VFX lack reference evidence; (4) Secondary texture modes (T2 photo-grit, T3 hand-painted) remain inactive opt-in exceptions only and should not be mixed into default 64 px/m pixel scenes."
+    "validationViews": "- Inspect the model from frontal, rear, profile, three-quarter, overhead and underside views.\n- Evaluate the model in solid, wireframe and textured views.\n- Render neutral gray clay (#808080) with authored normals. Compare the painted matte result against a default Principled material at roughness 0.5 using the same geometry, camera and palette.\n- Check a native-resolution turntable, a scale reference and the facial controls through blinking, side gaze and a wide-open mouth.\n- Compare the finished model against the supplied references and approved artistic direction.\n- Check for unintended clipping, floating geometry, shading artifacts and inconsistent normals.\n- Inspect UV layouts for unintended overlaps, distortion, insufficient padding and texture bleeding.\n- Verify that intentional UV stacking and fake-depth geometry remain intact.\n- Test facial expressions and joint deformation where applicable.\n- Inspect textures at both close range and typical gameplay distances.\n- Verify that all required resources are present after saving and reopening the Blender file.\n- Document significant modifications and any unresolved issues.",
+    "limitations": "S074 was unreadable and contributed no visual rules. Motion evidence covers turntables, one mechanical idle loop (S018), eye rigging (S095) and modeling studies (S041–S044). Locomotion, lip sync and combat timing are unverified."
   },
   "rules": [
     {
-      "title": "Silhouette-First Polygonal Economy",
-      "body": "Spend polygons almost exclusively on outer silhouette breaks, primary planar changes, rigging creases, and required 3D facial pockets (concave eye sockets and 3D mouth interior with individually notched teeth); delete interior subdivision that can be expressed through 64 px/m pixel diffuse painting. Proposed starting budgets: 1,200-3,500 tris for primary Stylized Anime/PS1 characters (reserving ~250-450 tris for concave eye sockets, eyelids, 3D mouth cavity, individually notched teeth, gums, and tongue), 3,500-6,000 tris for high-deformation hero quad characters, 250-700 tris strictly for distant background NPCs or tiny creatures without interior mouths, and 40-1,200 tris for props and miniature dioramas.",
-      "why": "Visible geometric facets and economical silhouettes are the primary structural fingerprint of this style, while reserving budget explicitly for 3D eyes and mouth prevents ultra-low limits from forcing flat faces.",
+      "title": "Geometry allocation and silhouette",
+      "body": "Distribute geometry by silhouette, facial planes, garment construction, deformation and detail. Previous estimates of 1,200–3,500 triangles for primary characters and 3,500–6,000 for deformation-heavy heroes are planning references only. Exceed them for complete masters. Reserve simplification for dedicated LODs. Small prop and diorama estimates span 40–1,200 triangles. Model garment construction, pockets, seams, folds, buttons, zippers, fasteners, attachment points and decorations. Reinforce them with paint. Only exceptionally small fabric details may be paint-only. Flat printed graphics belong in the texture.",
+      "why": "Retain recognizable forms and reliable deformation at the intended scale.",
       "when": "Always during Blender character, creature, prop, and environment blocking and final retopology.",
-      "avoid": "Applying subdivision modifiers to smooth out angular silhouettes, cramping 3D eye sockets and teeth into an impossibly small 256-tri cap, or spending dense triangles on flat wall panels and small surface trim.",
-      "verify": "View the asset in Blender as a solid black silhouette and in wireframe from front, side, and three-quarter angles; confirm every edge loop shifts the silhouette, facial pocket depth, plane normal, or joint crease.",
-      "fallback": "If a mesh exceeds its tier budget, collapse planar torso/wall loops first before simplifying the concave eye sockets or 3D mouth structure.",
+      "avoid": "Avoid unnecessary subdivisions and budgets that leave too little geometry for the face, clothing or articulated parts.",
+      "verify": "Check the silhouette, wireframe, garment details, facial controls and posed joints.",
+      "fallback": "Reduce unused planar loops first. Use dedicated LODs for distant views.",
       "evidence": "S014, S027, S041, S044, S066, S069, S089, S091, S095, S097, S114, S119",
       "tags": [
         "character",
@@ -133,8 +164,8 @@
     },
     {
       "title": "Deliberate Shading Normals by Part and Facial Pocket",
-      "body": "Use smooth shading across sharp polygonal forms while authoring deliberate sharp edges and custom normals in Blender rather than leaving uncreased blanket Shade Smooth. Mark crisp sharp edges at major anatomical and structural plane breaks—such as between the face/chin and the underside of the jaw/neck, along chunky hair lock ridges, garment cuffs, hems, collars, and boxy architectural corners—while keeping angled limb tubes and planar faces smooth shaded; protect the head surface around concave eye sockets and 3D lip borders using sharp seams strictly at the socket/lip rim or custom transferred normals (Blender Data Transfer from a smooth proxy head) so cheek shading stays clean without dark triangular pinching.",
-      "why": "Smooth shading preserves cohesive low-poly volume, while deliberate sharp edges keep polygonal plane breaks (like the jawline/chin-to-neck underside) crisp and prevent muddy dark shadow halos around recessed eye sockets and 3D mouths.",
+      "body": "Use smooth shading across sharp polygonal forms while authoring deliberate sharp edges and custom normals in Blender rather than leaving uncreased blanket Shade Smooth. Mark crisp sharp edges at major anatomical and structural plane breaks-such as between the face/chin and the underside of the jaw/neck, along chunky hair lock ridges, garment cuffs, hems, collars, and boxy architectural corners-while keeping angled limb tubes and planar faces smooth shaded; protect the head surface around concave eye sockets and 3D lip borders using sharp seams strictly at the socket/lip rim or custom transferred normals (Blender Data Transfer from a smooth proxy head) so cheek shading stays clean without dark triangular pinching.",
+      "why": "Smooth shading preserves cohesive volume, while deliberate sharp edges keep polygonal plane breaks (like the jawline/chin-to-neck underside) crisp and prevent muddy dark shadow halos around recessed eye sockets and 3D mouths.",
       "when": "Every Blender character, prop, and architectural modeling pass before texturing.",
       "avoid": "Uncreased blanket Shade Smooth that blurs the face/chin into the jaw/neck, softens garment hems, or creates dark pinching around eye sockets, as well as accidental flat shading where smooth polygonal shading is intended.",
       "verify": "Inspect the head and body in Blender Solid/Clay view under a rotating single directional light; surfaces must read as smooth shaded with crisp, unmistakable edge breaks at the face/chin-to-jaw/neck boundary, hair ridges, hems, and concave socket borders without dark shadow bands.",
@@ -149,12 +180,12 @@
     },
     {
       "title": "Chunky Sculpted Hair Shells Over Wispy Cards",
-      "body": "Build character hair from thick, solid polygonal wedge locks, faceted prism ribbons, and bold angular bangs with sharp triangular or diamond silhouettes. Group locks into chunky graphic masses rather than splitting into thin strands.",
-      "why": "Chunky planar hair locks carry the signature anime-retro silhouette and stay readable in both ultra-low pixel renders and clay previews.",
-      "when": "All default stylized, anime, chibi, and PS1/PS2 humanoid characters.",
+      "body": "Group locks into clear masses. Use thick wedges, tapered prisms and angular bangs, with individual modeled accents and flyaways where the reference calls for them.",
+      "why": "Grouped locks keep hair legible at game distance.",
+      "when": "All stylized character hairstyles.",
       "avoid": "Thin semi-transparent realistic hair planes or noisy strand cards that shimmer at low resolution (exception only for explicit realistic painterly-card studies like S010).",
       "verify": "Check head silhouette at 25% screen scale; bangs, side locks, and hair volume must read as bold angular geometric forms with clean separation from the neck and shoulders.",
-      "fallback": "Use a solid helmet-like faceted hair shell with alpha-clipped jagged tips only along fringe borders.",
+      "fallback": "Keep prominent locks and their modeled tips. Simplify the underlying cap first.",
       "evidence": "S010, S016, S036, S069, S072, S075, S076, S101, S102, S106",
       "tags": [
         "character",
@@ -163,13 +194,13 @@
       ]
     },
     {
-      "title": "3D Concave Angled Eye Sockets, Notched Teeth, and Bone-Driven Shape Keys",
-      "body": "Never model characters with flat painted-only faces. Sculpt genuine 3D Stylized Anime/PS1 head planes with recessed eye socket holes turned slightly outward to the sides for strong front and three-quarter wraparound readability, and build concave meshed eyes recessed inside each socket (extruded eyeline, sclera bowl, iris, and pupil rings with optional extruded lash strips). Cut and extrude a real 3D interior mouth cavity containing modeled 3D gums, individually notched low-poly upper and lower teeth (S066 right style), and a 3D tongue. Rig eyelids, brows, lips, mouth shapes, and concave eye gaze using Blender armature bones driving Shape Keys via Drivers (plus jaw/tongue bones and bone-driven UV-offset or conforming iris control inside the concave socket) so all facial animation lives cleanly in the armature action. Reserve 20-35% of the character's pixel atlas for the face, eyes, and mouth interior.",
-      "why": "Concave outward-angled 3D eyes, individually notched 3D teeth, and a 3D tongue give Stylized Anime/PS1 characters unmistakable sculptural depth and expressive speech, while bone-driven shape keys keep all posing and animation unified inside Blender's armature workflow.",
-      "when": "Every hero and foreground character head build and facial rig in Blender.",
-      "avoid": "Flat face planes with painted-on 2D eyes or mouths, single-piece smooth tooth blocks on hero characters, convex spherical eyeballs that clip through concave sockets, or splitting animation across unmanaged shape-key sliders instead of armature bones.",
+      "title": "Modeled sockets, teeth and bone-driven expressions",
+      "body": "Give every master recessed, outward-angled white sockets, shallow irises, separate thick lashes covering the socket edges, expressive lips and a complete mouth with gums and tongue. Model one connected row per jaw with slightly protruding teeth, shallow grooves, distinct biting edges and longer pointed canines. Drive facial shape keys with armature bones and Blender Drivers. Deform lids and lashes together for blinks. Only dedicated LODs may simplify the face or use texture blinks.",
+      "why": "The face needs depth in profile and independent controls in a single armature action.",
+      "when": "All character masters, including background characters.",
+      "avoid": "Avoid painted-only eyes, smooth tooth blocks, iris clipping and unmanaged animation sliders.",
       "verify": "Pose the armature facial bones in Blender EEVEE across front, 45-degree three-quarter, and side-profile views (blink, side gaze, wide open mouth); verify socket depth, outward wraparound angle, clean individual tooth notches, tongue poseability, and zero geometry clipping.",
-      "fallback": "For distant background NPCs only, keep a simplified closed-mouth ridge and low-poly recessed eye socket without individual tooth notches.",
+      "fallback": "Only a dedicated LOD may omit the oral cavity or substitute texture blinks.",
       "evidence": "S041, S043, S044, S066, S095",
       "tags": [
         "character",
@@ -183,12 +214,12 @@
     },
     {
       "title": "Linear-Blend Game-Ready Joint Topology",
-      "body": "Construct character knees, elbows, wrists, and fingers for clean linear-blend skinning without relying on dual-quaternion deformation. Collapse inner hinge vertices toward the pivot while preserving outer elbow/knee caps and bicep/thigh mass; use 3 outer loops paired with 2 inner loops at elbows and knees when mid-low budgets allow (avoiding 1-1 or 2-1 pinching); align finger segments at roughly 1.5:1.5:1.5 ratios with underside collapses; and position the wrist joint slightly above the thumb base with a long thumb bone.",
-      "why": "Low-poly limbs collapse violently in real-time rigs unless edge flow anticipates linear-blend volume loss.",
-      "when": "All rigged, animated humanoid characters beyond static ultra-low 256-tri statues.",
+      "body": "Design joint loops for linear skinning. Keep volume on the outside of elbows and knees and compress the inside toward the pivot. Try three outer loops and two inner loops. Align the finger folds with the knuckles, place the wrist joint just above the thumb base and use a long thumb bone.",
+      "why": "limbs collapse violently in real-time rigs unless edge flow anticipates linear-blend volume loss.",
+      "when": "Rigged humanoid characters.",
       "avoid": "Unaligned spiral loops across joints, single-loop hinge bends that candy-wrapper pinch, or short misplaced thumb bones that crease the palm unnaturally.",
       "verify": "Bend elbows and knees to 90-120 degrees and curl fingers under standard linear-blend skinning; outer joint points must stay crisp without severe silhouette collapse.",
-      "fallback": "For ultra-low 256-tri characters with minimal deformation, keep limbs continuously connected to the body (unless the reference specifies a floating limb) and use clean diamond knee/elbow cuts with baked crease shading.",
+      "fallback": "On simplified LODs, retain connected limbs and functional bends with diamond cuts.",
       "evidence": "S002, S057, S058, S062, S064, S067, S068, S099, S105, S107, S110",
       "tags": [
         "character",
@@ -199,10 +230,10 @@
     },
     {
       "title": "Diffuse-First Matte Materials Over Glossy PBR",
-      "body": "Paint ambient occlusion, crevice shadows, cloth folds, fasteners, edge highlights, and surface wear directly into the albedo/diffuse map, keeping real-time materials dry and matte (proposed starting roughness 0.80-0.98, specular 0.0-0.15, metallic 0.0). Reserve real-time specular or reflective response strictly for explicit water, CRT/window glass, or isolated wet accents.",
+      "body": "Use Blender EEVEE with matte Principled BSDF (roughness 0.80–0.98, Specular IOR Level 0–0.15) or Diffuse BSDF. Paint light, shadow, AO, highlights and reflections into the color map. Retain scene-light response and check for doubled shadows. Use unlit shading as a fallback. Use metallic 0 by default. Reserve live reflections for water, glass and isolated wet accents.",
       "why": "Plastic dielectric specular highlights immediately destroy the handmade, retro-tactile illusion and expose sparse geometry awkwardly.",
       "when": "Default shading setup for all characters, props, foliage, and architecture.",
-      "avoid": "Default engine PBR shaders at 0.5 roughness/0.5 specular, glossy skin/hair highlights, or heavy normal/metallic map stacks trying to simulate high-poly detail.",
+      "avoid": "Avoid plastic skin or hair from live specular effects. Preserve painted highlights.",
       "verify": "Orbit a directional light 360 degrees around the asset; form must read through painted albedo values and clean planar falloff with zero moving plastic sheen.",
       "fallback": "Use unlit diffuse + vertex color AO if the target engine's standard lit shader introduces unwanted specular bloom.",
       "evidence": "S016, S021, S027, S033, S072, S075, S076, S090, S114, S119",
@@ -214,13 +245,13 @@
       ]
     },
     {
-      "title": "Pixel-First 64 px/m Texturing and Simple EEVEE Shaders",
-      "body": "Use nearest-neighbor pixel art (Mode T1, Blender Image Texture interpolation locked to Closest) at a consistent 64 px/m baseline across environments, props, and character bodies—covering both bright cozy palettes (S006, S033, S090, S113) and dark gritty/rusted scenes (S014, S032, S119). Keep Blender EEVEE shaders intentionally simple and texture-driven (high-roughness matte Principled/Diffuse BSDF, zero glossy specular, Color Management View Transform always set to Standard, and zero baked-in post-processing/dithering/CRT filters) so textures carry the detail and rendered frames stay crisp and color-accurate for manual post-editing. Treat Modes T2 (photo-grit) and T3 (hand-painted) strictly as inactive opt-in exceptions.",
-      "why": "A unified 64 px/m Closest pixel density paired with simple matte EEVEE shaders and Standard color management guarantees consistent tactile scale and faithful sRGB pixel colors across every character and environment while giving clean, crisp renders ready for custom post-processing.",
+      "title": "Hand-painted surfaces and adaptive texture sizes",
+      "body": "Stylized 3D meshes with hand-painted textures for characters, props and environments in Blender EEVEE. Use smooth painted transitions in shadows and crisp accents where useful. Select filtering to suit the art. Pixelation is optional. Small props and accessories 128–512 px. Standard props 256–1024 px. Large props and vehicles 512–2048 px. Background characters 512–1024 px. Standard characters 1024–2048 px. Highly detailed main characters 2048–4096 px. Modular environment assets 512–2048 px. Large shared environment atlases 2048–4096 px. These are suggested square sizes. Adjust either dimension, including for non-square maps, and favor shared atlases. Allocate by viewing distance and detail without a fixed density or atlas percentage.",
+      "why": "Keep small features readable while matching the viewing distance of each asset.",
       "when": "Default UV unwrap, texture painting, Blender EEVEE material setup, color management, and render output for all assets.",
-      "avoid": "Leaving Blender Image Texture nodes on Linear/Cubic interpolation, leaving Color Management View Transform on AgX or Filmic instead of Standard, building bloated procedural shader trees instead of painting pixel textures, baking CRT/bloom/dither post effects into Blender output, or mixing inconsistent texel densities across adjacent props.",
-      "verify": "Render a crisp native-resolution EEVEE frame with Color Management View Transform set to Standard and zero compositor nodes; confirm 64 px/m texels look square, color-true, and razor-sharp on walls, props, and outfits with consistent scale and zero plastic sheen.",
-      "fallback": "If an explicit opt-in Mode T2 or T3 exception is requested for a distant skybox or isolated study, match its matte roughness and effective 64 px/m resolution to the surrounding pixel scene.",
+      "avoid": "Avoid visible seam errors and unintended differences in density on comparable surfaces.",
+      "verify": "Inspect the face, nails, seams and decorations both up close and at game distance.",
+      "fallback": "Reallocate space toward detail islands or split shared maps where justified.",
       "evidence": "S001, S006, S011, S012, S013, S014, S016, S032, S033, S072, S075, S076, S090, S113, S117, S118, S119",
       "tags": [
         "character",
@@ -231,7 +262,7 @@
     },
     {
       "title": "Modular Environment Atlasing and Mundane Scale Anchors",
-      "body": "Construct interiors and urban exteriors from crisp planar modular kits (wall bays, door frames, floor tiles, pipes, lockers, storefronts, curbstones) packed into 1-3 compact power-of-two atlases (128x128 to 512x512 px). Ground every environment with familiar human-scale everyday fixtures—doors, railings, street signs, floor grids, trash bins, pipes, or camp furniture—so spatial scale reads effortlessly.",
+      "body": "Build modular rooms and streets from shared wall, floor, doorway and fixture pieces. Share atlases across the kit. Use doors, railings, bins or furniture as familiar scale references.",
       "why": "Compact shared atlases create authentic retro texture rhythm and fast architectural consistency across entire rooms and streets.",
       "when": "All architectural, urban, interior, and industrial environment builds.",
       "avoid": "Unique 2K-4K baked textures per wall segment, overly sterile empty corridors lacking human-scale fixtures, or floating props without ground contact AO.",
@@ -247,7 +278,7 @@
     },
     {
       "title": "Hard Alpha-Cutout Foliage and Thin Structural Cards",
-      "body": "Build leaves, vines, grass tufts, pine boughs, chain-link fences, fan cages, and thin branches using layered low-poly cards with hard-threshold alpha clipping (`alpha clip`, proposed cutoff 0.5) and bold blocky or pixelated silhouettes. Stack cards into chunky readable volumes rather than lone flat paper planes.",
+      "body": "Build leaves, vines, grass tufts, pine boughs, chain-link fences, fan cages, and thin branches using layered cards with hard-threshold alpha clipping (`alpha clip`, proposed cutoff 0.5) and bold blocky or pixelated silhouettes. Stack cards into chunky readable volumes rather than lone flat paper planes.",
       "why": "Alpha-clipped cards keep triangle counts tiny while maintaining crisp retro silhouettes without translucent depth-sorting glitches.",
       "when": "Outdoor vegetation, overgrown props, industrial wire fences, and thin openwork mechanical grilles.",
       "avoid": "Soft semi-transparent alpha-blended leaf edges, high-poly individually modeled leaves, or single unlayered billboard strips that vanish edge-on.",
@@ -279,7 +310,7 @@
     },
     {
       "title": "Motivated Practical Light Pools, Vertex AO, and Haze",
-      "body": "Light moody interiors and dusk/night environments using sparse, physically motivated practical fixtures (overhead fluorescents, caged amber bulbs, camp lanterns, glowing monitors, streetlamps) paired with baked or vertex ambient occlusion in corners and beneath props. Use gentle overcast ambient fill for dreary daytime exteriors, warm-key/cool-shadow sunlight for cheerful stylized outdoors, and subtle distance fog to dissolve far low-poly boundaries.",
+      "body": "Light moody interiors and dusk/night environments using sparse, physically motivated practical fixtures (overhead fluorescents, caged amber bulbs, camp lanterns, glowing monitors, streetlamps) paired with baked or vertex ambient occlusion in corners and beneath props. Use gentle overcast ambient fill for dreary daytime exteriors, warm-key/cool-shadow sunlight for cheerful stylized outdoors, and subtle distance fog to dissolve far boundaries.",
       "why": "Restrained motivated lighting creates strong retro mood and spatial depth without requiring expensive modern global illumination or glossy reflections.",
       "when": "All environment lighting passes and in-world character shots.",
       "avoid": "Flat uniform shadowless ambient fill in moody scenes, unmotivated colorful studio rim lights in gritty corridors, or harsh razor-sharp shadows that break painterly softness.",
@@ -294,11 +325,11 @@
     },
     {
       "title": "Neutral Clay and Controlled Same-Mesh A/B Gate",
-      "body": "Before accepting any new character or environment asset, execute two fixed-camera verification renders: (1) a Neutral Clay render (untextured mid-gray #808080, authored normals) confirming that silhouette economy, chunky proportions, angular hair/garment blocks, and modular scale already identify the style before textures or lights are added; and (2) a Same-Mesh A/B comparison using identical geometry, camera, and palette comparing the authored matte diffuse-first + variant-filtered look against a default smooth-shaded 0.5-roughness PBR dielectric baseline.",
-      "why": "Separating structural form from surface, light, and post-processing prevents shaders or CRT filters from masking weak low-poly modeling and catches accidental plastic PBR drift.",
+      "body": "Render a neutral gray (#808080) clay view with the authored normals. Then compare the painted matte material against a default smooth Principled shader at roughness 0.5. Keep the geometry, camera and palette identical between the two material views.",
+      "why": "Separating structural form from surface, light, and post-processing prevents shaders or CRT filters from masking weak modeling and catches accidental plastic PBR drift.",
       "when": "Final review gate for every hero character, modular environment kit, and shader template.",
       "avoid": "Approving assets solely from heavily post-processed, dithered, or dark shots where geometry flaws and plastic shading hide.",
-      "verify": "Review both renders side by side at intended display size: clay must read as unmistakably sculptural and economical, and the authored A/B variant must clearly beat the generic PBR baseline in facet clarity, texel crispness, and matte tactility.",
+      "verify": "Inspect the silhouette and plane changes in clay, then check paint definition, seam continuity and matte response in the A/B pair.",
       "fallback": "If automated rendering is unavailable, capture static viewport screenshots in flat-gray clay mode and textured matte mode from the same saved camera bookmark.",
       "evidence": "S005, S012, S014, S016, S033, S069, S070, S073, S097, S114, S119",
       "tags": [
@@ -310,8 +341,8 @@
     },
     {
       "title": "Sharp Polygonal Form with Smooth Shading and Defined Plane Breaks",
-      "body": "Model all characters, props, and structures with sharp polygonal geometry featuring very well-defined edges between distinct planes and anatomical transitions—for example, a crisp, unmistakable edge separating the face and chin from the underside of the jaw and neck. Keep the mesh smooth shaded overall, using deliberate sharp/marked edges (or split normals) along those major planar boundaries so silhouettes and transitions stay razor-sharp without losing smooth-shaded surface continuity.",
-      "why": "Sharp polygonal plane breaks give low-poly characters clear graphic structure and sculptural clarity from every camera angle, while smooth shading avoids noisy faceted chatter across continuous skin, limb, and garment surfaces.",
+      "body": "Model all characters, props, and structures with sharp polygonal geometry featuring very well-defined edges between distinct planes and anatomical transitions-for example, a crisp, unmistakable edge separating the face and chin from the underside of the jaw and neck. Keep the mesh smooth shaded overall, using deliberate sharp/marked edges (or split normals) along those major planar boundaries so silhouettes and transitions stay razor-sharp without losing smooth-shaded surface continuity.",
+      "why": "Sharp polygonal plane breaks give characters clear graphic structure and sculptural clarity from every camera angle, while smooth shading avoids noisy faceted chatter across continuous skin, limb, and garment surfaces.",
       "when": "Always during Blender character, prop, and environment modeling and normal authoring.",
       "avoid": "Soft rounded or blobby transitions that smear the face/chin into the jaw/neck, uncreased smooth shading that washes out major anatomical edge breaks, or leaving meshes flat-shaded where smooth shading is required.",
       "verify": "Inspect the untextured mesh in Blender Solid/Clay view from front, three-quarter, side, and low-angle views; confirm smooth-shaded surfaces with crisp, clearly defined edges separating major planes such as the face/chin and the bottom of the jaw/neck.",
@@ -326,8 +357,8 @@
     },
     {
       "title": "Fully Connected Limbs by Default",
-      "body": "Build all character limbs (arms, legs, hands, feet, and head/neck joins) as fully connected, continuously welded geometry attached cleanly to the torso and body mesh—smooth shaded across the connected form with well-defined polygonal edges. Leave a limb detached or floating ONLY when the specific character reference explicitly specifies a fully floating limb.",
-      "why": "Continuously connected limbs preserve unified anatomy, clean silhouette continuity, and predictable deformation under rigging, preventing accidental PS1-style floating-segment gaps when the character design calls for a solid body.",
+      "body": "Build all character limbs (arms, legs, hands, feet, and head/neck joins) as fully connected, continuously welded geometry attached cleanly to the torso and body mesh, smooth shaded across the connected form with well-defined polygonal edges. Leave a limb detached or floating ONLY when the specific character reference explicitly specifies a fully floating limb.",
+      "why": "Continuously connected limbs preserve unified anatomy, clean silhouette continuity, and predictable deformation under rigging, preventing accidental floating-segment gaps when the character design calls for a solid body.",
       "when": "All character and creature modeling passes in Blender.",
       "avoid": "Detached, floating, or loosely interpenetrating limb pieces on standard characters, or unrequested Rayman-style floating hands/feet/arms when the reference depicts connected anatomy.",
       "verify": "Inspect shoulder, hip, wrist, ankle, and neck joins in Blender wireframe and posed extremes (arms raised, knees bent); verify continuous welded topology with zero unintentional gaps or floating limb segments unless explicitly documented in the character reference.",
@@ -338,6 +369,328 @@
         "modeling",
         "topology",
         "rigging"
+      ]
+    },
+    {
+      "title": "01 — Fake depth and end caps",
+      "body": "- For hollow garment and accessory openings, avoid unnecessary modeled thickness and interior geometry.\n- Close each opening with a triangle fan converging on a single central vertex.\n- Push that vertex inward to create the illusion of depth.\n- Map all interior cap faces to a shared pitch-black region of the texture atlas.\n- Allow intentional UV stacking for these faces.\n- Use actual interior geometry only when the interior requires visible detail.",
+      "why": "Approved modeling guideline 01",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "clothing"
+      ]
+    },
+    {
+      "title": "02 — General art direction",
+      "body": "- Follow a stylized anime aesthetic inspired by handheld 3D games.\n- Use deliberate geometric forms and hand-painted textures.\n- Prioritize expressive silhouettes and recognizable features.\n- Model fabric seams, wrinkles and surface decorations. Reinforce these forms with painted highlights. Only exceptionally small fabric details may be painted alone.\n- Maintain intentional polygonal forms without excessive smoothing or subdivision.\n- Preserve the characteristic anime proportions and facial stylization established in the references.",
+      "why": "Approved modeling guideline 02",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "design"
+      ]
+    },
+    {
+      "title": "03 — Facial structure and proportions",
+      "body": "- Maintain a distinctly anime-style face with a relatively flat frontal plane, inspired by Guilty Gear.\n- Keep the cheeks relatively flat with a clearly defined transition toward the sides of the head.\n- Maintain a sharp, well-defined jawline that tapers into a small, pointed chin.\n- Clearly distinguish the underside of the jaw from the neck.\n- Give the nose a defined bridge, tip and underside while maintaining stylized proportions.\n- Avoid protruding cheeks and exaggerated anatomical realism.\n- Preserve the artist-edited facial proportions of the current working base.",
+      "why": "Approved modeling guideline 03",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "face"
+      ]
+    },
+    {
+      "title": "04 — Facial topology and edge flow",
+      "body": "- Use clean, continuous edge loops around the eyes, mouth, nose and jaw.\n- Use double edge loops to define transitions between facial planes, following the Guilty Gear references.\n- Maintain concentric loops around the lips, extending naturally into the surrounding facial topology.\n- Allocate sufficient geometry to the nose, lips and chin to properly define their shapes.\n- Keep ear topology relatively simple, focusing on recognizable anatomical forms.\n- Prefer quads, but **triangles are completely acceptable and encouraged wherever beneficial.** Use them freely to redirect edge flow, terminate loops, define shapes, reduce unnecessary geometry or resolve complex topology. Never force quads at the expense of the model's quality.\n- Avoid jagged topology, irregular spacing, unnecessary poles and intersecting faces.\n- Maintain topology suitable for facial expressions and deformation.",
+      "why": "Approved modeling guideline 04",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "topology"
+      ]
+    },
+    {
+      "title": "05 — Eyes and eye sockets",
+      "body": "- Model recessed eye sockets directly into the facial mesh.\n- Extend the eyelid opening inward through supporting edge loops, closing the socket internally.\n- Use shallow, independently modeled iris surfaces with slight curvature.\n- Avoid full spherical eyeballs unless specifically required.\n- Allow the iris geometry to extend behind the eyelids so the eyelids naturally control its visible shape.\n- Maintain clean, continuous eyelid contours with sufficient geometry for blinking and expressions.\n- Incorporate detailed iris textures, distinct pupils, dark outer rims, color gradients and highlights.\n- Check eye placement from frontal, three-quarter and profile views to prevent clipping, floating geometry and excessive protrusion.",
+      "why": "Approved modeling guideline 05",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "eyes"
+      ]
+    },
+    {
+      "title": "06 — Eyelashes and eyebrows",
+      "body": "- Model eyelashes and eyebrows as separate geometry.\n- Follow the curvature of the face and eyelids closely.\n- Give upper eyelashes a bold, tapered silhouette with distinct, stylized outer flicks.\n- Use thinner, more subtle geometry for lower eyelashes and eyelid creases.\n- Give eyelashes actual thickness using a Solidify modifier or equivalent geometry.\n- Keep eyebrows expressive, with deliberate curvature and tapered ends.\n- Allow intentional UV stacking between symmetrical eyelashes and eyebrows.\n- Ensure eyelashes conform to the eyelids during blinking and facial expressions.\n- Check for clipping and floating geometry from multiple viewing angles.\n- The eye socket must be textured pure white (#FFFFFF).\n- Eyelashes must cover the edges of the eye socket, concealing the transition between the pure white socket and the surrounding skin texture.",
+      "why": "Approved modeling guideline 06",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "lashes"
+      ]
+    },
+    {
+      "title": "07 — Mouth and oral cavity",
+      "body": "- Build a complete face on every character master, including background characters. Only dedicated LODs may simplify the facial geometry or omit the oral cavity.\n- Model a functional mouth opening with continuous lip loops.\n- Give the lips clearly defined geometry and pronounced volume.\n- Extend the mouth inward into a closed oral cavity with sufficient space for facial expressions.\n- Model separate upper and lower teeth, gums and tongue.\n- Construct each row of teeth as a single continuous mesh. Give every tooth a slight outward protrusion, with shallow grooves separating adjacent teeth and individually shaped biting edges.\n- Give the canine teeth distinctly longer, pointed protrusions to create recognizable fangs.\n- Give the tongue sufficient geometry for independent deformation.\n- Texture the oral cavity with dark, warm colors to create depth.\n- Ensure the teeth and tongue remain properly positioned during mouth opening and closing.",
+      "why": "Approved modeling guideline 07",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "mouth"
+      ]
+    },
+    {
+      "title": "08 — Body structure and proportions",
+      "body": "- Follow stylized anime anatomy while maintaining believable underlying skeletal and muscular structure.\n- Adapt body proportions to the individual character and supplied references.\n- Define anatomical landmarks such as the clavicles, rib cage, sternum, pelvis, knees, elbows and ankles through geometry.\n- Maintain deliberate transitions between anatomical forms.\n- Model the chest with natural volume, a defined underside and a gradual transition into the upper torso and underarms.\n- Keep the head, neck and limbs welded to the body unless the reference explicitly shows detached parts.\n- Preserve the complete underlying body when creating clothing.\n- Maintain consistent anatomical proportions from all viewing angles.",
+      "why": "Approved modeling guideline 08",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "anatomy"
+      ]
+    },
+    {
+      "title": "09 — Body topology and deformation",
+      "body": "- Follow the natural flow of muscles and anatomical structures when distributing edge loops.\n- Use continuous loops around the shoulders, chest, waist, hips and limbs.\n- Provide sufficient supporting loops around the elbows, knees, wrists, ankles and finger joints for proper deformation.\n- Maintain dedicated topology around the underarms, groin and buttocks to accommodate complex movements.\n- Use concentric and directional edge loops around the breasts, following their natural volume and connection to the torso.\n- Distribute geometry according to deformation requirements and anatomical complexity.\n- Prefer quads while freely using triangles wherever they improve topology, shape definition or edge flow.\n- Avoid unnecessary subdivision and forced quad layouts.",
+      "why": "Approved modeling guideline 09",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "topology",
+        "deformation"
+      ]
+    },
+    {
+      "title": "10 — Hands and fingers",
+      "body": "- Model all five fingers individually, respecting their relative lengths, thicknesses and natural curvature.\n- Maintain a relaxed finger spread with a slight natural curl.\n- Define the knuckles, finger joints, palm and base of the thumb through geometry.\n- Give the thumb its own anatomical edge flow and sufficient mobility.\n- Gradually taper each finger toward its tip.\n- Integrate fingernails directly into the finger mesh with dedicated geometry and separate UV islands.\n- Maintain a smooth anatomical transition between the forearm, wrist and hand.\n- Provide sufficient edge loops for individual finger articulation.",
+      "why": "Approved modeling guideline 10",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "hands"
+      ]
+    },
+    {
+      "title": "11 — Feet and toes",
+      "body": "- Model all five toes individually, respecting their relative lengths, thicknesses and natural arrangement.\n- Define the heel, arch, instep, ball of the foot and ankle bones through geometry.\n- Maintain a rounded heel and a natural transition from the lower leg into the ankle.\n- Give the big toe distinct volume and anatomical structure.\n- Integrate toenails directly into the toe mesh with dedicated geometry and separate UV islands.\n- Maintain natural forward foot alignment relative to the legs.\n- Provide sufficient topology for ankle movement, toe articulation and bending at the ball of the foot.\n- Ensure proper ground contact across the heel and forefoot.",
+      "why": "Approved modeling guideline 11",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "feet"
+      ]
+    },
+    {
+      "title": "12 — Hair modeling",
+      "body": "- Construct hair using individually modeled, stylized locks with deliberate shapes and curvature.\n- Establish a coherent hair volume around the skull, following the natural direction of hair growth.\n- Give individual locks varying widths, thicknesses, lengths and tapered ends.\n- Use overlapping layers to create depth and visual complexity.\n- Incorporate intentional asymmetry to avoid an overly uniform appearance.\n- Model prominent strands, bangs, curls, spikes and flyaways directly into the geometry.\n- Use longitudinal edge loops that follow the curvature of each lock.\n- Maintain enough geometry to support smooth curvature and hair movement during animation.\n- Use hand-painted textures to reinforce strand direction, shadows and highlights.",
+      "why": "Approved modeling guideline 12",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "hair"
+      ]
+    },
+    {
+      "title": "13 — Clothing and fabric",
+      "body": "- Model clothing as separate geometry fitted over the underlying body.\n- Account for fabric thickness, weight, tension and gravity when shaping garments.\n- Model folds and wrinkles directly into the mesh, particularly around joints, compression points and areas of gathered fabric.\n- Incorporate seams, hems, cuffs, collars, pockets and other garment construction details into the geometry.\n- Follow the natural direction of fabric tension when distributing edge loops.\n- Allow loose garments to maintain their own volume independently of the underlying anatomy.\n- Use the approved fake-depth technique for hollow garment openings.\n- Maintain sufficient clearance between clothing layers and the body to accommodate deformation.\n- Reinforce geometric details with hand-painted shadows, highlights and fabric textures.\n- Exceptionally small fabric details such as individual stitch threads and minute weave imperfections may be texture-only. Model hardware as specified in section 14.",
+      "why": "Approved modeling guideline 13",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "clothing"
+      ]
+    },
+    {
+      "title": "14 — Accessories and decorative details",
+      "body": "- Model accessories such as belts, buckles, buttons, zippers, straps, jewelry and hair ornaments as actual geometry.\n- Give decorative elements recognizable shapes, appropriate thickness and clearly defined edges.\n- Use bevels and supporting edges where beneficial to define forms and catch highlights.\n- Model attachment points, fasteners and connections between accessories and clothing.\n- Allow intentional intersections when attaching decorative elements to underlying surfaces.\n- Keep movable accessories separate to accommodate independent animation.\n- Use hand-painted textures to reinforce material differences, reflections, shadows and fine decorative details.\n- Apply the approved fake-depth technique where appropriate.",
+      "why": "Approved modeling guideline 14",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "hardware"
+      ]
+    },
+    {
+      "title": "15 — UV mapping and packing",
+      "body": "- Create clean, manually considered UV layouts following the geometry and natural boundaries of each object.\n- Place seams along concealed areas, natural creases, material boundaries and changes in surface direction.\n- Preserve recognizable UV island shapes to facilitate hand painting.\n- Maintain consistent texel density, allocating additional resolution to the face, eyes, hands, nails and other detail-intensive areas.\n- Straighten UV islands where beneficial, particularly for clothing trims, straps and repeating patterns.\n- Allow intentional UV stacking for symmetrical elements, repeating details and surfaces sharing identical textures.\n- Pack UV islands tightly to maximize texture utilization while maintaining sufficient padding to prevent bleeding.\n- Avoid unintended overlaps, excessive stretching, distortion and reversed UV orientation.\n- Minimize unnecessary UV fragmentation.\n- Use shared texture atlases wherever practical. Allow non-square textures when useful. Allocate space by detail and viewing distance without fixed atlas percentages or a universal pixels-per-meter target.\n\n### Recommended texture sizes\n\nThese ranges are starting points. Adjust either dimension for the asset and its intended use.\n\n| Asset | Suggested range in pixels |\n|---|---|\n| Small props and accessories | 128 × 128 – 512 × 512 |\n| Standard props | 256 × 256 – 1024 × 1024 |\n| Large props and vehicles | 512 × 512 – 2048 × 2048 |\n| Background characters | 512 × 512 – 1024 × 1024 |\n| Standard characters | 1024 × 1024 – 2048 × 2048 |\n| Highly detailed main characters | 2048 × 2048 – 4096 × 4096 |\n| Modular environment assets | 512 × 512 – 2048 × 2048 |\n| Large shared environment atlases | 2048 × 2048 – 4096 × 4096 |",
+      "why": "Approved modeling guideline 15",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "workflow",
+        "uv"
+      ]
+    },
+    {
+      "title": "16 — Texture painting and shading",
+      "body": "- Use hand-painted textures with a stylized anime aesthetic.\n- Paint shadows, ambient occlusion, highlights and material reflections directly into the textures.\n- Use soft, controlled transitions between light and shadow while retaining clearly defined forms.\n- Follow the underlying geometry when painting highlights and shadows.\n- Reinforce anatomical landmarks, fabric folds, seams and surface details through texture painting.\n- Maintain visual continuity across UV seams.\n- Use subtle color variations to distinguish materials and add depth.\n- Maintain crisp, clearly defined painted details where appropriate, while allowing surrounding shading to remain soft.\n- Ensure textures remain visually coherent from every viewing angle.\n- Use Blender EEVEE with matte Principled BSDF or Diffuse BSDF. For Principled, start with roughness 0.80–0.98 and minimal specular response (Specular IOR Level 0–0.15).\n- Paint lighting directly into the texture. Test under moving lights to keep painted shadows readable and avoid doubled shadows. Retain unlit shading as a fallback.\n- Choose texture filtering for the artwork. Pixelation and nearest-neighbor filtering are optional.\n- Use sRGB for color textures and Standard color management. Keep the native-resolution render free of baked post-processing.",
+      "why": "Approved modeling guideline 16",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "workflow",
+        "shading"
+      ]
+    },
+    {
+      "title": "17 — Skin and anatomical texturing",
+      "body": "- Use a cohesive skin palette with natural variations in hue and saturation.\n- Paint subtle warmth around the elbows, knees, knuckles, fingertips, toes and other joints.\n- Define anatomical forms through controlled highlights and soft shadows.\n- Incorporate ambient occlusion beneath the jaw, around the ears, between fingers and toes, and within anatomical creases.\n- Maintain relatively flat facial shading to reinforce the anime aesthetic.\n- Use blush, makeup and other facial coloration according to the character's design.\n- Texture fingernails and toenails individually using their dedicated UV islands.\n- Give nails distinct coloration, gradients and reflective highlights.\n- Maintain seamless skin coloration across the head, neck, torso and extremities.",
+      "why": "Approved modeling guideline 17",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "skin"
+      ]
+    },
+    {
+      "title": "18 — Hair texturing",
+      "body": "- Follow the direction and curvature of individual hair locks when painting textures.\n- Paint distinct highlight bands that follow the overall volume of the hairstyle.\n- Vary the shape, width and intensity of highlights between individual locks.\n- Incorporate darker tones near the roots, beneath overlapping layers and within recessed areas.\n- Use gradients and secondary highlights to reinforce depth and curvature.\n- Maintain visual continuity between adjacent locks while preserving their individual definition.\n- Adapt the color palette and reflective properties to the character's hair type and design.",
+      "why": "Approved modeling guideline 18",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "hair"
+      ]
+    },
+    {
+      "title": "19 — Clothing and material texturing",
+      "body": "- Adapt shading, highlights and color variation to the physical properties of each material.\n- Paint fabric folds, wrinkles and compression shadows in accordance with the underlying geometry.\n- Reinforce seams, stitching, hems, pockets and garment construction details through texture painting.\n- Use broad, soft highlights for matte fabrics and sharper highlights for glossy materials.\n- Paint metallic reflections, edge highlights and recessed shadows on hardware and accessories.\n- Incorporate patterns, prints, logos and decorative elements according to the character's design.\n- Maintain consistent pattern alignment across UV seams and connected garment panels.\n- Incorporate wear, imperfections and surface variation where appropriate to the character's design.",
+      "why": "Approved modeling guideline 19",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "fabric"
+      ]
+    },
+    {
+      "title": "20 — Facial expressions and shape keys",
+      "body": "- Control facial shape keys through armature bones and Blender Drivers. Keep facial keyframes in the armature action.\n- Animate blinks by deforming the actual eyelids. Only dedicated LODs may blink with texture swaps.\n- Use jaw and tongue bones. Drive gaze with an iris surface conforming to the socket or a bone-controlled UV offset.\n- Include independent controls for blinking, squinting, eyebrow movement, mouth opening, smiling and frowning.\n- Support asymmetric expressions through independent left and right controls.\n- Ensure eyelashes follow eyelid deformation during expressions.\n- Maintain the characteristic facial structure and stylization throughout deformation.\n- Allow exaggerated expressions where appropriate to the character's design.\n- Coordinate jaw movement with the lower teeth, gums and tongue.\n- Test combinations of shape keys to identify clipping, distortion and unintended deformation.\n- Preserve a clean, neutral Basis shape.",
+      "why": "Approved modeling guideline 20",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "rigging"
+      ]
+    },
+    {
+      "title": "21 — General topology and mesh optimization",
+      "body": "- Distribute geometry according to silhouette, anatomical complexity, deformation and visual importance.\n- Prefer quads, but use triangles freely wherever they improve the model.\n- Avoid unnecessary edge loops that contribute nothing to the shape or deformation.\n- Allow intentional geometric intersections between separate components.\n- Avoid accidental duplicate vertices, internal faces, loose geometry and overlapping surfaces that cause rendering artifacts.\n- Use smooth shading, sharp edges and custom normals deliberately to control surface appearance.\n- Preserve intentional planar transitions and angular features.\n- Use symmetry where beneficial while allowing deliberate asymmetry.\n- Avoid subdivision modifiers as a substitute for properly constructed geometry.\n- Evaluate mesh quality from multiple angles in both solid and textured views.",
+      "why": "Approved modeling guideline 21",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "character",
+        "topology"
+      ]
+    },
+    {
+      "title": "22 — Scene organization and workflow",
+      "body": "- Use clear, descriptive names for objects, meshes, materials, textures, vertex groups and shape keys.\n- Organize related objects into logical collections.\n- Keep independently movable components separate.\n- Preserve editable modifiers where beneficial.\n- Use metric meters, +Z up, −Y forward and +X toward the character’s left. Keep origins consistent. Check transforms before rigging or export.\n- Use the latest artist-edited file as the working base.\n- Preserve manual artist modifications unless explicitly instructed otherwise.\n- Save revisions separately to maintain recoverable working versions.\n- Pack required production textures and external resources into the Blender file. Keep third-party reference boards outside the delivered asset.\n- Keep the working scene clean and free of obsolete objects, materials and unused data.",
+      "why": "Approved modeling guideline 22",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "workflow"
+      ]
+    },
+    {
+      "title": "23 — Quality assurance and final validation",
+      "body": "- Inspect the model from frontal, rear, profile, three-quarter, overhead and underside views.\n- Evaluate the model in solid, wireframe and textured views.\n- Render neutral gray clay (#808080) with authored normals. Compare the painted matte result against a default Principled material at roughness 0.5 using the same geometry, camera and palette.\n- Check a native-resolution turntable, a scale reference and the facial controls through blinking, side gaze and a wide-open mouth.\n- Compare the finished model against the supplied references and approved artistic direction.\n- Check for unintended clipping, floating geometry, shading artifacts and inconsistent normals.\n- Inspect UV layouts for unintended overlaps, distortion, insufficient padding and texture bleeding.\n- Verify that intentional UV stacking and fake-depth geometry remain intact.\n- Test facial expressions and joint deformation where applicable.\n- Inspect textures at both close range and typical gameplay distances.\n- Verify that all required resources are present after saving and reopening the Blender file.\n- Document significant modifications and any unresolved issues.",
+      "why": "Approved modeling guideline 23",
+      "when": "",
+      "avoid": "",
+      "verify": "",
+      "fallback": "",
+      "evidence": "Artist-approved modeling guidelines and repository review.",
+      "tags": [
+        "workflow",
+        "validation"
       ]
     }
   ]
