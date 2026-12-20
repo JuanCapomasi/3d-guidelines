@@ -4,59 +4,46 @@
 
 ## 01 — Setting and composition
 
-- Establish the scene’s mood with a few recognizable forms. For a cozy clearing, start with a tent, folding chair and lantern. For an urban underpass, use repeating tiled bays, railings and fluorescent fixtures.
-- Give a long route a visible destination. Frame a second landmark through an arch, recess one storefront to reveal a side street or lead the eye toward a pool with a sequence of sunlit stones.
-- Alternate broad, quiet surfaces with small groups of related objects. A row of lockers can frame a bench, a bag and a drink can. Leave open space along the character’s route.
-- Group objects by activity within reach of the user. Match their state to the action, such as an opened can beside a used ashtray. Keep approaches to seats and controls clear.
-- Check stairs from both levels. On approach, make the first step, handrail and next landing or light easy to locate.
-- Frame the face and upper body against a simpler shape such as a doorway or a stretch of wall. Check the composition from the gameplay camera.
-- In a highly saturated neon scene, use dark silhouettes or an ink-colored edge where the figure merges with the background.
+- Read the brief for purpose, condition, scale and visual hierarchy. Establish the intended viewpoints and any required access or movement.
+- Block out major masses and negative space. Check the composition at display size before subdividing it.
+- Group details by use and physical relationships. Vary density to direct attention. Check that the arrangement still communicates the intended state with effects disabled.
 
 ## 02 — Scale and modular construction
 
-- Block out a doorway, floor bay and wall panel before building the full kit. Set shared dimensions and consistent origins so neighboring pieces snap together.
-- Test a connected run with a corner, threshold, transition and end piece. Include curved curb sections where needed. For additions to a building, show how the lower roof meets the existing wall.
-- Test a 1.65 m stand-in beside doors, lockers, railings, sidewalks and furniture. Check against the actual character before finalizing clearances.
-- At monumental scale, place familiar repeated elements such as supports or railings near the base. In miniature scenes, include a recognizable object that makes the intended scale clear.
-- Instance repeated walls, floors, curb sections, streetlights, trees and fixtures. Use distinctive wear or props to break up repetition.
-- Space roadside posts by distance along the curve. Keep lane markings a consistent width through bends.
-- Give window frames, pipes, rails and trim enough thickness to stay visible at game distance. Try 2–4 cm for narrow architectural trim, then inspect it in motion.
-- Keep structural corners sharp. Use a single chamfer where the edge needs to catch light. Mark sharp edges or adjust normals so smooth shading preserves the main planes.
+- Establish scale from a reliable reference. Validate proportions, clearances and sightlines in context.
+- Build a representative section first. Agree on dimensions, origins and connection points. Test joins and boundaries before extending the kit.
+- Instance shared structures. Keep local variation independent of the shared mesh where practical.
+- Set edge treatment and normals from the intended silhouette and light response. Check continuity across joined surfaces.
 
 ## 03 — Props and detail
 
-- Start with the outer profile, functional parts and attachment points. Model projecting handles, hinges, straps, brackets and hardware. Separate parts that need to move.
-- Place pivots on the physical hinge, axle or shaft. Sweep moving parts through their full travel. Inspect the jambs, undersides, rims and compartments revealed by open doors, lids and hatches.
-- Check blades against their guard through a revolution, tires against the fork at full steering lock and folding mirrors through the path between stored and deployed positions.
-- Fit the operator and controls together during blockout. Check seated elbow clearance, handle reach, footrests and ground reach. Test furniture and aisles with a person using the equipment and adjacent doors open.
-- For a hollow opening with a dark interior, use the [recessed cap technique](Character-Guidelines.md#01--fake-depth-and-end-caps). Model the interior when the camera needs to see inside.
-- For filled containers, keep the liquid level and check utensils against the rim from both sides. Vary the footprints of stacked ingredients so each layer remains recognizable in profile.
-- Use the earlier 40–1,200 triangle range for small props through miniature dioramas as a planning estimate. Spend geometry on silhouette, articulation and visible changes of plane.
-- Remove redundant loops on flat surfaces first. Build simplified versions separately and inspect transitions at the expected viewing distance.
+- Establish profile, support and attachment before refining construction. Separate moving parts, set pivots and test the full range of motion in context.
+- Shape deformable forms around their supports and points of tension. Check that weight and contact read from the intended views.
+- Use geometry where silhouette, depth or interaction changes. Use material detail for smaller surface changes. Inspect exposed areas throughout motion.
+- Place repeated assets within physical constraints. Review clusters for implausible overlap, spacing and repetition. Keep important placements editable.
+- Derive detail budgets from visibility and measured performance. Validate simplified versions separately.
 
 ## 04 — Atlases, markings and wear
 
-- Share trim sheets and atlases across a kit. A 512 × 512 trim sheet with vertex shading can carry an early room blockout. Consult the [texture size table](Character-Guidelines.md#recommended-texture-sizes) for finished assets.
-- Give recognizable ingredient bands and package fronts enough space to read together. Check packed panels in the assembled, lit prop, especially where light spans several islands.
-- Match texel density and pattern alignment across adjacent panels. Test seams on a repeated wall section, including corners and rotated pieces.
-- Continue the floor grid through doorways unless a threshold marks a change. Run a wall stripe across a straight bay, corner and doorway to catch offsets. Follow curved trim around the hull of a boat and inspect the bow seam head-on.
-- Paint chipped edges on frequently handled surfaces, water streaks below ledges, rust around fasteners and grime where surfaces meet. Let sheltered areas retain more of their original finish.
-- Use legible lettering, stenciled numbers and pictograms on doors, controls and street signs. Paint graphics into the atlas or use cutout decals for posters, graffiti and litter. Match nearby surfaces in scale.
-- Check both sides of vehicles and signs for reversed lettering, numbers and directional symbols.
-- Check that props meet the ground and use contact shading beneath furniture and along wall bases.
+- Follow the [shared material workflow](Rendering-Guidelines.md#texture-sourcing). Separate repeatable surface properties from large-scale variation and localized marks.
+- Match texture scale and direction across connected surfaces. Test seams, filtering and repeated patterns on assembled sections before expanding coverage.
+- Share maps where practical. Reserve independent mapping for details that must vary across instances.
+
+### Decal pass
+
+1. Review the assembled environment for visible tiling, abrupt transitions and areas that need evidence of construction, use or age.
+2. Use decals as the primary way to add localized variation. Work from broad transitions to fine surface marks. Place each layer according to its cause and the condition established in the brief.
+3. Fit the projection to the receiving surface. Control placement independently of the base texture. Mask only the material channels affected by each layer.
+4. Vary spacing, scale and coverage while preserving direction and visual hierarchy. Leave quieter areas where additional detail would compete with the focal point.
+5. Toggle the layers and compare at delivery size. Check for repeated shapes, visible borders, projection spill, depth conflicts and flicker. Consolidate costly layers after approval and retain editable sources.
 
 ## 05 — Foliage and openwork
 
-- Build leaves, vines, grass, pine boughs, fences and grilles from layered cutout cards. Cross or stagger cards to give them volume from several angles.
-- Carry moss or ground cover onto the painted host surface and break its outline with a few tufts. Leave a clear opening around lantern panes and other focal details.
-- Start with an alpha clip threshold of 0.5. Rotate the view in 45° steps and check for edge-on gaps, pale fringes and sorting flicker.
-- Check fences and grilles in motion at the intended distance, especially behind a face or in front of moving blades. Adjust spacing or filtering if the pattern crawls.
-- Use faceted canopy masses or silhouette cards for distant trees. Fade distant trees and buildings into the sky with gentle fog where appropriate.
-- Tie particles to a visible cause. Try 4–12 active sparks near a fire, a few wisps above a vent or isolated fireflies in a clearing.
+- Choose the representation by projected size, depth and viewing range. Preserve meaningful gaps and silhouette from all required angles.
+- Test coverage, transparency and filtering in motion. Simplify where fine patterns become unstable.
 
 ## 06 — Scene inspection
 
-- Check scale, modular seams, repeated patterns and object contact from eye level and from the gameplay camera.
-- Desaturate a preview and blur it slightly. If the head and torso disappear, simplify the shapes behind them, adjust background values or add a little distance haze.
-- Pause motion and lighting effects. The arrangement and mood should still read clearly.
+- Review scale, contact, transitions and repetition from the intended viewpoints. Test required movement and interaction.
+- Compare the blockout, material pass and final lighting at the same framing. Correct issues in the layer where they first appear.
 - Run the [render and delivery checks](Rendering-Guidelines.md#07--inspection-and-delivery).

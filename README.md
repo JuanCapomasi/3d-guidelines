@@ -1,22 +1,17 @@
 # Handheld Anime 3D
 
-Build expressive, hand-painted characters and lived-in spaces in Blender. Start with the supplied references and preserve the artist’s latest edits.
+Build stylized characters and environments in Blender using physically based rendering (PBR). Let the project references determine the visual choices. Preserve the artist’s latest edits.
 
-| Guide | What it covers |
-|---|---|
-| [Character guidelines](Character-Guidelines.md) | 23 sections on anatomy, topology, clothing, hair, UVs, painting, rigging and inspection |
-| [Environment guidelines](Environment-Guidelines.md) | Modular construction, props, foliage, surface detail and scene composition |
-| [Rendering guidelines](Rendering-Guidelines.md) | EEVEE materials, palettes, lighting, cameras, motion and delivery |
+## Workflow
 
-## Starting a scene
+1. Define the intended view, output, interactions and performance requirements. Identify which qualities of the reference must survive at delivery size.
+2. Block out scale, composition and movement in neutral shading. Resolve silhouette and contact before adding detail.
+3. Follow the [character](Character-Guidelines.md) and [environment](Environment-Guidelines.md) workflows as needed. Keep the working master editable.
+4. [Source textures before generating them](Rendering-Guidelines.md#texture-sourcing). Establish a shared material response, then use a [decal pass](Environment-Guidelines.md#decal-pass) for local variation.
+5. [Inspect and deliver](Rendering-Guidelines.md#07--inspection-and-delivery) under the intended viewing conditions. Revise the earliest stage responsible for any mismatch.
 
-- Work in meters with +Z up, −Y forward and +X toward the character’s left. Apply scale to (1, 1, 1) before rigging and check transforms before normal editing or export.
-- Choose a mood from the references. A bright anime character can stand out against a weathered station or a dim underpass. Keep the contrast between those moods.
-- Check silhouettes in neutral gray before painting. Use geometry to define the forms, then reinforce them with hand-painted lighting and surface detail.
-- Use the [texture size table](Character-Guidelines.md#recommended-texture-sizes) for characters, props and environments. Adjust each dimension to the asset and viewing distance.
+## Project conventions
 
-## Using these guides
-
-The Markdown files are the source of truth. Edit each rule in its subject guide and link to it from the others. Numeric ranges are starting points unless the rule specifies a requirement. Test performance on the target hardware.
-
-Use original or licensed production assets. Keep third-party reference boards and unlicensed media out of the repository and delivered Blender files.
+- Use meters with +Z up, −Y forward and +X toward the character’s left. Check transforms before rigging, normal editing and export.
+- Keep project-specific choices with the project. Maintain each shared rule in its subject guide and link to it elsewhere.
+- Keep reference boards separate from production assets. Include only resources cleared for the intended delivery.
