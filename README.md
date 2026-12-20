@@ -8,10 +8,10 @@ Expressive, hand-painted anime characters in intimate, lived-in spaces. Let the 
 
 The reference collection spans two distinct moods.
 
-- **Playful, expressive, cozy/pop craft** - chunky anime/stylized characters, charming voxel/pixel rooms, miniature props, and lush hand-painted nature dioramas (`S005`, `S006`, `S016`, `S033`, `S069`, `S070`, `S075`, `S090`, `S097`, `S101`, `S113`, `S114`, `S119`).
-- **Liminal, moody, nostalgic realism** - overcast urban alleys, dim tiled underpasses, rusted industrial corridors, late-night interiors, and survival-horror portraits (`S011`-`S014`, `S021`-`S025`, `S028`-`S032`, `S035`, `S048`, `S054`, `S087`, `S094`).
+- **Playful, expressive, cozy/pop craft** - chunky anime/stylized characters, charming voxel/pixel rooms, miniature props, and lush hand-painted nature dioramas.
+- **Liminal, moody, nostalgic realism** - overcast urban alleys, dim tiled underpasses, rusted industrial corridors, late-night interiors, and survival-horror portraits.
 
-One of the strongest recurring signatures is **pairing both moods together**: an expressive, crisp-silhouetted stylized character placed inside a weathered, atmospheric, or pixel-tactile world (`S016`, `S048`, `S054`, `S078`, `S084`, `S103`, `S104`).
+One of the strongest recurring signatures is **pairing both moods together**: an expressive, crisp-silhouetted stylized character placed inside a weathered, atmospheric, or pixel-tactile world.
 
 ## Production defaults
 
@@ -57,12 +57,8 @@ Use these as starting colors for painted surfaces and scene lighting. Adjust the
 
 ## Verification
 
-Try a four-second turntable (S077, S113, S115, S116, S119) and a 1.2-second idle weight shift (S018).
+Try a four-second turntable and a 1.2-second idle weight shift.
 
 Render a neutral gray (#808080) clay view with the authored normals. Then compare the painted matte material against a default smooth Principled shader at roughness 0.5. Keep the geometry, camera and palette identical between the two material views. If automated rendering is unavailable, capture static viewport screenshots in flat-gray clay mode and textured matte mode from the same saved camera bookmark.
 
 Check expression deformation, scale beside a familiar prop, seams and nail islands. Reopen the packed file before delivery. Preserve the artist’s original save.
-
-## Reference index
-
-[Source IDs and rights](inputs/sources-index.json) cover 119 unique references from 123 files. S074 could not be decoded and supplied no visual guidance. Keep third-party artwork out of the repository.

@@ -126,7 +126,7 @@
     "interruption": "",
     "loop": "Loop turntables, idle shifts and practical lights cleanly. Use UV blink loops only on dedicated LODs.",
     "reducedMotion": "Every character and environment must hold complete identity, silhouette clarity, and mood in a static neutral or posed frame with animated loops, camera orbits, and CRT scanline flicker paused.",
-    "review": "Try a four-second turntable (S077, S113, S115, S116, S119) and a 1.2-second idle weight shift (S018)."
+    "review": "Try a four-second turntable and a 1.2-second idle weight shift."
   },
   "effects": {
     "shaders": "Use Blender EEVEE with matte Principled BSDF (roughness 0.80–0.98, Specular IOR Level 0–0.15) or Diffuse BSDF. Paint light, shadow, AO, highlights and reflections into the color map. Retain scene-light response and check for doubled shadows. Use unlit shading as a fallback.",
@@ -143,7 +143,7 @@
     "dependencies": "Blender EEVEE, native UV and modeling tools, vertex colors, armatures, Drivers, shape keys and alpha clip. No paid dependencies.",
     "assetRights": "Reference board (123 files / 119 unique images from a personal Pinterest collection) is used strictly for visual style synthesis; do not copy, redistribute, or embed third-party reference images, textures, or characters into authored production assets.",
     "validationViews": "- Inspect the model from frontal, rear, profile, three-quarter, overhead and underside views.\n- Evaluate the model in solid, wireframe and textured views.\n- Render neutral gray clay (#808080) with authored normals. Compare the painted matte result against a default Principled material at roughness 0.5 using the same geometry, camera and palette.\n- Check a native-resolution turntable, a scale reference and the facial controls through blinking, side gaze and a wide-open mouth.\n- Compare the finished model against the supplied references and approved artistic direction.\n- Check for unintended clipping, floating geometry, shading artifacts and inconsistent normals.\n- Inspect UV layouts for unintended overlaps, distortion, insufficient padding and texture bleeding.\n- Verify that intentional UV stacking and fake-depth geometry remain intact.\n- Test facial expressions and joint deformation where applicable.\n- Inspect textures at both close range and typical gameplay distances.\n- Verify that all required resources are present after saving and reopening the Blender file.\n- Document significant modifications and any unresolved issues.",
-    "limitations": "S074 was unreadable and contributed no visual rules. Motion evidence covers turntables, one mechanical idle loop (S018), eye rigging (S095) and modeling studies (S041–S044). Locomotion, lip sync and combat timing are unverified."
+    "limitations": "Motion evidence covers turntables, one mechanical idle loop, eye rigging and modeling studies. Locomotion, lip sync and combat timing are unverified."
   },
   "rules": [
     {
@@ -154,7 +154,7 @@
       "avoid": "Avoid unnecessary subdivisions and budgets that leave too little geometry for the face, clothing or articulated parts.",
       "verify": "Check the silhouette, wireframe, garment details, facial controls and posed joints.",
       "fallback": "Reduce unused planar loops first. Use dedicated LODs for distant views.",
-      "evidence": "S014, S027, S041, S044, S066, S069, S089, S091, S095, S097, S114, S119",
+      "evidence": "",
       "tags": [
         "character",
         "environment",
@@ -170,7 +170,7 @@
       "avoid": "Uncreased blanket Shade Smooth that blurs the face/chin into the jaw/neck, softens garment hems, or creates dark pinching around eye sockets, as well as accidental flat shading where smooth polygonal shading is intended.",
       "verify": "Inspect the head and body in Blender Solid/Clay view under a rotating single directional light; surfaces must read as smooth shaded with crisp, unmistakable edge breaks at the face/chin-to-jaw/neck boundary, hair ridges, hems, and concave socket borders without dark shadow bands.",
       "fallback": "Use unlit diffuse + painted/vertex AO on the head with sharp seams marking eyelid and lip boundaries.",
-      "evidence": "S016, S041, S044, S069, S072, S076, S095, S101, S102, S114",
+      "evidence": "",
       "tags": [
         "character",
         "modeling",
@@ -183,10 +183,10 @@
       "body": "Group locks into clear masses. Use thick wedges, tapered prisms and angular bangs, with individual modeled accents and flyaways where the reference calls for them.",
       "why": "Grouped locks keep hair legible at game distance.",
       "when": "All stylized character hairstyles.",
-      "avoid": "Thin semi-transparent realistic hair planes or noisy strand cards that shimmer at low resolution (exception only for explicit realistic painterly-card studies like S010).",
+      "avoid": "Thin semi-transparent realistic hair planes or noisy strand cards that shimmer at low resolution (exception only for explicit realistic painterly-card studies).",
       "verify": "Check head silhouette at 25% screen scale; bangs, side locks, and hair volume must read as bold angular geometric forms with clean separation from the neck and shoulders.",
       "fallback": "Keep prominent locks and their modeled tips. Simplify the underlying cap first.",
-      "evidence": "S010, S016, S036, S069, S072, S075, S076, S101, S102, S106",
+      "evidence": "",
       "tags": [
         "character",
         "hair",
@@ -201,7 +201,7 @@
       "avoid": "Avoid painted-only eyes, smooth tooth blocks, iris clipping and unmanaged animation sliders.",
       "verify": "Pose the armature facial bones in Blender EEVEE across front, 45-degree three-quarter, and side-profile views (blink, side gaze, wide open mouth); verify socket depth, outward wraparound angle, clean individual tooth notches, tongue poseability, and zero geometry clipping.",
       "fallback": "Only a dedicated LOD may omit the oral cavity or substitute texture blinks.",
-      "evidence": "S041, S043, S044, S066, S095",
+      "evidence": "",
       "tags": [
         "character",
         "face",
@@ -220,7 +220,7 @@
       "avoid": "Unaligned spiral loops across joints, single-loop hinge bends that candy-wrapper pinch, or short misplaced thumb bones that crease the palm unnaturally.",
       "verify": "Bend elbows and knees to 90-120 degrees and curl fingers under standard linear-blend skinning; outer joint points must stay crisp without severe silhouette collapse.",
       "fallback": "On simplified LODs, retain connected limbs and functional bends with diamond cuts.",
-      "evidence": "S002, S057, S058, S062, S064, S067, S068, S099, S105, S107, S110",
+      "evidence": "",
       "tags": [
         "character",
         "topology",
@@ -236,7 +236,7 @@
       "avoid": "Avoid plastic skin or hair from live specular effects. Preserve painted highlights.",
       "verify": "Orbit a directional light 360 degrees around the asset; form must read through painted albedo values and clean planar falloff with zero moving plastic sheen.",
       "fallback": "Use unlit diffuse + vertex color AO if the target engine's standard lit shader introduces unwanted specular bloom.",
-      "evidence": "S016, S021, S027, S033, S072, S075, S076, S090, S114, S119",
+      "evidence": "",
       "tags": [
         "character",
         "environment",
@@ -252,7 +252,7 @@
       "avoid": "Avoid visible seam errors and unintended differences in density on comparable surfaces.",
       "verify": "Inspect the face, nails, seams and decorations both up close and at game distance.",
       "fallback": "Reallocate space toward detail islands or split shared maps where justified.",
-      "evidence": "S001, S006, S011, S012, S013, S014, S016, S032, S033, S072, S075, S076, S090, S113, S117, S118, S119",
+      "evidence": "",
       "tags": [
         "character",
         "environment",
@@ -268,7 +268,7 @@
       "avoid": "Unique 2K-4K baked textures per wall segment, overly sterile empty corridors lacking human-scale fixtures, or floating props without ground contact AO.",
       "verify": "Place a 1.65 m character stand-in beside doorways, lockers, railings, and sidewalks; check both scale readability and texel-size consistency across modular seams.",
       "fallback": "Use a single 512x512 px modular trim sheet plus vertex color corner darkening for rapid blockout-to-final rooms.",
-      "evidence": "S021, S022, S023, S028, S029, S031, S033, S035, S087, S094, S119",
+      "evidence": "",
       "tags": [
         "environment",
         "architecture",
@@ -284,7 +284,7 @@
       "avoid": "Soft semi-transparent alpha-blended leaf edges, high-poly individually modeled leaves, or single unlayered billboard strips that vanish edge-on.",
       "verify": "Orbit around trees, bushes, vines, and grilles at 45-degree increments; edges must stay crisp with zero sorting flicker or milky alpha halos.",
       "fallback": "Replace dense card clusters on distant trees with solid faceted canopy prisms painted with blocky leaf textures.",
-      "evidence": "S004, S005, S006, S028, S029, S082, S090, S115",
+      "evidence": "",
       "tags": [
         "environment",
         "foliage",
@@ -300,7 +300,7 @@
       "avoid": "Saturating every background wall and floor tile equally with the hero character, or letting dark environment lighting swallow character facial expressions.",
       "verify": "Desaturate a composite frame to grayscale and blur slightly; the character head and upper torso silhouette must still read first before background clutter.",
       "fallback": "Slightly lower environment texture saturation or add subtle cool distance fog behind the character plane.",
-      "evidence": "S001, S016, S017, S038, S048, S054, S078, S083, S084, S086, S097, S103, S104",
+      "evidence": "",
       "tags": [
         "character",
         "environment",
@@ -316,7 +316,7 @@
       "avoid": "Flat uniform shadowless ambient fill in moody scenes, unmotivated colorful studio rim lights in gritty corridors, or harsh razor-sharp shadows that break painterly softness.",
       "verify": "Toggle each light source individually; every warm or colored pool must trace visually to an in-world fixture or sky opening, and floor/wall corners must hold contact grounding via AO.",
       "fallback": "Bake soft light pools and corner darkening directly into vertex colors or the diffuse atlas for fully unlit runtime scenes.",
-      "evidence": "S006, S007, S008, S021, S025, S028, S029, S032, S035, S087, S094, S097, S103",
+      "evidence": "",
       "tags": [
         "environment",
         "lighting",
@@ -331,7 +331,7 @@
       "avoid": "Approving assets solely from heavily post-processed, dithered, or dark shots where geometry flaws and plastic shading hide.",
       "verify": "Inspect the silhouette and plane changes in clay, then check paint definition, seam continuity and matte response in the A/B pair.",
       "fallback": "If automated rendering is unavailable, capture static viewport screenshots in flat-gray clay mode and textured matte mode from the same saved camera bookmark.",
-      "evidence": "S005, S012, S014, S016, S033, S069, S070, S073, S097, S114, S119",
+      "evidence": "",
       "tags": [
         "validation",
         "clay",
