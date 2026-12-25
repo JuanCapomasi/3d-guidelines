@@ -39,8 +39,8 @@ Follow the **Environment workflow** for scenes and props, or the **Character wor
 
 #### Materials and detail
 
-11. **Source textures and decals.** After geometry is in place, follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing) across existing resources, the library, Substance 3D Designer and online sources.
-12. **Fill verified gaps.** Use image generation only where a completed online search found no suitable texture or decal.
+11. **Source textures and decals.** After geometry is in place, follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing) across existing resources, the library and online sources. Keep useful finds as reference.
+12. **Fill verified gaps.** Where a completed online search found no suitable match, make tileable materials in [Substance 3D Designer](Material-Guidelines.md#substance-3d-designer). Use image generation only for textures or decals that Designer does not suit.
 13. **Calibrate stylized PBR.** Compare representative materials together under neutral and preliminary lighting using the ACES 2.0 view transform. Establish a shared standard before scaling up.
 14. **Apply materials.** Check the assembled result against the calibration set. Keep shared surfaces and local overrides independently adjustable.
 15. **Dress the scene.** Build [successive layers of detail](Environment-Guidelines.md#set-dressing) around the layout. Route any newly introduced asset, texture or decal needs through the same sourcing order.
