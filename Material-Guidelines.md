@@ -1,14 +1,35 @@
 # Stylized PBR materials
 
-[Workflow](README.md#workflow) · [Library](Asset-Library.md) · [Decals](Decal-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
+[Workflow](README.md#workflow) · [Designer](#substance-3d-designer) · [Library](Asset-Library.md) · [Decals](Decal-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
 
 ## Texture sourcing
 
 1. Begin after the model pass ([environment](README.md#environment-workflow) or [character](README.md#character-workflow)). Inventory approved resources, including maps supplied with sourced models. Group missing assets by shared requirements. Check the [local asset library](Asset-Library.md#find-and-reuse) for suitable maps, masks and decals before searching online.
-2. **Search online before generating missing textures.** Check a short list of previews against the required scale, coverage, available channels and art direction. Verify usage and redistribution terms at the source before adopting an asset.
+2. **Make missing tileable materials in [Substance 3D Designer](#substance-3d-designer).** For everything else, **search online before generating missing textures.** Check a short list of previews against the required scale, coverage, available channels and art direction. Verify usage and redistribution terms at the source before adopting an asset.
 3. Test the strongest candidate on representative geometry. Download only the maps and resolution needed. Record the source, license, attribution requirements and modifications with the asset so future work can reuse it.
 4. Adapt suitable results to the shared style. **Use image generation only when a completed online search yields no usable match for a missing texture or decal.** Generate only what is missing. For a blocked search, follow the [exception process](README.md#blocked-searches).
 5. Check generated assets for unwanted lighting, seams, scale and channel alignment on the target mesh. Apply the same review to downloaded content.
+
+## Substance 3D Designer
+
+Pointers for where materials get made and where the files go. How to build each one is up to the artist.
+
+- **Use it for** tileable surfaces such as wood paneling, floor tile, concrete, plaster, metal and fabric. Leave one-off details such as stains, posters, large scratches and nail holes to [decals](Decal-Guidelines.md#decal-pass).
+- **Start from the latest.** Grab the newest `.sbs` and `.blend` from the project’s working folder, since older copies may sit elsewhere. Save open work first so nothing recent is left out.
+- **Work on a copy.** Leave the original alone. When the copy is ready, put it back in the working folder as a new version (e.g. `checker_floor_v2.sbs`), next to the `.blend`, without replacing anything.
+- **Think in real sizes.** Decide how many meters one repeat covers and note it with the material, so it can be scaled correctly in Blender.
+- **Expose a few sliders** for what is likely to change, such as wear, dirt, color or roughness. Keep the approved look as the default.
+- **Try it in a copy of the scene**, under its own cameras and lights, before calling it done. The Designer preview alone can mislead.
+
+| Export | Use it for |
+|---|---|
+| `.sbs` | Editable source. Always keep it. |
+| `.sbsar` | Blender through Adobe’s Substance 3D add-on, with the sliders available. |
+| PNG maps (base color, roughness, normal) | Blender without the add-on, or a fixed look. 2K suits most surfaces. Use 4K for large or close ones. |
+
+- Export normals as OpenGL and follow the [map conventions](#material-application) when connecting them.
+- The add-on may save its maps outside the project folder. Pack them or move them into the project before sharing or archiving the scene.
+- AI and scripts can edit a copy of the `.sbs`, then build and render it with Designer’s `sbscooker` and `sbsrender`. Open the result in Designer before treating it as final.
 
 ## Surface response
 

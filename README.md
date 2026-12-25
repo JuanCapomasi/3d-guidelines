@@ -10,7 +10,7 @@ Use Blender 5.0 or later with Cycles and ACES 2.0. Run [preflight](Automation-Gu
 |---|---|
 | Setup and recovery | [Automation](Automation-Guidelines.md) · [Hardware profiles](Hardware-Profiles.md) |
 | Modeling and sourcing | [Environments](Environment-Guidelines.md) · [Characters](Character-Guidelines.md) · [Asset library](Asset-Library.md) |
-| Surface development | [Materials](Material-Guidelines.md) · [Decals](Decal-Guidelines.md) |
+| Surface development | [Materials](Material-Guidelines.md) · [Substance 3D Designer](Material-Guidelines.md#substance-3d-designer) · [Decals](Decal-Guidelines.md) |
 | Review and delivery | [Rendering](Rendering-Guidelines.md) · [Validation](Validation-Guidelines.md) |
 
 ## Workflow
@@ -39,7 +39,7 @@ Follow the **Environment workflow** for scenes and props, or the **Character wor
 
 #### Materials and detail
 
-11. **Source textures and decals.** After geometry is in place, follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing) across existing resources, the library and online sources.
+11. **Source textures and decals.** After geometry is in place, follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing) across existing resources, the library, Substance 3D Designer and online sources.
 12. **Fill verified gaps.** Use image generation only where a completed online search found no suitable texture or decal.
 13. **Calibrate stylized PBR.** Compare representative materials together under neutral and preliminary lighting using the ACES 2.0 view transform. Establish a shared standard before scaling up.
 14. **Apply materials.** Check the assembled result against the calibration set. Keep shared surfaces and local overrides independently adjustable.
