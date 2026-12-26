@@ -1,6 +1,6 @@
-# Handheld Anime 3D
+# Hyperrealistic 3D
 
-Build stylized characters and environments in Unreal Engine 5 using physically based rendering (PBR). Blender is for modeling and the first blockout only. Let the references guide visual decisions.
+Build hyperrealistic characters and environments in Unreal Engine 5 using physically based rendering (PBR). **The target is always hyperrealism:** finished work should pass for a photo of the real thing. Blender is for modeling and the first blockout only. Let photos of the real subject guide visual decisions.
 
 ## Start here
 
@@ -35,7 +35,7 @@ Follow the **Environment workflow** for scenes and props, or the **Character wor
 
 #### Layout and artist handoff
 
-1. **Analyze the references.** Record the intended style, framing, scale relationships, focal hierarchy, density, material character, viewing distance and delivery requirements. Separate visible evidence from assumptions. Note where each reference came from, because it will need crediting.
+1. **Analyze the references.** Record the setting, period, framing, scale relationships, focal hierarchy, density, material character, viewing distance and delivery requirements. Separate visible evidence from assumptions. Note where each reference came from, because it will need crediting.
 2. **Build a rough blockout in Blender.** Use simple, independently movable, untextured shapes at real size. Give each one its own mesh, a clear name and a sensible pivot, since it will be swapped for the real model later. Save the editable file and a neutral overview. Defer asset searches, detailed modeling, lighting, materials and decals.
 3. **Hand the file to the artist and stop.** Wait for the artist to reposition, reshape or add elements and return the edited scene. Ask which hero assets the artist will make, and leave those alone.
 4. **Move the returned blockout into Unreal.** Save a recoverable copy and record what the artist changed. Set up the [project](Unreal-Guidelines.md#project-setup), bring the blockout in as [placeholder actors](Unreal-Guidelines.md#from-blockout-to-level), and check sizes and positions. Add the review cameras. From here on, layout changes happen in Unreal.
@@ -54,7 +54,7 @@ Follow the **Environment workflow** for scenes and props, or the **Character wor
 
 12. **Source textures and decals.** Follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing). Keep useful finds as reference.
 13. **Fill verified gaps.** Where a completed online search found no suitable match, make tileable materials in [Designer](Material-Guidelines.md#substance-3d-designer) and prop textures in [Painter](Material-Guidelines.md#substance-3d-painter). Use image generation only for what these do not suit, and [log it](Material-Guidelines.md#image-generation-log).
-14. **Calibrate stylized PBR in Unreal.** Compare representative materials together under neutral and preliminary lighting with the project’s tone curve and exposure. Establish a shared standard before scaling up.
+14. **Calibrate realistic PBR in Unreal.** Compare representative materials with photos of the real surfaces and with each other under neutral and preliminary lighting with the project’s tone curve and exposure. Establish a shared standard before scaling up.
 15. **Apply materials.** Build shared [master materials](Unreal-Guidelines.md#materials) and make one instance per surface. Check the assembled result against the calibration set.
 16. **Dress the scene.** Build [successive layers of detail](Environment-Guidelines.md#set-dressing) around the layout. Route any newly introduced needs through the same sourcing order.
 17. **Complete the [decal passes](Decal-Guidelines.md#decal-pass).** Start with construction and transitions as surfaces come together. Revisit variation, wear and storytelling after dressing.
@@ -74,7 +74,7 @@ Model, unwrap and build expressions in Blender. Finish materials, lighting and r
 
 #### Blockout and handoff
 
-1. **Analyze the references.** Record proportions, silhouette, graphic shapes, material character, viewing distance and delivery requirements. Separate visible evidence from assumptions.
+1. **Analyze the references.** Record real proportions, silhouette, anatomy, material character, viewing distance and delivery requirements. Separate visible evidence from assumptions.
 2. **Build a rough blockout only.** Establish primary proportions and silhouette with simple untextured masses. Save the editable file and neutral turnaround views (front, side, 3/4).
 3. **Hand the file to the artist and stop.** Wait for the artist to adjust proportions or forms and return the edited file.
 4. **Resume from the returned file.** Save a recoverable copy, compare it with the blockout, and save the updated turnaround views as the baseline.

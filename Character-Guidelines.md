@@ -6,8 +6,9 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 ## 01 — General art direction
 
-- Identify the proportions, silhouette and graphic shapes that establish identity. Resolve them in neutral shading before refining surfaces.
-- Use [stylized PBR](Material-Guidelines.md#surface-response) consistently across the character and environment.
+- Identify the real proportions, silhouette and anatomy that establish identity. Resolve them in neutral shading before refining surfaces.
+- Aim for hyperrealism. Work from photos of real people, animals and clothing.
+- Use [realistic PBR](Material-Guidelines.md#surface-response) consistently across the character and environment.
 
 ## 02 — Facial structure and proportions
 
@@ -92,10 +93,10 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 
 - Allocate resolution by projected size, visible detail and render quality. Test on the assembled character and increase resolution only where it improves the result.
 
-## 17 — Stylized PBR and shading
+## 17 — Realistic PBR and shading
 
 - Follow the shared [sourcing workflow](Material-Guidelines.md#texture-sourcing) and [surface response guidelines](Material-Guidelines.md#surface-response).
-- Preserve the character’s graphic shapes through controlled material variation. Check the result under changing light and across poses. Keep surface detail subordinate to the expression and silhouette.
+- Give each surface the fine detail and natural variation seen in photos. Check the result under changing light and across poses, at close and wide views.
 
 ## 18 — Skin and anatomical texturing
 

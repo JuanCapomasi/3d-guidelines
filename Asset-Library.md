@@ -6,7 +6,7 @@ Maintain a local collection across projects. Keep a searchable catalog file (`ca
 
 ## Find and reuse
 
-1. After the artist handoff, group equivalent needs in the project inventory. Check the current scene and approved project assets first, then the local library. Search by purpose, shape, style and technical constraints. Review previews before opening full assets.
+1. After the artist handoff, group equivalent needs in the project inventory. Check the current scene and approved project assets first, then the local library. Search by purpose, shape, period, realism and technical constraints. Review previews before opening full assets.
 2. Compare candidates in the layout at the intended viewing distance. Check permitted use, editability, adaptation effort and runtime cost. Prefer a compatible variant of a proven asset when it meets the brief.
 3. Search online for gaps in the collection. Use previews and metadata to narrow candidates before downloading production files. Record what was checked and why a candidate failed. Reuse that decision while the requirements and available assets remain the same. Retry blocked searches and revisit rejected candidates when conditions change.
 4. Follow the [environment model](README.md#environment-workflow), [character model](README.md#character-workflow) or [texture](Material-Guidelines.md#texture-sourcing) fallback only after the online search finds no usable match (or with explicit approval under [blocked searches](README.md#blocked-searches)).
@@ -20,7 +20,7 @@ Maintain a local collection across projects. Keep a searchable catalog file (`ca
 
 ## Candidate scoring
 
-Check usage rights and required dependencies first. Exclude unusable candidates. Score remaining options as poor, workable or strong for silhouette, proportions, geometry, materials, style, dependency compatibility and adaptation effort. Weight the criteria by the asset’s role. Record the deciding trade-off in the inventory.
+Check usage rights and required dependencies first. Exclude unusable candidates. Score remaining options as poor, workable or strong for silhouette, proportions, geometry, materials, realism, dependency compatibility and adaptation effort. Weight the criteria by the asset’s role. Record the deciding trade-off in the inventory.
 
 Compare adaptation cost with original construction. When every available option needs disproportionate reconstruction, record why none fits and follow the appropriate sourcing fallback.
 
