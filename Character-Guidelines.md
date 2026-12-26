@@ -1,8 +1,8 @@
 # Character modeling guidelines
 
-[Overview](README.md) · [Character workflow](README.md#character-workflow) · [Environments](Environment-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
+[Overview](README.md) · [Character workflow](README.md#character-workflow) · [Environments](Environment-Guidelines.md) · [Unreal](Unreal-Guidelines.md) · [Rendering](Rendering-Guidelines.md)
 
-Apply detailed modeling steps after the [artist handoff and reusable-part search](README.md#character-workflow). Use the sections relevant to the design. Keep the character master editable and finalize topology before UV mapping, texturing or shape keys.
+Apply detailed modeling steps after the [artist handoff and reusable-part search](README.md#character-workflow). Use the sections relevant to the design. Model in Blender and finish materials, lighting and renders in Unreal. Keep the character master editable and finalize topology before UV mapping, texturing or shape keys.
 
 ## 01 — General art direction
 
@@ -80,7 +80,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 ## 15 — General topology and mesh cleanup
 
 - Finalize master topology **before** UV unwrapping, texturing or shape keys so downstream data is not invalidated.
-- Prioritize silhouette and curvature. Remove redundant geometry and unintended internal surfaces. Check normals, smoothing and mesh integrity.
+- Prioritize silhouette and curvature. Remove redundant geometry and unintended internal surfaces. Check normals, smoothing and mesh integrity with the [model checks](Environment-Guidelines.md#model-checks).
 - If simplified versions are needed later, create them on a separate copy after the master is complete and compare them against the master at intended viewing distances.
 
 ## 16 — UV mapping and packing
@@ -117,6 +117,7 @@ Apply detailed modeling steps after the [artist handoff and reusable-part search
 - Build shape keys only after master topology is finalized. Preserve a neutral Basis.
 - Support independent and combined expressions. Coordinate related facial structures and allow intentional asymmetry.
 - Test the full control range and combined expressions for clipping, volume loss and changes in identity.
+- Import shape keys into Unreal as morph targets and compare each one with Blender.
 
 ## 22 — Scene organization and workflow
 

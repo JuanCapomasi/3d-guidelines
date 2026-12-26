@@ -4,23 +4,25 @@
 
 ## Select a profile
 
-- Target Blender 5.0 or later with Cycles and the ACES 2.0 view available. Inspect the actual build, color configuration, devices and available memory. Report missing capabilities before making comparisons across configurations.
-- Choose a supported device. If GPU rendering is unavailable, use a supported alternative for inspection and record the difference. Keep experiments session-local and leave saved Blender preferences unchanged.
-- Time a representative render and a repeat render. Record scene preparation time, render time, peak memory and visible artifacts. Change one setting at a time. Compare identical views at output resolution and adjacent frames for motion.
+- Target Unreal Engine 5.9 or later with DirectX 12, Shader Model 6 and hardware ray tracing. Inspect the actual engine version, driver, graphics card and free memory. Report missing capabilities before comparing results across machines.
+- If hardware ray tracing is unavailable, use Lumen’s software tracing for inspection and record the difference.
+- Time a representative still and a short frame range. Record load time, render time, peak memory and visible artifacts. Change one setting at a time. Compare identical views at output resolution and adjacent frames for motion.
 
-## RTX 3090 and i5-11400F
+## RTX 3090 (24 GB), i5-11400F, 32 GB RAM
 
-Use these as starting points. Retain settings that improve the measured result within the memory budget.
+Measured on a finished interior of 288 objects with mostly 2K and 4K textures, using the [render settings](Rendering-Guidelines.md#movie-render-queue):
 
-- Start with OptiX, GPU Compute and the RTX 3090 alone. Benchmark hybrid rendering separately if useful.
-- Use instances and temporary subdivision limits during development. Restore the intended detail for final inspection. Start without tiling when memory allows. Compare tiling under memory pressure.
-- Test Persistent Data for repeated views or frames. Disable it if retained data reduces memory headroom or offers little speedup.
-- Try OptiX for viewport denoising and GPU OpenImageDenoise where supported for final output. Compare albedo and normal inputs with Accurate prefiltering against undenoised crops. Test animated seed on consecutive frames before adopting it.
+| Job | Time |
+|---|---|
+| Four stills, 1600 × 900, 32 samples | Under 1 minute |
+| Ten stills, 3840 × 2160, 64 samples | About 3.5 minutes, including two editor starts |
+| 600 video frames, 3840 × 2160, 16 samples | About 15 minutes |
 
-| Pass | Noise threshold | Maximum samples | Minimum samples |
-|---|---|---|---|
-| Review | 0.03–0.05 | 128–256 | 16–32 |
-| Still | 0.01–0.015 | 512–1024 | 32–64 |
-| Animation | 0.02–0.03 | 256–512 | 64 |
+600 frames at 4K take about 6 GB as PNG.
 
-Test Light Tree for complex lighting. Start with 8–12 total bounces, 4 diffuse, 4 glossy, 6–8 transmission and 8–16 transparent. Set volume depth according to the scene. Check layered transparency and indirect light against a higher-depth sample. Compare changes to caustics and indirect clamping against an unclamped reference for lost energy or highlights.
+## Sharing the graphics card
+
+- **One heavy job at a time.** Do not run Unreal, a Blender GPU render and an open Painter project together. Two at once filled 24 GB and stalled the machine.
+- Close the Painter project before rendering. A render took 3 seconds with it closed and 46 with it open.
+- Photoshop work, file preparation and CPU jobs can run beside a render. Limit their threads so the machine stays usable.
+- Check whether the artist has programs open first. Never close them.
