@@ -30,7 +30,7 @@ Python inside the editor can import assets, build materials, place actors, set u
 ## Other programs
 
 - **Blender** runs without a window for exports and checks. Use absolute output paths.
-- **Designer** graphs can be edited as files, then built with `sbscooker` and `sbsrender`.
+- **Designer** graphs can be edited as files, then built with `sbscooker` and `sbsrender`. Follow the [graph rules](Material-Guidelines.md#graph-rules): no Pixel Processor, and every graph stays readable and editable by hand.
 - **Painter** takes Python commands when started with `--enable-remote-scripting`. Start it with a color-managed (OCIO) configuration, or scripts cannot set colors.
 - **Photoshop** runs scripts through Windows automation. A file with the wrong extension, such as an EXR named `.png`, can crash it.
 - Close only programs you started, by their process ID.

@@ -31,7 +31,7 @@ Work through the following passes as the scene develops. Match coverage to the r
 
 ## Decal library
 
-Decals are made once and reused on every project, so they must tile or repeat cleanly. Make them in [Designer](Material-Guidelines.md#substance-3d-designer) with a random seed and sliders for coverage, strength, color, roughness and relief.
+Decals are made once and reused on every project, so they must tile or repeat cleanly. Make them in [Designer](Material-Guidelines.md#substance-3d-designer), following its [graph rules](Material-Guidelines.md#graph-rules), with a random seed and sliders for coverage, strength, color, roughness and relief.
 
 | Kind | Repeats | Border |
 |---|---|---|

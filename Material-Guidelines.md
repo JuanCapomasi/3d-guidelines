@@ -33,6 +33,18 @@ Pointers for where materials get made and where the files go. How to build each 
 - **Expose a few sliders** for what is likely to change, such as wear, dirt, color or roughness. Keep the approved look as the default.
 - **Try it in a copy of the level**, under its own cameras and lights, before calling it done. The Designer preview alone can mislead.
 
+### Graph rules
+
+**The Pixel Processor node is banned.** Do not use it in any new graph, including graphs written by AI or scripts. If a look seems to need it, find a way with standard nodes or ask the artist.
+
+Every graph must be:
+
+- **Human readable.** Build with standard Designer nodes, laid out left to right. Put each part in a named frame, such as planks, paint or dirt, and add a comment where a step is not obvious.
+- **Editable.** The artist can change any part in Designer by hand, using node settings and exposed sliders, without reading or writing code.
+- **Reproducible.** The artist can rebuild the graph from what it shows. The `.sbs` stands on its own and never depends on a script to be understood or changed.
+
+### Exports and checks
+
 | Export | Use it for |
 |---|---|
 | `.sbs` | Editable source. Always keep it. |
@@ -40,7 +52,7 @@ Pointers for where materials get made and where the files go. How to build each 
 | `.sbsar` | Programs with a Substance plugin, with the sliders available. Not yet tested in Unreal here. |
 
 - Export normals as OpenGL and follow the [map conventions](#material-application) when connecting them.
-- AI and scripts can edit a copy of the `.sbs`, then build and render it with Designer’s `sbscooker` and `sbsrender`. Open the result in Designer before treating it as final.
+- AI and scripts can edit a copy of the `.sbs` within the [graph rules](#graph-rules), then build and render it with Designer’s `sbscooker` and `sbsrender`. Open the result in Designer before treating it as final.
 - Test every slider at both ends, and a few random seeds, before calling a graph finished. Check seams by measuring across the tile edge, not by eye.
 - Noise often covers a narrow range, so marks built from it can come out almost invisible. Stretch it to the full range first.
 
