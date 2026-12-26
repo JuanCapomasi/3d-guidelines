@@ -16,7 +16,7 @@ Maintain a local collection across projects. Keep a searchable catalog file (`ca
 - **Reference:** any model may be downloaded to study its shape, topology or UVs. Keep it out of the project.
 - **In the scene:** CC0 only, unless the artist approves another license and its credit line. Check the license at the source before placing anything.
 - Good CC0 sources so far: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com).
-- Record every asset used, with its link and any changes, in the [texture log](Material-Guidelines.md#texture-log) or the catalog.
+- Record the link and license of every downloaded asset in the [catalog](#catalog).
 
 ## Candidate scoring
 

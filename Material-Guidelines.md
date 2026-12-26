@@ -11,14 +11,15 @@
 5. Check generated assets for unwanted lighting, seams, scale and channel alignment on the target mesh. Apply the same review to downloaded content.
 6. Bring sourced props into the project’s style. Downloaded models that arrive clean need the same age and wear as everything around them.
 
-### Texture log
+### Image generation log
 
-Keep a `texture_log.md` in the project folder and update it in the same session a texture is made. The artist uses it to review the work.
+Keep an `image_generation_log.md` in the project folder. The artist uses it to review generated textures, so update it in the same session an image is made.
 
-- **Image generation:** list every generated image with its date, file, tool, full prompt, where it is used, later edits and review status. Keep each one as its own file. If there were none, say so.
-- **Everything else:** list scripted, procedural and downloaded textures separately, with their source and license.
-- **Sources:** list the editable file behind each texture.
-- Do not draw prop faces or labels with plain scripts. They look flat. Use Painter and Photoshop.
+- List every generated image used for a texture, with its date, file, tool, full prompt, where it is used, later edits and review status.
+- Keep each generated image as its own file.
+- Log image generation only. Other textures do not go in this file. Their source and license belong in the [library catalog](Asset-Library.md#catalog).
+
+Do not draw prop faces or labels with plain scripts. They look flat. Use Painter and Photoshop.
 
 ## Substance 3D Designer
 

@@ -53,7 +53,7 @@ Follow the **Environment workflow** for scenes and props, or the **Character wor
 #### Materials and detail
 
 12. **Source textures and decals.** Follow the [texture sourcing order](Material-Guidelines.md#texture-sourcing). Keep useful finds as reference.
-13. **Fill verified gaps.** Where a completed online search found no suitable match, make tileable materials in [Designer](Material-Guidelines.md#substance-3d-designer) and prop textures in [Painter](Material-Guidelines.md#substance-3d-painter). Use image generation only for what these do not suit, and [log it](Material-Guidelines.md#texture-log).
+13. **Fill verified gaps.** Where a completed online search found no suitable match, make tileable materials in [Designer](Material-Guidelines.md#substance-3d-designer) and prop textures in [Painter](Material-Guidelines.md#substance-3d-painter). Use image generation only for what these do not suit, and [log it](Material-Guidelines.md#image-generation-log).
 14. **Calibrate stylized PBR in Unreal.** Compare representative materials together under neutral and preliminary lighting with the project’s tone curve and exposure. Establish a shared standard before scaling up.
 15. **Apply materials.** Build shared [master materials](Unreal-Guidelines.md#materials) and make one instance per surface. Check the assembled result against the calibration set.
 16. **Dress the scene.** Build [successive layers of detail](Environment-Guidelines.md#set-dressing) around the layout. Route any newly introduced needs through the same sourcing order.
